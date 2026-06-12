@@ -1,0 +1,12 @@
+{
+  "appId": "com.sangeetguru.app",
+  "appName": "Sangeet Guru",
+  "webDir": "out",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#0F0A06"
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

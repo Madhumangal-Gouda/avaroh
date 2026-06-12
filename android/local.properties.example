@@ -1,0 +1,5 @@
+# Example — copy to android/local.properties after installing Android Studio
+# Windows path (default Android Studio SDK location):
+sdk.dir=C\:\\Users\\YOUR_USERNAME\\AppData\\Local\\Android\\Sdk
+
+# Or set environment variable ANDROID_HOME to the same path

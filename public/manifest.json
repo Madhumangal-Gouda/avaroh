@@ -1,0 +1,10 @@
+{
+  "name": "Sangeet Guru",
+  "short_name": "SangeetGuru",
+  "description": "Hindustani vocal learning — local, offline-first",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0c0a09",
+  "theme_color": "#d4762c",
+  "orientation": "portrait-primary"
+}

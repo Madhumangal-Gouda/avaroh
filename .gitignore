@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+.android-sdk
+.android-sdk-cmdline.zip
+sangeet-guru-release.keystore
+android/keystore.properties
+android/local.properties
+*.pem
+.env*.local
+npm-debug.log*
