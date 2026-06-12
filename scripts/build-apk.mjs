@@ -7,6 +7,8 @@ import { join } from "path";
 import { execSync } from "child_process";
 
 const ROOT = process.cwd();
+const JAVA_HOME = process.env.JAVA_HOME || "C:\\Program Files\\Java\\jdk-17";
+const KEYTOOL = join(JAVA_HOME, "bin", "keytool.exe");
 const SDK_ROOT = join(ROOT, ".android-sdk");
 const KEYSTORE = join(ROOT, "sangeet-guru-release.keystore");
 const KEYSTORE_PROPS = join(ROOT, "android", "keystore.properties");
@@ -33,7 +35,7 @@ function ensureKeystore() {
   const pass = "SangeetGuru2026";
   console.log("Creating release keystore (personal use)...");
   run(
-    `keytool -genkey -v -keystore "${KEYSTORE}" -alias sangeetguru -keyalg RSA -keysize 2048 -validity 10000 -storepass ${pass} -keypass ${pass} -dname "CN=Sangeet Guru, OU=Personal, O=SangeetGuru, L=India, ST=India, C=IN"`
+    `"${KEYTOOL}" -genkey -v -keystore "${KEYSTORE}" -alias sangeetguru -keyalg RSA -keysize 2048 -validity 10000 -storepass ${pass} -keypass ${pass} -dname "CN=Sangeet Guru, OU=Personal, O=SangeetGuru, L=India, ST=India, C=IN"`
   );
   writeFileSync(
     KEYSTORE_PROPS,
@@ -52,7 +54,10 @@ console.log("Syncing Capacitor...");
 run("npx cap sync android");
 
 console.log("Building release APK...");
-run(".\\gradlew.bat assembleRelease", { cwd: join(ROOT, "android") });
+run(".\\gradlew.bat assembleRelease", {
+  cwd: join(ROOT, "android"),
+  env: { ...process.env, JAVA_HOME },
+});
 
 const apk = join(ROOT, "android", "app", "build", "outputs", "apk", "release", "app-release.apk");
 const out = join(ROOT, "SangeetGuru-release.apk");
