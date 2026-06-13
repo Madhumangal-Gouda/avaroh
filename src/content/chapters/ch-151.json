@@ -1,0 +1,55 @@
+{
+  "id": "ch-151",
+  "partId": "part-08",
+  "number": 151,
+  "legacyLessonId": 34,
+  "type": "lesson",
+  "title": "Thumri & Dadra — Semi-Classical Expression",
+  "duration": "25 min",
+  "icon": "💃",
+  "tags": [
+    "legacy",
+    "gayaki"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Thumri** and **Dadra** are semi-classical forms — more lyrical, emotional, and approachable than full khayal.\n\n**Thumri:** Usually Teentaal or Ektaal, emphasis on shringara rasa, bol-banav (playing with words)\n**Dadra:** 6-beat cycle, lighter, folk-influenced\n\n**Why learn them:** They teach emotional expression (rasa) which pure khayal alap can take years to develop.\n\n**For home riyaz:** Listen to Girija Devi or Siddheshwari Devi thumri. Notice how one word is stretched across many notes.\n\n**Respect the hierarchy:** Thumri enriches khayal — it does not replace khayal training."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Thumri emphasizes:",
+      "options": [
+        "Only speed",
+        "Emotional expression and lyrics",
+        "Only drone",
+        "Western harmony"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Dadra is in which tala?",
+      "options": [
+        "16 beats",
+        "6 beats",
+        "12 beats only",
+        "No tala"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Thumri in training should:",
+      "options": [
+        "Replace khayal entirely",
+        "Enrich khayal, not replace it",
+        "Be avoided",
+        "Only for instruments"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Sangeet Guru</string>
-    <string name="title_activity_main">Sangeet Guru</string>
+    <string name="app_name">SwarSargam</string>
+    <string name="title_activity_main">SwarSargam</string>
     <string name="package_name">com.sangeetguru.app</string>
     <string name="custom_url_scheme">com.sangeetguru.app</string>
 </resources>

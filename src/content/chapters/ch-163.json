@@ -1,0 +1,55 @@
+{
+  "id": "ch-163",
+  "partId": "part-05",
+  "number": 163,
+  "legacyLessonId": 15,
+  "type": "lesson",
+  "title": "Raga Bhairav — The Dawn Raga",
+  "duration": "30 min",
+  "icon": "🌄",
+  "tags": [
+    "legacy",
+    "raga"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Raga Bhairav** (राग भैरव) is one of the most ancient and majestic Ragas. It is associated with Lord Shiva in his most meditative, cosmic form.\n\n**Thaat:** Bhairav\n**Time:** Early morning, dawn (5–8 AM)\n**Rasa:** Karuna, Shanta (compassion, peace, deep spirituality)\n**Season:** Winter, early spring\n\n**Notes used:** Komal Re, Shuddha Ga, Shuddha Ma, Shuddha Pa, Komal Dha, Shuddha Ni\n(Komal Re and Komal Dha are the characteristic notes)\n\n**Aroha:** S r G M P d N Ṡ\n**Avaroha:** Ṡ N d P M G r S\n\n**Pakad:** G r S — d P M G r S\n(This movement G-r-S, touching Komal Re then resolving to Sa, is Bhairav's soul)\n\n**Vadi:** Dha (komal)\n**Samvadi:** Re (komal)\n\n**Emotional character:**\nBhairav is not sad — it is vast. It evokes the stillness of pre-dawn, dew on leaves, smoke from incense. The komal Re and komal Dha create a particular ache — not grief, but profound peace.\n\n**Ornament advice:** Both Komal Re and Komal Dha are sung with **andolan** (gentle oscillation). This oscillation is not optional — it is the Raga's character.\n\n**Listen to:** Ustad Vilayat Khan — Raga Bhairav (sitar), Pandit Bhimsen Joshi — Raga Bhairav (vocal)"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which two notes give Raga Bhairav its characteristic sound?",
+      "options": [
+        "Komal Ga and Komal Ni",
+        "Komal Re and Komal Dha",
+        "Tivra Ma and Komal Ni",
+        "Komal Ga and Tivra Ma"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Raga Bhairav is sung at:",
+      "options": [
+        "Midnight",
+        "Early morning / dawn",
+        "Evening",
+        "Afternoon"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "The ornament 'Andolan' (gentle oscillation) is essential on which notes in Bhairav?",
+      "options": [
+        "Sa and Pa",
+        "Ga and Ma",
+        "Komal Re and Komal Dha",
+        "Ni and Sa"
+      ],
+      "correct": 2
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

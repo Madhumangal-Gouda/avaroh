@@ -1,0 +1,99 @@
+{
+  "id": "ch-063",
+  "partId": "part-06",
+  "number": 63,
+  "type": "tala",
+  "title": "Tala Dadra",
+  "duration": "25 min",
+  "icon": "💃",
+  "tags": [
+    "tala",
+    "dadra"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Tala Dadra** (ताल Dadra) — **6 matras**\n\nSix-beat light classical tala — thumri, dadra, folk-tinged semi-classical.\n\n**Genre:** Thumri, dadra, light classical\n**Laya:** Madhya — lyrical, not rushed\n\n> Part II Ch 9 introduced tala concepts. This chapter goes deep on one cycle."
+    },
+    {
+      "id": "structure",
+      "title": "Structure & Vibhags",
+      "content": "**Matras:** 6\n**Vibhags:** Vibhag 1: 3 matras · Vibhag 2: 3 matras\n\n**Hand gestures:** Clap: 1 (Sam) · Wave: 4 (khali)\n\n**Sam** is beat 1 — the point of resolution. Singer and tabla must arrive together at Sam.\n\n{{illustration:tala-beats:dadra}}"
+    },
+    {
+      "id": "bols",
+      "title": "Tabla Bols",
+      "content": "**Bols by vibhag:**\n• ~~Dha Dhin Na~~\n• ~~Dha Tu Na~~\n\n**Practice:** Speak bols aloud while keeping tala with hands — one avartan at vilambit speed first."
+    },
+    {
+      "id": "counting",
+      "title": "Clapping & Counting",
+      "content": "**Clap: 1 (Sam) · Wave: 4 (khali)**\n\n**Counting drill:**\n1. Count 1–6 repeatedly without clapping\n2. Add clap/wave on tali/khali beats only\n3. Add bols with mouth\n4. Only then sing on top\n\n**Common mistake:** Losing Sam after improvisation — always return to beat 1 with confidence."
+    },
+    {
+      "id": "player",
+      "title": "Tala Player",
+      "content": "**Interactive practice** — use the player below. Start at vilambit BPM, then madhya when stable.\n\n{{widget:tala-player:dadra}}"
+    },
+    {
+      "id": "riyaz",
+      "title": "Daily Riyaz",
+      "content": "**Suggested routine:**\n• Clap 1, wave 4 — only two gestures per cycle\n• Sing thumri-style long notes across 6 beats\n• Pair with Khamaj/Kafi ang ragas\n\n**Riyaz tab:** Part VI talas appear in your daily plan after Ch 59. Clap 5 min before sargam."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Dadra has how many matras?",
+      "options": [
+        "6",
+        "8",
+        "16",
+        "12"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Dadra has how many beats?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "12"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Sam is:",
+      "options": [
+        "Beat 1 — point of resolution",
+        "The last beat",
+        "Khali only",
+        "Optional"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Khali is marked by:",
+      "options": [
+        "Clap",
+        "Wave of hand",
+        "Foot stamp",
+        "Silence only"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before singing with tala you should:",
+      "options": [
+        "Skip counting",
+        "Internalize clap pattern first",
+        "Start at drut",
+        "Ignore Sam"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

@@ -1,19 +1,28 @@
 import "./globals.css";
+import ThemeInit from "@/components/ThemeInit";
+import { APP_DESCRIPTION, APP_NAME } from "@/lib/brand.js";
 
 export const metadata = {
-  title: "Sangeet Guru — Hindustani Vocal",
-  description: "Learn Indian classical singing from beginner to Khayal — local, offline-first.",
+  title: `${APP_NAME} — Hindustani Vocal`,
+  description: APP_DESCRIPTION,
   manifest: "/manifest.json",
+  icons: {
+    icon: "/logo.svg",
+    apple: "/logo.svg",
+  },
   appleWebApp: {
     capable: true,
-    title: "Sangeet Guru",
+    title: APP_NAME,
   },
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <body>{children}</body>
+    <html lang="en" data-theme="dark" suppressHydrationWarning>
+      <body>
+        <ThemeInit />
+        {children}
+      </body>
     </html>
   );
 }

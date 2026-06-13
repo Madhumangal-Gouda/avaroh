@@ -1,0 +1,122 @@
+{
+  "id": "ch-049",
+  "partId": "part-05",
+  "number": 49,
+  "type": "raga",
+  "title": "Raga Charukeshi",
+  "duration": "28 min",
+  "icon": "🌊",
+  "tags": [
+    "raga",
+    "charukeshi",
+    "kafi"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Charukeshi** — Thaat **Kafi** · Sampoorna–Sampoorna\n\nCharukeshi merges Carnatic and Hindustani traditions — multiple komal swaras with poignant evening colour.\n\n**Thaat chapter:** Part IV Ch 25 (Kafi)\n\n{{illustration:raga-card:Charukeshi}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** Komal Ga, Re, Dha (Carnatic hybrid)\n\n**Aroha:**\n~~S r g M P d n Ṡ~~\n\n**Avaroha:**\n~~Ṡ n d P M g r S~~\n\n**Pakad:**\n~~g M P — d n P — M g r S~~\n\n**Vadi:** Ma · **Samvadi:** Sa"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Evening / night\n**Season:** All seasons\n**Rasa / mood:** Karuna — poignant beauty\n\n**Chalan (movement rules):**\nPoignant meend on g M P d n. Emotional raga — not folk-light like Kafi."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~g M P — opening~~\n• ~~d n P M g r S — descent~~\n• ~~M P d n — depth zone~~\n\n**Sargam line:**\n~~S r g M P d n Ṡ | Ṡ n d P M g r S~~"
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Emotional slow taans — Charukeshi is feeling-first.\n\n**Raga-specific alankars:**\n• ~~g M P | M P d | P d n — Charukeshi cells~~\n\n**Studio:** Set tanpura Sa — Multiple komal swaras — poignant evening; Ma vadi."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Folk-light Kafi treatment\n• Rushing poignant alap\n• Flat komal swaras\n\n**Practice routine:**\n• 10 min: komal swara meend drill\n• Compare Kafi vs Charukeshi\n• Evening listening"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Charukeshi** — Pandit Jasraj · Poignant hybrid raga\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Charukeshi belongs to thaat:",
+      "options": [
+        "Kafi",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Charukeshi vadi is:",
+      "options": [
+        "Ma",
+        "Sa",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Charukeshi pakad includes:",
+      "options": [
+        "g M P",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Charukeshi has influences from:",
+      "options": [
+        "Only dhrupad",
+        "Carnatic and Hindustani",
+        "Only folk",
+        "Western classical"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Charukeshi",
+    "thaat": "Kafi",
+    "time": "Evening / night",
+    "mood": "Karuna — poignant beauty",
+    "season": "All seasons",
+    "aroha": "S r g M P d n Ṡ",
+    "avaroha": "Ṡ n d P M g r S",
+    "pakad": "g M P — d n P — M g r S",
+    "vadi": "Ma",
+    "samvadi": "Sa"
+  },
+  "listening": [
+    {
+      "title": "Raga Charukeshi",
+      "artist": "Pandit Jasraj",
+      "notes": "Poignant hybrid raga"
+    }
+  ]
+}

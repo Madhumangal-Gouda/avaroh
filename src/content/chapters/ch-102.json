@@ -1,0 +1,70 @@
+{
+  "id": "ch-102",
+  "partId": "part-11",
+  "number": 102,
+  "type": "reference",
+  "title": "Kirana Gharana",
+  "duration": "22 min",
+  "icon": "🌙",
+  "tags": [
+    "gharana",
+    "kirana"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Kirana Gharana Gharana** — Abdul Karim Khan; slow meditative alap"
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Style:** Sustained notes, emotional depth\n\n**Major artists:** Bhimsen Joshi, Gangubai Hangal"
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Bhimsen Joshi — Puriya Dhanashri**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Kirana Gharana gharana is known for:",
+      "options": [
+        "Sustained notes, emotional depth",
+        "Film only",
+        "Carnatic",
+        "No vocal"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Bhimsen Joshi — Puriya Dhanashri",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

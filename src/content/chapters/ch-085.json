@@ -1,0 +1,70 @@
+{
+  "id": "ch-085",
+  "partId": "part-08",
+  "number": 85,
+  "type": "lesson",
+  "title": "Thumri",
+  "duration": "22 min",
+  "icon": "💃",
+  "tags": [
+    "gayaki",
+    "thumri"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Thumri** — semi-classical shringara expression, bol-banav (playing with lyrics)."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Tala:** Teentaal, Ektaal, or Deepchandi. Emphasis on one word stretched across many swaras.\n\n**Artists:** Girija Devi, Siddheshwari Devi."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Girija Devi thumri in Khamaj ang**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Thumri emphasizes:",
+      "options": [
+        "Lyric expression",
+        "Only speed",
+        "No emotion",
+        "Harmony"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Girija Devi thumri in Khamaj ang",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

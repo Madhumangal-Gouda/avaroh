@@ -1,0 +1,74 @@
+{
+  "id": "ch-115",
+  "partId": "part-12",
+  "number": 115,
+  "type": "reference",
+  "title": "Pandit Jasraj",
+  "duration": "22 min",
+  "icon": "🕉️",
+  "tags": [
+    "master"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Pandit Jasraj** — Mewati gharana"
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Musical style:** Devotional depth, hridya swara concept\n\n> Cross-link: Part XI gharana chapters."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Darbari**\n• **Bhajan**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Pandit Jasraj is associated with:",
+      "options": [
+        "Mewati gharana",
+        "Film only",
+        "Carnatic",
+        "Tabla"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Darbari",
+      "artist": "",
+      "notes": ""
+    },
+    {
+      "title": "Bhajan",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

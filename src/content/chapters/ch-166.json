@@ -1,0 +1,55 @@
+{
+  "id": "ch-166",
+  "partId": "part-05",
+  "number": 166,
+  "legacyLessonId": 18,
+  "type": "lesson",
+  "title": "Raga Desh — The Monsoon Raga",
+  "duration": "25 min",
+  "icon": "🌧️",
+  "tags": [
+    "legacy",
+    "raga"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Raga Desh** (राग देश) is one of India's most beloved and accessible Ragas, associated with the joy and longing of the monsoon.\n\n**Thaat:** Khamaj\n**Time:** Late night, 9 PM – midnight\n**Season:** Monsoon (Varsha Ritu) — primarily\n**Rasa:** Shringara (joy of reunion, romantic longing)\n\n**Notes:** Komal Ni in descent only (both Ni used)\n\n**Aroha:** S R M P N Ṡ (Ga skipped, both Ni possible)\n**Avaroha:** Ṡ N D P M G R S\n\n**Pakad:** R M P — N D P — M G R S\n\n**Vadi:** Re\n**Samvadi:** Pa\n\n**Cultural significance:**\nRaga Desh inspired some of India's most famous songs. The national song \"Vande Mataram\" is set in Desh. Tagore's \"Aaji Bari Jao Na\" and countless thumris draw from this Raga. The sound of Desh IS the sound of rain in Indian musical culture.\n\n**Singing tip:** Desh has a lightness and joy that Bhairav does not. The movement should feel like raindrops — playful, quick, then tender. Don't sing Desh slowly and heavily. It wants to dance.\n\n**Characteristic movement:** The jump from Ma to Pa to Ni (M P N) in the ascent is unmistakably Desh. Practice this leap cleanly."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Desh is primarily associated with which season?",
+      "options": [
+        "Winter",
+        "Spring",
+        "Summer",
+        "Monsoon"
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Which national song/composition is set in Raga Desh?",
+      "options": [
+        "Jana Gana Mana",
+        "Vande Mataram",
+        "Saare Jahan Se Achha",
+        "Ae Mere Watan Ke Logo"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "The characteristic ascending leap in Desh is:",
+      "options": [
+        "S R G",
+        "G M P",
+        "M P N",
+        "P D N"
+      ],
+      "correct": 2
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

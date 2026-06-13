@@ -1,0 +1,55 @@
+{
+  "id": "ch-136",
+  "partId": "part-06",
+  "number": 136,
+  "legacyLessonId": 19,
+  "type": "lesson",
+  "title": "Tala System — Understanding Cycles",
+  "duration": "25 min",
+  "icon": "⏱️",
+  "tags": [
+    "legacy",
+    "tala"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Tala** (ताल) is the rhythmic framework of Indian Classical music — a cycle of beats that repeats indefinitely throughout a performance.\n\n**Key concepts:**\n\n**Matra** — A single beat (like a pulse)\n**Vibhag** — A group of beats (like a bar in Western music)\n**Sam** (सम) — The FIRST beat of the cycle. The most important moment. The point of resolution and return.\n**Khali** (खाली) — \"Empty\" beat — played differently (wave of hand instead of clap, thinner tabla sound). Creates tension.\n**Tali** — A clap point (marks the beginning of a vibhag)\n\n**How to keep Tala with hands:**\nIn Indian music, audiences and students keep Tala with hand gestures:\n• **Tali** = Clap\n• **Khali** = Wave of hand (palm facing out)\n• **Counting on fingers** for internal vibhags\n\n**The relationship between singer and tabla:**\nThe tabla player and singer are in constant dialogue. The tabla follows the singer's mood but also challenges them. At Sam, both must arrive together — this is the moment of satisfaction. Missing Sam is the cardinal error.\n\n**Laya (लय) — Tempo:**\n• **Vilambit** — Very slow (emotional, meditative)\n• **Madhya** — Medium tempo\n• **Drut** — Fast tempo (energetic, technically demanding)\n• **Ati-drut** — Very fast (virtuosic)"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is 'Sam' in Tala?",
+      "options": [
+        "Any beat",
+        "The last beat",
+        "The first, most important beat",
+        "A type of tempo"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "'Khali' is marked by:",
+      "options": [
+        "A clap",
+        "A wave of the hand",
+        "Counting on fingers",
+        "Stomping the foot"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "'Vilambit' laya means:",
+      "options": [
+        "Very fast",
+        "Medium tempo",
+        "Very slow",
+        "Irregular tempo"
+      ],
+      "correct": 2
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

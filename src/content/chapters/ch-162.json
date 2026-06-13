@@ -1,0 +1,55 @@
+{
+  "id": "ch-162",
+  "partId": "part-05",
+  "number": 162,
+  "legacyLessonId": 14,
+  "type": "lesson",
+  "title": "Raga Yaman — Your First Raga",
+  "duration": "35 min",
+  "icon": "🌅",
+  "tags": [
+    "legacy",
+    "raga"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Raga Yaman** (राग यमन) is traditionally the first Raga taught to every Hindustani student. It is beautiful, accessible, and complete.\n\n**Thaat:** Kalyan\n**Time:** Evening, 6–9 PM (sunset)\n**Rasa:** Shringara (romantic beauty, longing, peace)\n**Season:** All seasons\n**Jati:** Sampoorna-Sampoorna (all 7 notes, both ways)\n\n**The defining feature:** Tivra Ma (raised Ma, M̄). All other swaras are shuddha.\n\n**Aroha:** N' R G M̄ D N Ṡ\n(Starting from lower Ni, reaching upper Sa)\n\n**Avaroha:** Ṡ N D M̄ G R S\n\n**Pakad (signature phrase):** N R G M̄ D — this is unmistakably Yaman.\n\n**Vadi:** Ga (Ga is the emotional center)\n**Samvadi:** Ni\n\n**How to sing Yaman — approach notes:**\n• Re and Ga are approached with Kan swara from Ni below\n• Tivra Ma must be clearly shuddha Ma avoided — any Ma♮ destroys the Raga\n• Slow, lyrical movement — Yaman demands patience\n• Evening light, longing, beauty — let that be your mental image\n\n**Famous recordings to study:**\n• Pandit Jasraj — Raga Yaman (any recording)\n• Ustad Rashid Khan — Raga Yaman Vilambit\n• Kumar Gandharv — Raga Yaman"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What makes Raga Yaman unique among all Ragas?",
+      "options": [
+        "It has Komal Re",
+        "It has Tivra Ma (raised Ma)",
+        "It uses only 5 notes",
+        "It has Komal Ga"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Raga Yaman is prescribed for which time?",
+      "options": [
+        "Dawn",
+        "Late morning",
+        "Evening 6–9 PM",
+        "Midnight"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "The Pakad (signature) of Raga Yaman is:",
+      "options": [
+        "S G M P",
+        "N R G M̄ D",
+        "G M D N",
+        "R G M G R S"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

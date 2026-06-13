@@ -1,0 +1,75 @@
+{
+  "id": "ch-082",
+  "partId": "part-08",
+  "number": 82,
+  "type": "lesson",
+  "title": "Khayal",
+  "duration": "22 min",
+  "icon": "🎤",
+  "tags": [
+    "gayaki",
+    "khayal"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Khayal** (ख़याल) — dominant Hindustani vocal form: vilambit then drut, bandish-based improvisation."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Structure:** Alap → Vilambit khayal (Ektaal/Tilwada) → Drut khayal (Teentaal) → optional Tarana.\n\n{{illustration:khayal-structure}}\n\n**Bandish:** Sthayi (lower) + Antara (upper). Always return to bandish mukhda."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Bhimsen Joshi — vilambit Yaman**\n• **Rashid Khan — drut khayal**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Khayal bandish has:",
+      "options": [
+        "Sthayi and Antara",
+        "Only tabla",
+        "No raga",
+        "English lyrics"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Bhimsen Joshi — vilambit Yaman",
+      "artist": "",
+      "notes": ""
+    },
+    {
+      "title": "Rashid Khan — drut khayal",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

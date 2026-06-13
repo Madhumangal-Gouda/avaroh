@@ -1,0 +1,132 @@
+{
+  "id": "ch-037",
+  "partId": "part-05",
+  "number": 37,
+  "type": "raga",
+  "title": "Raga Kedar",
+  "duration": "28 min",
+  "icon": "🏔️",
+  "tags": [
+    "raga",
+    "kedar",
+    "kalyan"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Kedar** — Thaat **Kalyan** · Sampoorna–Sampoorna\n\nKedar is associated with Lord Shiva and Himalayan devotion. The repeated M P M P (shuddha Ma then Pa) is its signature — distinct from Yaman.\n\n**Thaat chapter:** Part IV Ch 20 (Kalyan)\n\n{{illustration:raga-card:Kedar}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** Tivra Ma; characteristic Ma usage\n\n**Aroha:**\n~~S R G M' P M P D N Ṡ~~\n\n**Avaroha:**\n~~Ṡ N D P M' G R S~~\n\n**Pakad:**\n~~M' P M P — D N R S~~\n\n**Vadi:** Ma · **Samvadi:** Sa"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Night, 9 PM–midnight\n**Season:** All seasons\n**Rasa / mood:** Shanta, Bhakti — devotional depth\n\n**Chalan (movement rules):**\nTivra Ma in Kalyan framework but with shuddha Ma also appearing in M P M P pattern. Devotional gravity."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~M' P M P — signature cell~~\n• ~~D N R S — resolve phrase~~\n• ~~G M' P D N Ṡ — ascent~~\n\n**Sargam line:**\n~~S R G M' P M P D N Ṡ | Ṡ N D P M' G R S~~"
+    },
+    {
+      "id": "bandish",
+      "title": "Bandish",
+      "content": "**Taal:** Teentaal\n\n**Sthayi:**\n~~M' P M P — D N R S~~\n\n**Antara:**\n~~Ṡ N D P — M' G R S~~\n\n> Study slowly with tanpura before adding tabla. Landing on Sam is part of the bandish discipline."
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Devotional taans — emphasize M P M P motif.\n\n**Raga-specific alankars:**\n• ~~M' P M P | P D N | N R S — motif drills~~\n\n**Studio:** Set tanpura Sa — Kalyan + M P M P motif — both Ma' and Ma appear."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Confusing with Yaman (no M P M P in Yaman)\n• Ignoring shuddha Ma in pattern\n• Casual treatment — Kedar is serious\n\n**Practice routine:**\n• 15 min: M P M P cell drill\n• 10 min: Kalyan thaat then Kedar pakad\n• Bhajan-style listening"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Kedar** — Pandit Jasraj · M P M P reference\n• **Raga Kedar** — Pandit Bhimsen Joshi · Devotional depth\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Kedar belongs to thaat:",
+      "options": [
+        "Kalyan",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Kedar vadi is:",
+      "options": [
+        "Ma",
+        "Sa",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Kedar pakad includes:",
+      "options": [
+        "M' P M P",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Kedar's signature pattern is:",
+      "options": [
+        "N R G M' D",
+        "M' P M P",
+        "G r S",
+        "R M P N"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Kedar",
+    "thaat": "Kalyan",
+    "time": "Night, 9 PM–midnight",
+    "mood": "Shanta, Bhakti — devotional depth",
+    "season": "All seasons",
+    "aroha": "S R G M' P M P D N Ṡ",
+    "avaroha": "Ṡ N D P M' G R S",
+    "pakad": "M' P M P — D N R S",
+    "vadi": "Ma",
+    "samvadi": "Sa"
+  },
+  "listening": [
+    {
+      "title": "Raga Kedar",
+      "artist": "Pandit Jasraj",
+      "notes": "M P M P reference"
+    },
+    {
+      "title": "Raga Kedar",
+      "artist": "Pandit Bhimsen Joshi",
+      "notes": "Devotional depth"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "ch-052",
+  "partId": "part-05",
+  "number": 52,
+  "type": "raga",
+  "title": "Raga Alhaiya Bilawal",
+  "duration": "28 min",
+  "icon": "☀️",
+  "tags": [
+    "raga",
+    "alhaiya-bilawal",
+    "bilawal"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Alhaiya Bilawal** — Thaat **Bilawal** · Sampoorna–Sampoorna\n\nAlhaiya Bilawal is the flagship morning Bilawal raga — bright, devotional, with N R G approach.\n\n**Thaat chapter:** Part IV Ch 19 (Bilawal)\n\n{{illustration:raga-card:Alhaiya Bilawal}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** All shuddha with characteristic N R G\n\n**Aroha:**\n~~S R G M P D N Ṡ~~\n\n**Avaroha:**\n~~Ṡ N D P M G R S~~\n\n**Pakad:**\n~~N R G — M P D P M G R S~~\n\n**Vadi:** Ga · **Samvadi:** Ni"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Morning\n**Season:** All seasons\n**Rasa / mood:** Shanta, Bhakti — bright devotion\n\n**Chalan (movement rules):**\nAll shuddha. N R G opening like Yaman but with shuddha Ma. Morning brightness."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~N R G — Bilawal opening~~\n• ~~M P D N Ṡ — ascent~~\n• ~~N D P M G R S — descent~~\n\n**Sargam line:**\n~~S R G M P D N Ṡ | Ṡ N D P M G R S~~"
+    },
+    {
+      "id": "bandish",
+      "title": "Bandish",
+      "content": "**Taal:** Teentaal\n\n**Sthayi:**\n~~N R G M P — D P M G R S~~\n\n**Antara:**\n~~Ṡ N D P — M G R S~~\n\n> Study slowly with tanpura before adding tabla. Landing on Sam is part of the bandish discipline."
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Bright morning sapaat taans.\n\n**Raga-specific alankars:**\n• ~~N R G | R G M | G M P — Bilawal cells~~\n\n**Studio:** Set tanpura Sa — All shuddha morning — N R G approach; not Yaman."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Using tivra Ma (that's Yaman)\n• Evening treatment\n• Weak N R G approach\n\n**Practice routine:**\n• 10 min: Bilawal thaat (Part IV Ch 19)\n• 10 min: N R G drill\n• Morning riyaz"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Alhaiya Bilawal** — Pandit Jasraj · Morning Bilawal\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Alhaiya Bilawal belongs to thaat:",
+      "options": [
+        "Bilawal",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Alhaiya Bilawal vadi is:",
+      "options": [
+        "Ga",
+        "Ni",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Alhaiya Bilawal pakad includes:",
+      "options": [
+        "N R G",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Alhaiya Bilawal uses:",
+      "options": [
+        "Tivra Ma",
+        "All shuddha swaras",
+        "Komal Ga and Ni",
+        "No Pa"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Alhaiya Bilawal",
+    "thaat": "Bilawal",
+    "time": "Morning",
+    "mood": "Shanta, Bhakti — bright devotion",
+    "season": "All seasons",
+    "aroha": "S R G M P D N Ṡ",
+    "avaroha": "Ṡ N D P M G R S",
+    "pakad": "N R G — M P D P M G R S",
+    "vadi": "Ga",
+    "samvadi": "Ni"
+  },
+  "listening": [
+    {
+      "title": "Raga Alhaiya Bilawal",
+      "artist": "Pandit Jasraj",
+      "notes": "Morning Bilawal"
+    }
+  ]
+}

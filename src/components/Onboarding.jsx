@@ -10,6 +10,8 @@ import {
   MINUTES_OPTIONS,
 } from "@/lib/profile";
 import { SA_PITCH_OPTIONS } from "@/lib/pitch";
+import AppBrand from "@/components/AppBrand.jsx";
+import CustomSelect from "@/components/ui/CustomSelect";
 
 export default function Onboarding({ onComplete }) {
   const [step, setStep] = useState(0);
@@ -27,11 +29,7 @@ export default function Onboarding({ onComplete }) {
 
   return (
     <div className="onboarding">
-      <div className="onboarding-hero">
-        <div style={{ fontSize: "2.5rem", marginBottom: "0.5rem" }}>🎵</div>
-        <h1>Sangeet Guru</h1>
-        <p>Your personal Hindustani vocal gurukul — at home, on your schedule.</p>
-      </div>
+      <AppBrand className="onboarding-brand" />
 
       <div className="onboarding-steps">
         {Array.from({ length: steps }).map((_, i) => (
@@ -91,17 +89,11 @@ export default function Onboarding({ onComplete }) {
             </div>
             <div className="field">
               <label>Sa pitch (tanpura)</label>
-              <select
-                className="select"
+              <CustomSelect
                 value={profile.saPitch}
-                onChange={(e) => update({ saPitch: Number(e.target.value) })}
-              >
-                {SA_PITCH_OPTIONS.map((o) => (
-                  <option key={o.hz} value={o.hz}>
-                    {o.label}
-                  </option>
-                ))}
-              </select>
+                onChange={(hz) => update({ saPitch: Number(hz) })}
+                options={SA_PITCH_OPTIONS.map((o) => ({ value: o.hz, label: o.label }))}
+              />
             </div>
             <div style={{ display: "flex", gap: "0.5rem" }}>
               <button className="btn btn-ghost" onClick={() => setStep(0)}>
@@ -163,7 +155,7 @@ export default function Onboarding({ onComplete }) {
         {step === 3 && (
           <>
             <h2 className="card-title">Your goal</h2>
-            <p className="card-sub">Everything stays on your device — no account, no cloud.</p>
+            <p className="card-sub">Everything stays on your device by default. Optional Google Drive backup after sign-in.</p>
             <div className="field">
               <div className="chip-group" style={{ flexDirection: "column", alignItems: "stretch" }}>
                 {GOAL_OPTIONS.map((o) => (

@@ -1,0 +1,55 @@
+{
+  "id": "ch-139",
+  "partId": "part-06",
+  "number": 139,
+  "legacyLessonId": 22,
+  "type": "lesson",
+  "title": "Layakari — Rhythmic Play",
+  "duration": "30 min",
+  "icon": "🎲",
+  "tags": [
+    "legacy",
+    "tala"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Layakari** (लयकारी) is the art of rhythmic subdivision and play — singing the same melody in different rhythmic patterns within the same Tala cycle.\n\n**The basic subdivisions:**\n\n**Barabar Laya (1:1)** — One note per beat. The baseline.\n\n**Dugun (2:1)** — Two notes per beat. Doubles the speed within the same tempo. The Tala cycle remains unchanged; you simply sing twice as many notes.\n\n**Tigun (3:1)** — Three notes per beat. Triplet feel.\n\n**Chaugun (4:1)** — Four notes per beat. Very fast feeling at Vilambit tempo.\n\n**How to practice Layakari:**\n1. Set a Tala (Teentaal) at Vilambit tempo\n2. Sing a simple phrase in Barabar (S R G M, one per beat)\n3. Now sing it in Dugun (S R G M twice as fast, still arriving at Sam)\n4. The challenge: You must always land on Sam precisely\n\n**Tihai** (तिहाई) — A rhythmic device where a phrase is sung exactly 3 times, ending precisely on Sam. This is one of the most satisfying moments in Indian Classical Music — performer and audience both know where Sam is, and the Tihai's landing is a moment of shared joy.\n\n**Example Tihai:** If Sam is at beat 1, a Tihai phrase P repeated 3 times should end exactly at beat 1. This requires mathematical calculation combined with musical instinct."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "'Dugun' means singing at:",
+      "options": [
+        "Half speed",
+        "Normal speed",
+        "Double speed",
+        "Triple speed"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "A 'Tihai' is a phrase sung:",
+      "options": [
+        "Once loudly",
+        "Twice then stopping",
+        "Exactly 3 times, landing on Sam",
+        "4 times in a cycle"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "In Layakari, which must ALWAYS stay consistent?",
+      "options": [
+        "The speed of notes",
+        "The Tala cycle and Sam",
+        "The number of notes",
+        "The pitch"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

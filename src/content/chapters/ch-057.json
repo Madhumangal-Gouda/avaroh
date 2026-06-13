@@ -1,0 +1,127 @@
+{
+  "id": "ch-057",
+  "partId": "part-05",
+  "number": 57,
+  "type": "raga",
+  "title": "Raga Gurjari Todi",
+  "duration": "28 min",
+  "icon": "🕉️",
+  "tags": [
+    "raga",
+    "gurjari-todi",
+    "todi"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Gurjari Todi** — Thaat **Todi** · Sampoorna–Sampoorna\n\nGurjari Todi is a variant of Todi — slightly different chalan from Miyan ki Todi, same thaat gravity.\n\n**Thaat chapter:** Part IV Ch 28 (Todi)\n\n{{illustration:raga-card:Gurjari Todi}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** Komal Re, Ga, Dha + tivra Ma\n\n**Aroha:**\n~~S r g M' P d N Ṡ~~\n\n**Avaroha:**\n~~Ṡ N d P M' g r S~~\n\n**Pakad:**\n~~r g M' — d N r S~~\n\n**Vadi:** Dha · **Samvadi:** Ga"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Morning\n**Season:** All seasons\n**Rasa / mood:** Bhakti, Karuna — devotional gravity\n\n**Chalan (movement rules):**\nTodi family andolan on r and g. Compare with Miyan ki Todi — Gurjari has distinct bandish tradition."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~r g M' — Todi family opening~~\n• ~~d N r S — resolve~~\n• ~~M' P d N — ascent~~\n\n**Sargam line:**\n~~S r g M' P d N Ṡ | Ṡ N d P M' g r S~~"
+    },
+    {
+      "id": "bandish",
+      "title": "Bandish",
+      "content": "**Taal:** Teentaal\n\n**Sthayi:**\n~~r g M' P — d N r S~~\n\n**Antara:**\n~~M' P d N — d P M' g r S~~\n\n> Study slowly with tanpura before adding tabla. Landing on Sam is part of the bandish discipline."
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Todi-family taans with persistent andolan.\n\n**Raga-specific alankars:**\n• ~~r g M' | M' P d | d N r S~~\n\n**Studio:** Set tanpura Sa — Todi thaat — andolan on r, g; Dha vadi."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Confusing with Miyan ki Todi chalan\n• Flat komal swaras\n• Non-morning practice\n\n**Practice routine:**\n• Compare Miyan ki Todi vs Gurjari Todi\n• 10 min: r g M' andolan\n• Morning riyaz"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Gurjari Todi** — Pandit Bhimsen Joshi · Todi variant\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Gurjari Todi belongs to thaat:",
+      "options": [
+        "Todi",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Gurjari Todi vadi is:",
+      "options": [
+        "Dha",
+        "Ga",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Gurjari Todi pakad includes:",
+      "options": [
+        "r g M'",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Gurjari Todi belongs to thaat:",
+      "options": [
+        "Poorvi",
+        "Todi",
+        "Bhairav",
+        "Kalyan"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Gurjari Todi",
+    "thaat": "Todi",
+    "time": "Morning",
+    "mood": "Bhakti, Karuna — devotional gravity",
+    "season": "All seasons",
+    "aroha": "S r g M' P d N Ṡ",
+    "avaroha": "Ṡ N d P M' g r S",
+    "pakad": "r g M' — d N r S",
+    "vadi": "Dha",
+    "samvadi": "Ga"
+  },
+  "listening": [
+    {
+      "title": "Raga Gurjari Todi",
+      "artist": "Pandit Bhimsen Joshi",
+      "notes": "Todi variant"
+    }
+  ]
+}

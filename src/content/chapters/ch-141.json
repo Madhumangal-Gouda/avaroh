@@ -1,0 +1,55 @@
+{
+  "id": "ch-141",
+  "partId": "part-09",
+  "number": 141,
+  "legacyLessonId": 24,
+  "type": "lesson",
+  "title": "Taan — The Art of Fast Passages",
+  "duration": "30 min",
+  "icon": "⚡",
+  "tags": [
+    "legacy",
+    "gayaki"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Taan** (तान) are fast melodic runs — the most technically demanding aspect of Khayal singing. A great Taan is like lightning — brilliant, precise, and over before you fully process it.\n\n**Types of Taan:**\n\n**Saral Taan** — Straight, stepwise movement. S R G M P D N Ṡ at high speed.\n\n**Koot Taan** — With jumps and leaps. Not stepwise — skips over notes.\n\n**Bol Taan** — Sung on the words of the Bandish, not on \"aa.\"\n\n**Gamak Taan** — Sung with Gamak ornament on each note — powerful, forceful.\n\n**Misra Taan** — Mixed patterns, combining different types.\n\n**Building Taan:**\nTaans are not practiced fast first. Build them slowly:\n1. Practice the pattern at Alap tempo (very slow)\n2. Gradually increase speed over weeks and months\n3. Each note must still be clearly defined at full speed\n4. The Taan must start and end on strong beats\n5. Landing on Sam after a Taan is the highest skill\n\n**The golden rule:** A muddy Taan at high speed is worse than a clean Taan at medium speed. Clarity over speed, always.\n\n**What separates masters:** At any speed, every note is audible, in-tune, and musical. Pandit Jasraj's Taans at 80 sound cleaner than most singers at 40."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is a 'Gamak Taan'?",
+      "options": [
+        "A slow, meditative run",
+        "A fast run sung with Gamak ornament on each note",
+        "A run on Bandish words",
+        "A stepwise ascending run"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "How should Taans be built?",
+      "options": [
+        "Always start fast",
+        "Practice fast patterns only",
+        "Build from slow, increasing speed gradually",
+        "Only in Taar saptak"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "'Bol Taan' means:",
+      "options": [
+        "Taan with jumps",
+        "Taan sung on Bandish words",
+        "Taan in Mandra saptak",
+        "Taan without ornaments"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

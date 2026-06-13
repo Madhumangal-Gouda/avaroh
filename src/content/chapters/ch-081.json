@@ -1,0 +1,70 @@
+{
+  "id": "ch-081",
+  "partId": "part-08",
+  "number": 81,
+  "type": "lesson",
+  "title": "Dhamar",
+  "duration": "22 min",
+  "icon": "🎪",
+  "tags": [
+    "gayaki",
+    "dhamar"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Dhamar** — Holi festival form in 14-beat Dhamar tala, swinging dhamar ang."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Link:** Part VI Ch 65 Dhamar tala · Part VIII dhrupad family.\n\n**Character:** Playful, rhythmic, devotional."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Dhrupad dhamar in Holi tradition**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Dhamar uses which tala?",
+      "options": [
+        "Teentaal",
+        "Dhamar 14-beat",
+        "Dadra",
+        "Rupak only"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Dhrupad dhamar in Holi tradition",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

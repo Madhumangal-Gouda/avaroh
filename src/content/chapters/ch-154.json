@@ -1,0 +1,55 @@
+{
+  "id": "ch-154",
+  "partId": "part-03",
+  "number": 154,
+  "legacyLessonId": 3,
+  "type": "lesson",
+  "title": "Setting Up Your Practice Space",
+  "duration": "12 min",
+  "icon": "🕯️",
+  "tags": [
+    "legacy",
+    "riyaz"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Riyaz** (रियाज़) — daily practice — is the foundation of everything. Before you sing a single note, set up your environment correctly.\n\n**The Tanpura — Your Sonic Foundation**\nThe tanpura is a 4-string drone instrument that sustains Sa, Pa, Sa, Sa continuously. It is not melody — it is the harmonic universe within which you sing. Every Indian Classical vocalist practices against a tanpura.\n\nFor now, use a **tanpura app** (iTanpura, Tanpura Droid, or the Studio tab in this app). Set it to a comfortable pitch for your voice:\n• Men: typically C, C#, or D (Sa at 130–147 Hz)\n• Women: typically G, G#, or A (Sa at 196–220 Hz)\n\n**Daily Riyaz Schedule (Beginner):**\n1. **Shruti Shuddhi** (10 min) — Sit quietly. Hum Sa with the tanpura. Just listen and match.\n2. **Sargam** (15 min) — Sing scales slowly, Sa Re Ga Ma Pa Dha Ni Sā\n3. **Alankars** (15 min) — Melodic patterns\n4. **Raga practice** (15 min) — Once you know a Raga\n5. **Listening** (15 min) — Active, attentive listening to a master\n\n**Golden Rules:**\n• Practice at the same time every day (morning is traditional)\n• Never rush. Slow is correct. Fast is a reward.\n• One hour daily beats five hours on weekends\n• Your voice needs rest. Never strain."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is the purpose of the Tanpura?",
+      "options": [
+        "It plays melody",
+        "It keeps time/rhythm",
+        "It provides a harmonic drone foundation",
+        "It replaces the teacher"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "For male voices, Sa is typically around:",
+      "options": [
+        "440 Hz",
+        "220 Hz",
+        "130–147 Hz",
+        "80 Hz"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "'Riyaz' means:",
+      "options": [
+        "A type of Raga",
+        "Daily disciplined practice",
+        "Morning prayer",
+        "A musical scale"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

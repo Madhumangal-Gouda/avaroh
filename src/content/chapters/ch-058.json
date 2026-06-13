@@ -1,0 +1,122 @@
+{
+  "id": "ch-058",
+  "partId": "part-05",
+  "number": 58,
+  "type": "raga",
+  "title": "Raga Deshkar",
+  "duration": "28 min",
+  "icon": "🌻",
+  "tags": [
+    "raga",
+    "deshkar",
+    "bilawal"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Deshkar** — Thaat **Bilawal** · Audav–Audav\n\nDeshkar is the morning counterpart to Desh — same pentatonic shape as Bhoopali but Bilawal thaat association. Bright, simple.\n\n**Thaat chapter:** Part IV Ch 19 (Bilawal)\n\n{{illustration:raga-card:Deshkar}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** All shuddha (Ma and Ni omitted)\n\n**Aroha:**\n~~S R G P D Ṡ~~\n\n**Avaroha:**\n~~Ṡ D P G R S~~\n\n**Pakad:**\n~~G R S — P D P G R S~~\n\n**Vadi:** Pa · **Samvadi:** Sa"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Morning\n**Season:** All seasons\n**Rasa / mood:** Shanta — bright simplicity\n\n**Chalan (movement rules):**\nPentatonic like Bhoopali — all shuddha, no Ma/Ni. Morning brightness, not monsoon Desh."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~G R S — opening~~\n• ~~R G P D Ṡ — ascent~~\n• ~~D P G R S — descent~~\n\n**Sargam line:**\n~~S R G P D Ṡ | Ṡ D P G R S~~"
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Simple morning sapaat — purity focus.\n\n**Raga-specific alankars:**\n• ~~G R S | R G P | P D Ṡ — Deshkar cells~~\n\n**Studio:** Set tanpura Sa — Bilawal pentatonic — like Bhoopali shape; Pa vadi."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Confusing with Desh (monsoon, different thaat)\n• Using Ma or Ni\n• Evening practice\n\n**Practice routine:**\n• Compare Desh vs Deshkar vs Bhoopali\n• 10 min: pentatonic drill\n• Morning riyaz"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Deshkar** — Pandit Jasraj · Morning pentatonic Bilawal\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Deshkar belongs to thaat:",
+      "options": [
+        "Bilawal",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Deshkar vadi is:",
+      "options": [
+        "Pa",
+        "Sa",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Deshkar pakad includes:",
+      "options": [
+        "G R S",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Deshkar is associated with:",
+      "options": [
+        "Monsoon night",
+        "Morning brightness",
+        "Midnight meditation",
+        "Holi folk"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Deshkar",
+    "thaat": "Bilawal",
+    "time": "Morning",
+    "mood": "Shanta — bright simplicity",
+    "season": "All seasons",
+    "aroha": "S R G P D Ṡ",
+    "avaroha": "Ṡ D P G R S",
+    "pakad": "G R S — P D P G R S",
+    "vadi": "Pa",
+    "samvadi": "Sa"
+  },
+  "listening": [
+    {
+      "title": "Raga Deshkar",
+      "artist": "Pandit Jasraj",
+      "notes": "Morning pentatonic Bilawal"
+    }
+  ]
+}

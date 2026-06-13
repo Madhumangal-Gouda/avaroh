@@ -1,0 +1,137 @@
+{
+  "id": "ch-036",
+  "partId": "part-05",
+  "number": 36,
+  "type": "raga",
+  "title": "Raga Darbari Kanada",
+  "duration": "28 min",
+  "icon": "🌑",
+  "tags": [
+    "raga",
+    "darbari-kanada",
+    "asavari"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Darbari Kanada** — Thaat **Asavari** · Sampoorna–Sampoorna\n\nMajestic night raga linked with Mughal court tradition. Deep andolan on komal Ga and Dha. Silence between phrases is part of the music.\n\n**Thaat chapter:** Part IV Ch 26 (Asavari)\n\n{{illustration:raga-card:Darbari Kanada}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** Komal Ga, Dha, Ni\n\n**Aroha:**\n~~S R g M P d n Ṡ~~\n\n**Avaroha:**\n~~Ṡ n d P M g R S~~\n\n**Pakad:**\n~~g M P — d n P — M g R S~~\n\n**Vadi:** Ma · **Samvadi:** Sa"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Late night, 9 PM–midnight\n**Season:** Winter nights\n**Rasa / mood:** Shanta — deep meditation\n\n**Chalan (movement rules):**\nExtremely vilambit. Each note unfolds slowly. Andolan on g and d mandatory. Volume at 50% in home practice."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~g M P — opening grave zone~~\n• ~~d n P M g R S — slow descent~~\n• ~~M P d n — night depth~~\n\n**Sargam line:**\n~~S R g M P d n Ṡ | Ṡ n d P M g R S — extremely slow~~"
+    },
+    {
+      "id": "bandish",
+      "title": "Bandish",
+      "content": "**Taal:** Jhaptal\n\n**Sthayi:**\n~~g M P d — n P M g R S~~\n\n**Antara:**\n~~M P d n — d P M g R S~~\n\n> Study slowly with tanpura before adding tabla. Landing on Sam is part of the bandish discipline."
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Advanced only — vilambit meend taans, never rushed drut early on.\n\n**Raga-specific alankars:**\n• ~~g M P | M P d | d n P — slow cells only~~\n• ~~Never fast alankars in Darbari riyaz~~\n\n**Studio:** Set tanpura Sa — Night Asavari ang — deep andolan on g and d; mandra resonance."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Rushing Darbari\n• Loud singing\n• Skipping andolan on komal Ga/Dha\n\n**Practice routine:**\n• 20 min: vilambit alap only — no taans first month\n• Practice at low volume\n• Listen to Amir Khan before singing"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Darbari Kanada** — Ustad Amir Khan · Definition of vilambit gayaki\n• **Raga Darbari Kanada** — Pandit Bhimsen Joshi · Agra ang depth\n• **Raga Darbari Kanada** — Ustad Bade Ghulam Ali Khan · Patiala depth\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Darbari Kanada belongs to thaat:",
+      "options": [
+        "Asavari",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Darbari Kanada vadi is:",
+      "options": [
+        "Ma",
+        "Sa",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Darbari Kanada pakad includes:",
+      "options": [
+        "g M P",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Darbari Kanada is prescribed for:",
+      "options": [
+        "Dawn",
+        "Late night",
+        "Noon",
+        "Rain only"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Darbari Kanada",
+    "thaat": "Asavari",
+    "time": "Late night, 9 PM–midnight",
+    "mood": "Shanta — deep meditation",
+    "season": "Winter nights",
+    "aroha": "S R g M P d n Ṡ",
+    "avaroha": "Ṡ n d P M g R S",
+    "pakad": "g M P — d n P — M g R S",
+    "vadi": "Ma",
+    "samvadi": "Sa"
+  },
+  "listening": [
+    {
+      "title": "Raga Darbari Kanada",
+      "artist": "Ustad Amir Khan",
+      "notes": "Definition of vilambit gayaki"
+    },
+    {
+      "title": "Raga Darbari Kanada",
+      "artist": "Pandit Bhimsen Joshi",
+      "notes": "Agra ang depth"
+    },
+    {
+      "title": "Raga Darbari Kanada",
+      "artist": "Ustad Bade Ghulam Ali Khan",
+      "notes": "Patiala depth"
+    }
+  ]
+}

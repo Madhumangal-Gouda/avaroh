@@ -1,0 +1,64 @@
+{
+  "id": "ch-119",
+  "partId": "part-13",
+  "number": 119,
+  "type": "assessment",
+  "title": "365-Day Riyaz Planner",
+  "duration": "22 min",
+  "icon": "📅",
+  "tags": [
+    "assessment",
+    "planner"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Year-long riyaz** — same time daily beats intensity spikes. This chapter maps the full curriculum across 365 days."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Philosophy:** Month 1–3 foundations · 4–6 thaats/ragas · 7–9 gayaki/improv · 10–12 mastery review.\n\n{{widget:riyaz-planner}}"
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "content": "**Exercises:**\n• Mark today in planner after riyaz\n• Never skip two consecutive days\n\n{{widget:riyaz-planner}}"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Daily riyaz should be:",
+      "options": [
+        "Same time when possible",
+        "Random only",
+        "Once a month",
+        "Never recorded"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

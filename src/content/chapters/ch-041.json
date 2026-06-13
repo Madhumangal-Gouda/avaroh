@@ -1,0 +1,122 @@
+{
+  "id": "ch-041",
+  "partId": "part-05",
+  "number": 41,
+  "type": "raga",
+  "title": "Raga Sohini",
+  "duration": "28 min",
+  "icon": "✨",
+  "tags": [
+    "raga",
+    "sohini",
+    "marwa"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Sohini** — Thaat **Marwa** · Sampoorna–Sampoorna (no Pa)\n\nSohini shares Marwa thaat but with a lighter, more luminous character — often sung late night with intimate shringara.\n\n**Thaat chapter:** Part IV Ch 24 (Marwa)\n\n{{illustration:raga-card:Sohini}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** Komal Re, tivra Ma\n\n**Aroha:**\n~~S r G M' D N Ṡ~~\n\n**Avaroha:**\n~~Ṡ N D M' G r S~~\n\n**Pakad:**\n~~N D M' G — r G M' D N~~\n\n**Vadi:** Re · **Samvadi:** Dha"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Late night / pre-dawn\n**Season:** All seasons\n**Rasa / mood:** Shringara — luminous intimacy\n\n**Chalan (movement rules):**\nSimilar note set to Marwa but softer approach. N D M' G phrase distinguishes Sohini."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~N D M' G — Sohini opening~~\n• ~~r G M' D N — characteristic arc~~\n• ~~G r S — gentle resolve~~\n\n**Sargam line:**\n~~S r G M' D N Ṡ | Ṡ N D M' G r S~~"
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Light, luminous taans — contrast with Marwa's austerity.\n\n**Raga-specific alankars:**\n• ~~N D M' G | r G M' | M' D N — Sohini cells~~\n\n**Studio:** Set tanpura Sa — Marwa thaat — lighter than Marwa; N D M' G pakad."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Confusing with Marwa pakad\n• Using Pa\n• Heavy treatment\n\n**Practice routine:**\n• Compare Marwa vs Sohini pakad side by side\n• 10 min: N D M' G cell\n• Late night listening"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Sohini** — Pandit Jasraj · Luminous late-night ang\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Sohini belongs to thaat:",
+      "options": [
+        "Marwa",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Sohini vadi is:",
+      "options": [
+        "Re",
+        "Dha",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Sohini pakad includes:",
+      "options": [
+        "N D M' G",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Sohini shares thaat with:",
+      "options": [
+        "Yaman",
+        "Marwa",
+        "Bilawal",
+        "Kafi"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Sohini",
+    "thaat": "Marwa",
+    "time": "Late night / pre-dawn",
+    "mood": "Shringara — luminous intimacy",
+    "season": "All seasons",
+    "aroha": "S r G M' D N Ṡ",
+    "avaroha": "Ṡ N D M' G r S",
+    "pakad": "N D M' G — r G M' D N",
+    "vadi": "Re",
+    "samvadi": "Dha"
+  },
+  "listening": [
+    {
+      "title": "Raga Sohini",
+      "artist": "Pandit Jasraj",
+      "notes": "Luminous late-night ang"
+    }
+  ]
+}

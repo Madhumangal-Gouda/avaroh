@@ -1,0 +1,54 @@
+{
+  "id": "ch-156",
+  "partId": "part-02",
+  "number": 156,
+  "legacyLessonId": 6,
+  "type": "lesson",
+  "title": "The 7 Shuddha Swaras",
+  "duration": "20 min",
+  "icon": "🎼",
+  "tags": [
+    "legacy"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "The foundation of all Indian Classical music are the **7 Shuddha (pure) swaras**:\n\n**Sa Re Ga Ma Pa Dha Ni** — and back to Sa (higher octave)\n\nFull names:\n• **Sa** — Shadja (षड्ज)\n• **Re** — Rishabha (ऋषभ)\n• **Ga** — Gandhara (गान्धार)\n• **Ma** — Madhyama (मध्यम)\n• **Pa** — Panchama (पञ्चम)\n• **Dha** — Dhaivata (धैवत)\n• **Ni** — Nishada (निषाद)\n\n**Critical rules:**\n• **Sa and Pa are ACHAL (fixed)**\n• Re, Ga, Ma, Dha, Ni are **Vikrit** — can be altered\n\n> See **Part I Ch 5** for the full swara chapter with komal/tivra and Western comparison."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which swaras are 'Achal'?",
+      "options": [
+        "Sa and Ma",
+        "Re and Ni",
+        "Sa and Pa",
+        "Ga and Dha"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "How many shuddha swaras are there?",
+      "options": [
+        "5",
+        "7",
+        "12",
+        "22"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "'Taar Saptak' refers to:",
+      "options": [
+        "Lower register",
+        "Middle register",
+        "Upper register",
+        "A type of Raga"
+      ],
+      "correct": 2
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

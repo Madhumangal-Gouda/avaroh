@@ -1,0 +1,132 @@
+{
+  "id": "ch-035",
+  "partId": "part-05",
+  "number": 35,
+  "type": "raga",
+  "title": "Raga Kafi",
+  "duration": "28 min",
+  "icon": "🌾",
+  "tags": [
+    "raga",
+    "kafi",
+    "kafi"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Kafi** — Thaat **Kafi** · Sampoorna–Sampoorna\n\nKafi carries folk and festival warmth — thumri and dadra use Kafi ang extensively. Approachable, human quality from komal Ga.\n\n**Thaat chapter:** Part IV Ch 25 (Kafi)\n\n{{illustration:raga-card:Kafi}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** Komal Ga and komal Ni\n\n**Aroha:**\n~~S R g M P D n Ṡ~~\n\n**Avaroha:**\n~~Ṡ n D P M g R S~~\n\n**Pakad:**\n~~n D P — M g R S~~\n\n**Vadi:** Ma · **Samvadi:** Sa"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Night / semi-classical\n**Season:** Spring, Holi\n**Rasa / mood:** Shringara — gentle folk joy\n\n**Chalan (movement rules):**\nLight touch — not Bhairav heaviness. n D P resolution. Thumri-style flexibility allowed in advanced study."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~g M P n Ṡ — tender ascent~~\n• ~~n D P M g R S — pakad~~\n• ~~M g R S — home phrase~~\n\n**Sargam line:**\n~~S R g M P D n Ṡ | Ṡ n D P M g R S~~"
+    },
+    {
+      "id": "bandish",
+      "title": "Bandish",
+      "content": "**Taal:** Keherwa\n\n**Sthayi:**\n~~g M P n — n D P M g R S~~\n\n**Antara:**\n~~Ṡ n D P — M g R S~~\n\n> Study slowly with tanpura before adding tabla. Landing on Sam is part of the bandish discipline."
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Folk-tinged taans — keep warmth.\n\n**Raga-specific alankars:**\n• ~~g M P | P D n | n D P — Kafi cells~~\n• ~~S R g M P D n Ṡ — full sargam~~\n\n**Studio:** Set tanpura Sa — Komal Ga and Ni — folk warmth, Ma vadi."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Making Kafi sound grave like Bhairav\n• Flat komal Ga\n• Ignoring thumri ang when appropriate\n\n**Practice routine:**\n• 10 min: Kafi thaat (Part IV Ch 25)\n• 10 min: dadra-style light phrases\n• Holi season: extra listening"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Kafi** — Girija Devi · Thumri in Kafi\n• **Raga Kafi** — Pandit Jasraj · Classical khayal\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Kafi belongs to thaat:",
+      "options": [
+        "Kafi",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Kafi vadi is:",
+      "options": [
+        "Ma",
+        "Sa",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Kafi pakad includes:",
+      "options": [
+        "n D P",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Kafi uses komal:",
+      "options": [
+        "Re and Dha",
+        "Ga and Ni",
+        "Re and Ga",
+        "Ma and Pa"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Kafi",
+    "thaat": "Kafi",
+    "time": "Night / semi-classical",
+    "mood": "Shringara — gentle folk joy",
+    "season": "Spring, Holi",
+    "aroha": "S R g M P D n Ṡ",
+    "avaroha": "Ṡ n D P M g R S",
+    "pakad": "n D P — M g R S",
+    "vadi": "Ma",
+    "samvadi": "Sa"
+  },
+  "listening": [
+    {
+      "title": "Raga Kafi",
+      "artist": "Girija Devi",
+      "notes": "Thumri in Kafi"
+    },
+    {
+      "title": "Raga Kafi",
+      "artist": "Pandit Jasraj",
+      "notes": "Classical khayal"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "ch-112",
+  "partId": "part-12",
+  "number": 112,
+  "type": "reference",
+  "title": "Gangubai Hangal",
+  "duration": "22 min",
+  "icon": "🌊",
+  "tags": [
+    "master"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Gangubai Hangal** — Kirana gharana"
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Musical style:** Deep mature voice, Kirana alap\n\n> Cross-link: Part XI gharana chapters."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Bhimpalasi**\n• **Bhairavi**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Gangubai Hangal is associated with:",
+      "options": [
+        "Kirana gharana",
+        "Film only",
+        "Carnatic",
+        "Tabla"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Bhimpalasi",
+      "artist": "",
+      "notes": ""
+    },
+    {
+      "title": "Bhairavi",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "ch-055",
+  "partId": "part-05",
+  "number": 55,
+  "type": "raga",
+  "title": "Raga Jhinjhoti",
+  "duration": "28 min",
+  "icon": "🎋",
+  "tags": [
+    "raga",
+    "jhinjhoti",
+    "khamaj"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Jhinjhoti** — Thaat **Khamaj** · Sampoorna–Sampoorna\n\nJhinjhoti is a light, playful Khamaj raga — thumri-friendly, gentle komal Ni.\n\n**Thaat chapter:** Part IV Ch 21 (Khamaj)\n\n{{illustration:raga-card:Jhinjhoti}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** Komal Ni primarily\n\n**Aroha:**\n~~S R G M P D n Ṡ~~\n\n**Avaroha:**\n~~Ṡ n D P M G R S~~\n\n**Pakad:**\n~~G M P — n D P — M G R S~~\n\n**Vadi:** Ga · **Samvadi:** Ni"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Evening / light classical\n**Season:** All seasons\n**Rasa / mood:** Shringara — playful tenderness\n\n**Chalan (movement rules):**\nLight Khamaj ang. G M P n D P — folk-tinged, not heavy Desh."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~G M P — light opening~~\n• ~~n D P M G R S — descent~~\n• ~~P D n Ṡ — gentle ascent~~\n\n**Sargam line:**\n~~S R G M P D n Ṡ | Ṡ n D P M G R S~~"
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Playful light taans — thumri ang acceptable.\n\n**Raga-specific alankars:**\n• ~~G M P | P D n | n D P — Jhinjhoti cells~~\n\n**Studio:** Set tanpura Sa — Khamaj light — komal Ni; playful Ga vadi."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Heavy classical treatment\n• Confusing with Desh\n• Ignoring komal Ni\n\n**Practice routine:**\n• 10 min: Khamaj thaat\n• Compare Desh vs Jhinjhoti\n• Light evening riyaz"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Jhinjhoti** — Girija Devi · Light thumri ang\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Jhinjhoti belongs to thaat:",
+      "options": [
+        "Khamaj",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Jhinjhoti vadi is:",
+      "options": [
+        "Ga",
+        "Ni",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Jhinjhoti pakad includes:",
+      "options": [
+        "G M P",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Jhinjhoti belongs to thaat:",
+      "options": [
+        "Kafi",
+        "Khamaj",
+        "Bilawal",
+        "Marwa"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Jhinjhoti",
+    "thaat": "Khamaj",
+    "time": "Evening / light classical",
+    "mood": "Shringara — playful tenderness",
+    "season": "All seasons",
+    "aroha": "S R G M P D n Ṡ",
+    "avaroha": "Ṡ n D P M G R S",
+    "pakad": "G M P — n D P — M G R S",
+    "vadi": "Ga",
+    "samvadi": "Ni"
+  },
+  "listening": [
+    {
+      "title": "Raga Jhinjhoti",
+      "artist": "Girija Devi",
+      "notes": "Light thumri ang"
+    }
+  ]
+}

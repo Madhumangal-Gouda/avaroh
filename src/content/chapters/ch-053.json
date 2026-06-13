@@ -1,0 +1,122 @@
+{
+  "id": "ch-053",
+  "partId": "part-05",
+  "number": 53,
+  "type": "raga",
+  "title": "Raga Chhayanat",
+  "duration": "28 min",
+  "icon": "🌤️",
+  "tags": [
+    "raga",
+    "chhayanat",
+    "kalyan"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Chhayanat** — Thaat **Kalyan** · Sampoorna–Sampoorna\n\nChhayanat means 'shadowed' — evening Kalyan raga related to Yaman but with Pa omitted in alap and distinct chalan.\n\n**Thaat chapter:** Part IV Ch 20 (Kalyan)\n\n{{illustration:raga-card:Chhayanat}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** Tivra Ma; omits Pa in alap often\n\n**Aroha:**\n~~S R G M' D N Ṡ~~\n\n**Avaroha:**\n~~Ṡ N D M' G R S~~\n\n**Pakad:**\n~~N R G M' — D N R S~~\n\n**Vadi:** Ga · **Samvadi:** Ni"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Evening\n**Season:** All seasons\n**Rasa / mood:** Shringara — shadowed beauty\n\n**Chalan (movement rules):**\nSimilar to Yaman but Pa often avoided in alap. N R G M' D N — shadowed evening mood."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~N R G M' — Chhayanat opening~~\n• ~~D N R S — resolve~~\n• ~~M' D N Ṡ — ascent without Pa~~\n\n**Sargam line:**\n~~S R G M' D N Ṡ | Ṡ N D M' G R S~~"
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Evening taans — distinguish from Yaman by Pa omission in alap.\n\n**Raga-specific alankars:**\n• ~~N R G M' | M' D N | D N R S~~\n\n**Studio:** Set tanpura Sa — Kalyan evening — like Yaman but Pa often omitted in alap."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Identical treatment to Yaman\n• Using Pa in alap\n• Shuddha Ma slip\n\n**Practice routine:**\n• Compare Yaman vs Chhayanat side by side\n• 10 min: N R G M' D N\n• Evening riyaz"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Chhayanat** — Pandit Bhimsen Joshi · Shadowed Yaman ang\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Chhayanat belongs to thaat:",
+      "options": [
+        "Kalyan",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Chhayanat vadi is:",
+      "options": [
+        "Ga",
+        "Ni",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Chhayanat pakad includes:",
+      "options": [
+        "N R G M'",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Chhayanat is related to:",
+      "options": [
+        "Bhairav",
+        "Yaman / Kalyan",
+        "Kafi",
+        "Todi"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Chhayanat",
+    "thaat": "Kalyan",
+    "time": "Evening",
+    "mood": "Shringara — shadowed beauty",
+    "season": "All seasons",
+    "aroha": "S R G M' D N Ṡ",
+    "avaroha": "Ṡ N D M' G R S",
+    "pakad": "N R G M' — D N R S",
+    "vadi": "Ga",
+    "samvadi": "Ni"
+  },
+  "listening": [
+    {
+      "title": "Raga Chhayanat",
+      "artist": "Pandit Bhimsen Joshi",
+      "notes": "Shadowed Yaman ang"
+    }
+  ]
+}

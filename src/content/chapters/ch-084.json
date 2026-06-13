@@ -1,0 +1,70 @@
+{
+  "id": "ch-084",
+  "partId": "part-08",
+  "number": 84,
+  "type": "lesson",
+  "title": "Tappa",
+  "duration": "22 min",
+  "icon": "🏃",
+  "tags": [
+    "gayaki",
+    "tappa"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Tappa** — Punjabi-origin form with rapid, jumping passages and irregular phrasing."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Character:** Virtuosic, playful. Associated with Gwalior and Punjabi styles."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Gwalior tappa recordings**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Tappa is known for:",
+      "options": [
+        "Slow alap only",
+        "Fast jumping passages",
+        "No rhythm",
+        "Carnatic"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Gwalior tappa recordings",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

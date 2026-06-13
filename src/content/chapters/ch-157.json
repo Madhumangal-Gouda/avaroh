@@ -1,0 +1,54 @@
+{
+  "id": "ch-157",
+  "partId": "part-02",
+  "number": 157,
+  "legacyLessonId": 7,
+  "type": "lesson",
+  "title": "Komal & Tivra Swaras — All 12 Notes",
+  "duration": "22 min",
+  "icon": "🎹",
+  "tags": [
+    "legacy"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Komal (♭ flat) swaras — 4:** Komal Re, Ga, Dha, Ni\n\n**Tivra (♯ sharp) — 1:** Tivra Ma only\n\n**Total: 12 swaras**\n\n**Notation:** UPPER CASE = Shuddha; lower case = Komal; M̄ = Tivra Ma\n\n> See **Part I Ch 5** for the unified swara chapter."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "How many komal swaras are there?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "The only tivra swara is:",
+      "options": [
+        "Tivra Re",
+        "Tivra Ga",
+        "Tivra Ma",
+        "Tivra Dha"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Lower case letters (r, g, d, n) represent:",
+      "options": [
+        "Tivra swaras",
+        "Komal swaras",
+        "Shuddha swaras",
+        "Achal swaras"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

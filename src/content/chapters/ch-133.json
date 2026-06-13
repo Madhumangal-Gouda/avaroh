@@ -1,0 +1,55 @@
+{
+  "id": "ch-133",
+  "partId": "part-08",
+  "number": 133,
+  "legacyLessonId": 33,
+  "type": "lesson",
+  "title": "Tarana — Abstract Vocal Composition",
+  "duration": "22 min",
+  "icon": "🔮",
+  "tags": [
+    "gayaki",
+    "legacy"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Tarana** is a fast vocal form using syllables — dir, tom, nad, tun, tan — instead of poetry. Associated with Amir Khusrau tradition.\n\n**Purpose in training:** Builds clarity at speed, rhythmic precision, and breath control without worrying about lyrics.\n\n**Practice approach:**\n1. Learn the fixed composition slowly\n2. Add Teentaal at madhya laya\n3. Only then increase to drut\n\n**Famous syllables:** nom, tom, dim, tanom, yalali — each gharana has preferences.\n\n**Note:** Tarana is advanced. Master vilambit khayal before spending more than 5 min/day on tarana."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Tarana uses:",
+      "options": [
+        "Only Sanskrit poetry",
+        "Abstract syllables like dir, tom",
+        "English lyrics",
+        "Only tabla bols"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Tarana helps build:",
+      "options": [
+        "Only slow alap",
+        "Speed, rhythm, and breath",
+        "Only mridangam skills",
+        "Harmony singing"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before heavy tarana practice you should master:",
+      "options": [
+        "Film songs",
+        "Vilambit khayal",
+        "Only sargam",
+        "Carnatic varnam"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

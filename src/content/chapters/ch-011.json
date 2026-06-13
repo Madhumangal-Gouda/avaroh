@@ -1,0 +1,37 @@
+{
+  "id": "ch-011",
+  "partId": "part-02",
+  "number": 11,
+  "legacyLessonId": 11,
+  "type": "lesson",
+  "title": "Notation — Swaralipi",
+  "duration": "22 min",
+  "icon": "📝",
+  "tags": ["notation"],
+  "sections": [
+    {
+      "id": "bhatkhande",
+      "title": "Bhatkhande System",
+      "content": "Indian music was traditionally oral. **Swaralipi** (notation) is a map — not the music itself.\n\n**Bhatkhande notation (most common):**\n• Shuddha: S R G M P D N (uppercase)\n• Komal: r g d n (lowercase)\n• Tivra Ma: M' or M̄\n\n**Octave markers:**\n• Dot below = Mandra saptak\n• No dot = Madhya\n• Dot above = Taar\n\n**Duration:** S (one beat), S- (half), SR (two in one beat), S— (held)\n\n**Example — Yaman aroha:** N' R G M' D N S"
+    },
+    {
+      "id": "paluskar",
+      "title": "Paluskar System",
+      "content": "**Vishnu Digambar Paluskar** (1872–1931) created an alternative notation emphasizing clarity for singers.\n\nUses similar swara letters but distinct symbols for duration and articulation. Less common today but found in older books and some gharana traditions.\n\n**Both systems:** Prioritize **ears over eyes**. Notation helps you remember a bandish — it cannot replace guru/shravan."
+    },
+    {
+      "id": "writing",
+      "title": "Writing Compositions",
+      "content": "**Steps to notate a bandish:**\n1. Write the tala (e.g. Teentaal = 16 beats per line)\n2. Mark Sam with vertical bar or ×\n3. Notate sthayi first, then antara\n4. Use octave dots carefully\n\n**Symbol reference:**\n| Symbol | Meaning |\n|--------|--------|\n| S R G | Shuddha swaras |\n| r g d n | Komal |\n| M' | Tivra Ma |\n| · below | Mandra |\n| · above | Taar |\n\n> Always sing from notation slowly with tanpura before increasing speed."
+    }
+  ],
+  "quiz": [
+    { "q": "Lowercase letters in Bhatkhande notation mean:", "options": ["Taar saptak", "Komal swaras", "Tivra Ma", "Rest"], "correct": 1 },
+    { "q": "Who created the standard Bhatkhande swaralipi?", "options": ["Tansen", "Bhatkhande", "Paluskar", "Tagore"], "correct": 1 },
+    { "q": "A dot above a swara indicates:", "options": ["Komal", "Mandra", "Taar saptak", "Sam"], "correct": 2 },
+    { "q": "Paluskar notation was designed mainly for:", "options": ["Tabla only", "Vocal clarity", "Carnatic music", "Film songs"], "correct": 1 },
+    { "q": "Notation should be:", "options": ["Primary learning tool", "Secondary to ear training", "Avoided entirely", "Used without tanpura"], "correct": 1 }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

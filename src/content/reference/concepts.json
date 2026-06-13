@@ -1,0 +1,69 @@
+{
+  "thaat": {
+    "title": "Thaat (थाट)",
+    "summary": "A parent scale system — 10 thaats classify most Hindustani ragas.",
+    "what": "Thaat is NOT a raga you perform. It is a theoretical grouping of 7 swaras (like a scale template). Bhatkhande created 10 thaats to organize hundreds of ragas.",
+    "whenToUse": [
+      "When learning which ragas are related (Yaman & Bhupali both come from Kalyan thaat family)",
+      "When understanding which swaras define a raga family",
+      "In exams and theory — not during performance improvisation"
+    ],
+    "whereNot": "You do NOT sing 'Thaat Kalyan' in concert — you sing Raga Yaman, which belongs to Kalyan thaat.",
+    "thaats": [
+      { "name": "Bilawal", "swaras": "All shuddha", "ragas": "Bilawal, Bhoopali (related)" },
+      { "name": "Kalyan", "swaras": "Tivra Ma", "ragas": "Yaman, Bhupali, Shuddha Sarang" },
+      { "name": "Khamaj", "swaras": "Komal Ni", "ragas": "Desh, Khamaj, Jhinjhoti" },
+      { "name": "Bhairav", "swaras": "Komal Re & Dha", "ragas": "Bhairav, Ahir Bhairav" },
+      { "name": "Kafi", "swaras": "Komal Ga & Ni", "ragas": "Kafi, Bhimpalasi, Dhani" },
+      { "name": "Bhairavi", "swaras": "r g d n komal", "ragas": "Bhairavi, Mishra Bhairavi" }
+    ]
+  },
+  "raga": {
+    "title": "Raga (राग)",
+    "summary": "A living melodic personality — rules, emotion, and time of day.",
+    "what": "Raga = specific swaras + aroha/avaroha + pakad (signature phrase) + vadi/samvadi + prescribed time + rasa (emotion). It is NOT just a scale.",
+    "whenToUse": [
+      "Alap & khayal performance — the raga is your entire world for that piece",
+      "Daily riyaz — practice ONE raga deeply for weeks",
+      "Choosing repertoire — match time of day (Yaman at evening, Bhairav at dawn)"
+    ],
+    "practiceOrder": "Shravan (listen) → Alap slow → Pakad → Bandish → Improvisation"
+  },
+  "alankar": {
+    "title": "Alankar (अलंकार)",
+    "summary": "Melodic exercises — gym for your voice and pitch.",
+    "what": "Fixed swara patterns (S R G M, S R G R S, etc.) sung with tanpura. Builds muscle memory and shruti shuddhi.",
+    "whenToUse": [
+      "Every riyaz — first 5 minutes after Sa matching",
+      "Before learning a new raga — clean sargam first",
+      "When pitch breaks — slow alankars, not fast taans"
+    ],
+    "whereNot": "Never in performance — alankars are practice only. In concert you sing raga phrases, not exercises.",
+    "examples": ["S R G M P D N S", "S R G R S | R G M G R", "G R S R G M (turn pattern)"]
+  },
+  "laya": {
+    "title": "Laya (लय)",
+    "summary": "Tempo and rhythmic feel — vilambit, madhya, drut.",
+    "what": "Laya is the speed at which music flows. Same tala can feel slow (vilambit) or fast (drut).",
+    "whenToUse": [
+      "Vilambit — alap, slow khayal, emotional depth (Darbari, Yaman alap)",
+      "Madhya — medium bandish, learning phase",
+      "Drut — fast khayal, taans, tarana",
+      "Layakari — doubling/tripling note speed within same tala"
+    ],
+    "tip": "Land on Sam (beat 1) always — laya game is useless without sam alignment."
+  },
+  "taal": {
+    "title": "Tala (ताल)",
+    "summary": "Rhythmic cycle — the grid within which you improvise.",
+    "what": "Repeating beat cycle (matras). Has Sam (beat 1), khali (empty clap), and vibhags (groups).",
+    "whenToUse": [
+      "Teentaal (16) — most khayal, drut compositions",
+      "Ektaal (12) — vilambit khayal",
+      "Keherwa (8) — bhajan, thumri, light songs",
+      "Rupak (7) — tarana, some bandishes, folk-classical",
+      "Dadra (6) — dadra, thumri"
+    ],
+    "practice": "Clap tala 5 min daily BEFORE singing with rhythm."
+  }
+}

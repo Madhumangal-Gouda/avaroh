@@ -1,0 +1,70 @@
+{
+  "id": "ch-103",
+  "partId": "part-11",
+  "number": 103,
+  "type": "reference",
+  "title": "Jaipur-Atrauli Gharana",
+  "duration": "22 min",
+  "icon": "👑",
+  "tags": [
+    "gharana",
+    "jaipur-atrauli"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Jaipur-Atrauli Gharana Gharana** — Alladiya Khan"
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Style:** Complex taans, layakari, rare ragas\n\n**Major artists:** Kesarbai Kerkar, Mallikarjun Mansur"
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Kesarbai Kerkar**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Jaipur-Atrauli Gharana gharana is known for:",
+      "options": [
+        "Complex taans, layakari, rare ragas",
+        "Film only",
+        "Carnatic",
+        "No vocal"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Kesarbai Kerkar",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

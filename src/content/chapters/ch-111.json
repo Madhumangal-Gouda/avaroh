@@ -1,0 +1,74 @@
+{
+  "id": "ch-111",
+  "partId": "part-12",
+  "number": 111,
+  "type": "reference",
+  "title": "Kumar Gandharva",
+  "duration": "22 min",
+  "icon": "🔥",
+  "tags": [
+    "master"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Kumar Gandharva** — Independent · Dewas"
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Musical style:** Revolutionary phrasing, folk influence, intellectual ragas\n\n> Cross-link: Part XI gharana chapters."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Malkauns**\n• **Bhimpalasi**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Kumar Gandharva is associated with:",
+      "options": [
+        "Independent",
+        "Film only",
+        "Carnatic",
+        "Tabla"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Malkauns",
+      "artist": "",
+      "notes": ""
+    },
+    {
+      "title": "Bhimpalasi",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

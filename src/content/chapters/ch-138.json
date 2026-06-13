@@ -1,0 +1,55 @@
+{
+  "id": "ch-138",
+  "partId": "part-06",
+  "number": 138,
+  "legacyLessonId": 21,
+  "type": "lesson",
+  "title": "Ektaal — The 12-Beat Cycle",
+  "duration": "25 min",
+  "icon": "🎭",
+  "tags": [
+    "legacy",
+    "tala"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Ektaal** (एक ताल) has 12 beats and is used for slow Khayal compositions (Vilambit). Despite its name (Ek = one), it has 6 vibhags of 2 beats each.\n\n**Structure: 12 beats in 6 vibhags of 2**\n\nBeat:   1  2  |  3  4  |  5  6  |  7  8  |  9  10  |  11  12\nTali/Khali: ✋ | ✋ | 👋 | 👋 | ✋ | ✋\n\n**Tali/Khali pattern:**\n• Vibhag 1: Tali (Sam)\n• Vibhag 2: Tali\n• Vibhag 3: Khali\n• Vibhag 4: Khali\n• Vibhag 5: Tali\n• Vibhag 6: Tali\n\n**Tabla Bols:**\nTin Tin | Na Dhin | Dhin Na | Tin Tin | Na Dhin | Dhin Na\n\n**Why Ektaal for Vilambit Khayal?**\nThe slow tempo of Vilambit means 12 beats pass very slowly — giving the singer enormous space to explore, ornament, and emote within each cycle. A single cycle might take 30–60 seconds at Vilambit tempo.\n\n**Keherwa (8 beats):**\nFor thumri, bhajan, lighter forms:\nDha Ge Na Ti | Na Ka Dhi Na\nVibhag 1: Tali (Sam) | Vibhag 2: Khali\n\n**Rupak Tala (7 beats):**\nTin Tin Na | Dhin Na | Dhin Na\nUnique because Sam itself is Khali — the cycle starts in emptiness."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Ektaal has how many beats?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "16"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Ektaal is primarily used for:",
+      "options": [
+        "Fast taans",
+        "Vilambit (slow) Khayal",
+        "Thumri only",
+        "Tarana"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "What is unique about Rupak Tala?",
+      "options": [
+        "It has 9 beats",
+        "Sam itself is Khali",
+        "It has no Khali",
+        "It is only for vocal"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

@@ -1,0 +1,70 @@
+{
+  "id": "ch-097",
+  "partId": "part-10",
+  "number": 97,
+  "type": "reference",
+  "title": "Sarod",
+  "duration": "22 min",
+  "icon": "🎻",
+  "tags": [
+    "instrument",
+    "sarod"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Sarod** — fretless sarod with deep resonance; Amjad Ali Khan tradition."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Sarod** — fretless sarod with deep resonance; Amjad Ali Khan tradition."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Ustad Amjad Ali Khan**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Sarod is:",
+      "options": [
+        "Fretless plucked instrument",
+        "Flute",
+        "Tabla",
+        "Tanpura"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Ustad Amjad Ali Khan",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

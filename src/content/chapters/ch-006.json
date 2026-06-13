@@ -1,0 +1,37 @@
+{
+  "id": "ch-006",
+  "partId": "part-02",
+  "number": 6,
+  "legacyLessonId": 10,
+  "type": "lesson",
+  "title": "Saptak — Mandra, Madhya, Taar",
+  "duration": "22 min",
+  "icon": "📈",
+  "tags": ["saptak", "range"],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Three Octaves",
+      "content": "**Saptak** (सप्तक) means octave — a complete cycle of seven swaras from Sa to Ni and back to Sa.\n\nIndian vocal music uses **three saptaks**:\n\n• **Mandra Saptak** (मंद्र) — lower octave (dot below the swara)\n• **Madhya Saptak** (मध्य) — middle octave (no dot)\n• **Taar Saptak** (तार) — upper octave (dot above)\n\nUnlike Western training, you do not force range — you coax it open over years."
+    },
+    {
+      "id": "registers",
+      "title": "Registers & Resonance",
+      "content": "**Mandra** — chest resonance. Grounds your pitch sense. Many beginners avoid it — wrong approach.\n\n**Madhya** — your primary register. Most riyaz and expression live here (roughly 80% initially).\n\n**Taar** — upper register. Requires the most development. Never shout — taar notes must **float**.\n\n**Practice:** Hum Mandra Sa — feel vibration in chest. Then Madhya Sa. Then attempt Taar Sa only if comfortable."
+    },
+    {
+      "id": "practice",
+      "title": "Range Building",
+      "content": "**Exercise:** Sing S R G M P D N Ṡ slowly. Hold taar Sa without strain. If uncomfortable, stop at Ni or Dha. Retry next week.\n\n**Voice range worksheet (self-check):**\n• Comfortable Mandra lowest note: ___\n• Comfortable Taar highest note: ___\n• Date: ___ (retest monthly)\n\n> **Try it:** Studio → Tanpura. Practice the scale in Madhya first, then one saptak lower, then attempt Taar.\n\n**Golden rule:** Speed and upper range are rewards for correct pitch — not goals on day one."
+    }
+  ],
+  "quiz": [
+    { "q": "How many saptaks are used in Hindustani vocal music?", "options": ["2", "3", "4", "7"], "correct": 1 },
+    { "q": "Mandra saptak resonates mainly in the:", "options": ["Head", "Chest", "Throat only", "Nose only"], "correct": 1 },
+    { "q": "Taar notes should be approached:", "options": ["With force", "Gradually, never forced", "By shouting", "Only after 5 years"], "correct": 1 },
+    { "q": "A dot above a swara in notation means:", "options": ["Komal", "Mandra", "Taar saptak", "Longer hold"], "correct": 2 },
+    { "q": "Most beginner practice happens in:", "options": ["Mandra only", "Madhya saptak", "Taar only", "Random octaves"], "correct": 1 }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

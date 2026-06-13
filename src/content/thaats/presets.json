@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "note": "Tanpura stays on student Sa — thaat colour comes from swara choice, not retuning.",
+  "presets": [
+    {
+      "thaat": "Bilawal",
+      "chapterId": "ch-019",
+      "scale": "S R G M P D N",
+      "practiceFocus": "All shuddha swaras — equivalent to major scale framework"
+    },
+    {
+      "thaat": "Kalyan",
+      "chapterId": "ch-020",
+      "scale": "S R G M' P D N",
+      "practiceFocus": "Tivra Ma (M') — all other swaras shuddha"
+    },
+    {
+      "thaat": "Khamaj",
+      "chapterId": "ch-021",
+      "scale": "S R G M P D n",
+      "practiceFocus": "Komal Ni (n) — all others shuddha"
+    },
+    {
+      "thaat": "Bhairav",
+      "chapterId": "ch-022",
+      "scale": "S r G M P d N",
+      "practiceFocus": "Komal Re and komal Dha"
+    },
+    {
+      "thaat": "Poorvi",
+      "chapterId": "ch-023",
+      "scale": "S r G M' P d N",
+      "practiceFocus": "Komal Re, tivra Ma, komal Dha"
+    },
+    {
+      "thaat": "Marwa",
+      "chapterId": "ch-024",
+      "scale": "S r G M' P D N",
+      "practiceFocus": "Komal Re, tivra Ma — **no Pa** in many Marwa ragas"
+    },
+    {
+      "thaat": "Kafi",
+      "chapterId": "ch-025",
+      "scale": "S R g M P D n",
+      "practiceFocus": "Komal Ga and komal Ni"
+    },
+    {
+      "thaat": "Asavari",
+      "chapterId": "ch-026",
+      "scale": "S R g M P d n",
+      "practiceFocus": "Komal Ga, Dha, and Ni"
+    },
+    {
+      "thaat": "Bhairavi",
+      "chapterId": "ch-027",
+      "scale": "S r g M P d n",
+      "practiceFocus": "Komal Re, Ga, Dha, Ni — Ma and Pa shuddha"
+    },
+    {
+      "thaat": "Todi",
+      "chapterId": "ch-028",
+      "scale": "S r g M' P d N",
+      "practiceFocus": "Komal Re, Ga, Dha + tivra Ma"
+    }
+  ]
+}

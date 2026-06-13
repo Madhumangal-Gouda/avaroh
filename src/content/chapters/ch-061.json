@@ -1,0 +1,99 @@
+{
+  "id": "ch-061",
+  "partId": "part-06",
+  "number": 61,
+  "type": "tala",
+  "title": "Tala Jhaptal",
+  "duration": "25 min",
+  "icon": "🔟",
+  "tags": [
+    "tala",
+    "jhaptal"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Tala Jhaptal** (ताल Jhaptal) — **10 matras**\n\nMedium-tempo khayal and instrumental compositions — asymmetrical 2+3+2+3 feel.\n\n**Genre:** Khayal (madhya), instrumental\n**Laya:** Madhya laya most common\n\n> Part II Ch 9 introduced tala concepts. This chapter goes deep on one cycle."
+    },
+    {
+      "id": "structure",
+      "title": "Structure & Vibhags",
+      "content": "**Matras:** 10\n**Vibhags:** Vibhag 1: 2 matras · Vibhag 2: 3 matras · Vibhag 3: 2 matras · Vibhag 4: 3 matras\n\n**Hand gestures:** Clap: 1, 6 · Wave: 8\n\n**Sam** is beat 1 — the point of resolution. Singer and tabla must arrive together at Sam.\n\n{{illustration:tala-beats:jhaptal}}"
+    },
+    {
+      "id": "bols",
+      "title": "Tabla Bols",
+      "content": "**Bols by vibhag:**\n• ~~Dhi Na~~\n• ~~Dhi Dhi Na~~\n• ~~Ti Na~~\n• ~~Dhi Dhi Na~~\n\n**Practice:** Speak bols aloud while keeping tala with hands — one avartan at vilambit speed first."
+    },
+    {
+      "id": "counting",
+      "title": "Clapping & Counting",
+      "content": "**Clap: 1, 6 · Wave: 8**\n\n**Counting drill:**\n1. Count 1–10 repeatedly without clapping\n2. Add clap/wave on tali/khali beats only\n3. Add bols with mouth\n4. Only then sing on top\n\n**Common mistake:** Losing Sam after improvisation — always return to beat 1 with confidence."
+    },
+    {
+      "id": "player",
+      "title": "Tala Player",
+      "content": "**Interactive practice** — use the player below. Start at vilambit BPM, then madhya when stable.\n\n{{widget:tala-player:jhaptal}}"
+    },
+    {
+      "id": "riyaz",
+      "title": "Daily Riyaz",
+      "content": "**Suggested routine:**\n• Feel the 2+3 grouping — don't flatten to equal beats\n• Clap pattern before bols\n• Sing bandish antara often set in Jhaptal\n\n**Riyaz tab:** Part VI talas appear in your daily plan after Ch 59. Clap 5 min before sargam."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Jhaptal has how many matras?",
+      "options": [
+        "10",
+        "8",
+        "16",
+        "12"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Jhaptal has how many matras?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Sam is:",
+      "options": [
+        "Beat 1 — point of resolution",
+        "The last beat",
+        "Khali only",
+        "Optional"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Khali is marked by:",
+      "options": [
+        "Clap",
+        "Wave of hand",
+        "Foot stamp",
+        "Silence only"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before singing with tala you should:",
+      "options": [
+        "Skip counting",
+        "Internalize clap pattern first",
+        "Start at drut",
+        "Ignore Sam"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

@@ -1,0 +1,137 @@
+{
+  "id": "ch-030",
+  "partId": "part-05",
+  "number": 30,
+  "type": "raga",
+  "title": "Raga Bhairav",
+  "duration": "28 min",
+  "icon": "🌄",
+  "tags": [
+    "raga",
+    "bhairav",
+    "bhairav"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Bhairav** — Thaat **Bhairav** · Sampoorna–Sampoorna\n\nAmong the oldest ragas, Bhairav is linked with Lord Shiva and dawn meditation. Both komal Re and Dha require andolan — this oscillation defines the raga.\n\n**Thaat chapter:** Part IV Ch 22 (Bhairav)\n\n{{illustration:raga-card:Bhairav}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** Komal Re and komal Dha\n\n**Aroha:**\n~~S r G M P d N Ṡ~~\n\n**Avaroha:**\n~~Ṡ N d P M G r S~~\n\n**Pakad:**\n~~G r S — d P M G r S~~\n\n**Vadi:** Dha (komal) · **Samvadi:** Re (komal)"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Early morning, 5–8 AM\n**Season:** Winter, early spring\n**Rasa / mood:** Shanta, Karuna — cosmic stillness\n\n**Chalan (movement rules):**\nGrave, wide intervals. Andolan on r and d is essential. Ga–r–S is the soul phrase. Avoid bright Bilawal-style movement."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~G r S — mandra opening~~\n• ~~M P d N — slow ascent~~\n• ~~d P M G r S — full pakad descent~~\n\n**Sargam line:**\n~~S r G M P d N Ṡ | Ṡ N d P M G r S~~"
+    },
+    {
+      "id": "bandish",
+      "title": "Bandish",
+      "content": "**Taal:** Teentaal\n\n**Sthayi:**\n~~G r S — M P d P~~\n\n**Antara:**\n~~N d P M G r S~~\n\n> Study slowly with tanpura before adding tabla. Landing on Sam is part of the bandish discipline."
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Only after stable andolan. Use slow meend, not fast sapaat, in early riyaz.\n\n**Raga-specific alankars:**\n• ~~G r S | r G M | M P d — pakad fragments~~\n• ~~S r G M P d N Ṡ — full slow sargam~~\n\n**Studio:** Set tanpura Sa — Dawn drone — emphasize andolan on komal Re and Dha over steady Sa."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Flat komal Re/Dha without andolan\n• Singing Bhairav at evening speed\n• Confusing with Bhairavi thaat colours\n\n**Practice routine:**\n• 15 min: Bhairav thaat sargam (Part IV Ch 22)\n• 10 min: pakad with andolan\n• Listen at dawn if possible — mood matters"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Bhairav** — Pandit Bhimsen Joshi · Vocal andolan reference\n• **Raga Bhairav** — Ustad Vilayat Khan · Sitar — Re/Dha treatment\n• **Raga Bhairav** — Ustad Amir Khan · Vilambit gravitas\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Bhairav belongs to thaat:",
+      "options": [
+        "Bhairav",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Bhairav vadi is:",
+      "options": [
+        "Dha (komal)",
+        "Re (komal)",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Bhairav pakad includes:",
+      "options": [
+        "G r S",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Bhairav requires andolan on:",
+      "options": [
+        "Sa and Pa",
+        "Komal Re and komal Dha",
+        "Tivra Ma",
+        "Komal Ga and Ni"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Bhairav",
+    "thaat": "Bhairav",
+    "time": "Early morning, 5–8 AM",
+    "mood": "Shanta, Karuna — cosmic stillness",
+    "season": "Winter, early spring",
+    "aroha": "S r G M P d N Ṡ",
+    "avaroha": "Ṡ N d P M G r S",
+    "pakad": "G r S — d P M G r S",
+    "vadi": "Dha (komal)",
+    "samvadi": "Re (komal)"
+  },
+  "listening": [
+    {
+      "title": "Raga Bhairav",
+      "artist": "Pandit Bhimsen Joshi",
+      "notes": "Vocal andolan reference"
+    },
+    {
+      "title": "Raga Bhairav",
+      "artist": "Ustad Vilayat Khan",
+      "notes": "Sitar — Re/Dha treatment"
+    },
+    {
+      "title": "Raga Bhairav",
+      "artist": "Ustad Amir Khan",
+      "notes": "Vilambit gravitas"
+    }
+  ]
+}

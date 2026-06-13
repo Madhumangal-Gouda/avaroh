@@ -1,0 +1,37 @@
+{
+  "id": "ch-004",
+  "partId": "part-01",
+  "number": 4,
+  "legacyLessonId": 4,
+  "type": "lesson",
+  "title": "Shruti — Microtones",
+  "duration": "20 min",
+  "icon": "🔬",
+  "tags": ["shruti", "intonation"],
+  "sections": [
+    {
+      "id": "theory",
+      "title": "Theory",
+      "content": "**Shruti** (श्रुति) means \"that which is heard.\" Indian music recognizes **22 shrutis** within one octave — far more than the 12 semitones of Western equal temperament.\n\nThis is why Indian Classical Music sounds so different. Notes are not fixed points — they are **zones**, and exact intonation carries meaning. The komal Gandhar of Raga Bhairav and Raga Bhairavi are not the same — each raga owns its shruti.\n\n**The 22 shrutis** divide the octave into fine intervals. From these, **12 swaras** are selected for a given thaat or raga."
+    },
+    {
+      "id": "chart",
+      "title": "Shruti Chart",
+      "content": "{{illustration:shruti-chart}}\n\n**Four shrutis of Sa:** Even Sa has micro-variations — Tivra, Kumudvati, Manda, Chandovati — in advanced theory.\n\n**Practical view:** Do not snap to piano keys. Slide mentally into the \"color\" of each swara within its shruti zone."
+    },
+    {
+      "id": "practice",
+      "title": "Ear Training",
+      "content": "**Exercise: The Shruti Walk**\n1. Sing Sa with tanpura — hold 10 seconds\n2. Slide *barely* upward toward Re — feel the zone before Re arrives\n3. Return to Sa — notice the space is not empty\n\n**Western training caution:** Equal temperament habit can work against you. You may need to unlearn \"nearest semitone\" thinking.\n\n> **Try it:** Use **Pitch Lab** to see cents deviation. Within ±8 cents of target is good for beginners.\n\n**Voice placement:** Shruti shuddhi (pure intonation) is the first goal of every riyaz session — before speed, before raga."
+    }
+  ],
+  "quiz": [
+    { "q": "How many shrutis does Indian music recognize in one octave?", "options": ["7", "12", "22", "24"], "correct": 2 },
+    { "q": "Shruti literally means:", "options": ["A musical scale", "That which is heard", "A type of ornament", "A rhythmic pattern"], "correct": 1 },
+    { "q": "Notes in Indian music are best thought of as:", "options": ["Fixed piano keys", "Living zones with character", "Western semitones only", "Digital frequencies only"], "correct": 1 },
+    { "q": "12 swaras are selected from:", "options": ["22 shrutis", "7 shrutis", "Western major scale only", "Random pitches"], "correct": 0 },
+    { "q": "Shruti shuddhi means:", "options": ["Fast taan", "Pure intonation", "Loud singing", "Tabla practice"], "correct": 1 }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

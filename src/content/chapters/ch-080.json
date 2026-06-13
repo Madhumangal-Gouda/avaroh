@@ -1,0 +1,75 @@
+{
+  "id": "ch-080",
+  "partId": "part-08",
+  "number": 80,
+  "type": "lesson",
+  "title": "Dhrupad",
+  "duration": "22 min",
+  "icon": "🕉️",
+  "tags": [
+    "gayaki",
+    "dhrupad"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Dhrupad** is the oldest surviving form of Hindustani vocal music — austere, meditative, temple and court origins."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Structure:** Alap in nom-tom bols, then composition in Chautal/Dhamar.\n\n**Style:** Minimal ornament, maximum resonance. Related to Part X instruments and Part VI Dhamar tala."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Ustad F. Wasifuddin Dagar — Dhrupad alap**\n• **Pandit Uday Bhawalkar**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Dhrupad is:",
+      "options": [
+        "Oldest classical vocal form",
+        "Film song form",
+        "Carnatic only",
+        "Tabla solo"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Ustad F. Wasifuddin Dagar — Dhrupad alap",
+      "artist": "",
+      "notes": ""
+    },
+    {
+      "title": "Pandit Uday Bhawalkar",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

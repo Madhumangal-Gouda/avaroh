@@ -1,0 +1,64 @@
+{
+  "id": "ch-094",
+  "partId": "part-10",
+  "number": 94,
+  "type": "reference",
+  "title": "Tabla",
+  "duration": "22 min",
+  "icon": "🥁",
+  "tags": [
+    "instrument",
+    "tabla"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Tabla** — paired drums (dayan + bayan) providing tala for Hindustani music."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**For vocalists:** Understand sam, khali, and basic bols — communicate with accompanist.\n\n**Link:** Part VI tala chapters."
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "content": "**Exercises:**\n• Clap tala while listening to tabla solo\n• Identify sam in khayal recording"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Tabla player's role includes:",
+      "options": [
+        "Following singer to sam",
+        "Ignoring tala",
+        "Playing melody",
+        "Drone only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

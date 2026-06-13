@@ -1,0 +1,69 @@
+{
+  "id": "ch-109",
+  "partId": "part-12",
+  "number": 109,
+  "type": "reference",
+  "title": "Tansen",
+  "duration": "22 min",
+  "icon": "👑",
+  "tags": [
+    "master"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Tansen** — Gwalior · Mughal court"
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Musical style:** Legendary dhrupad/khayal ancestor; ragas Miyan ki Malhar, Miyan ki Todi\n\n> Cross-link: Part XI gharana chapters."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Historical references · Dagar tradition**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Tansen is associated with:",
+      "options": [
+        "Gwalior",
+        "Film only",
+        "Carnatic",
+        "Tabla"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Historical references · Dagar tradition",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

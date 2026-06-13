@@ -1,0 +1,64 @@
+{
+  "id": "ch-091",
+  "partId": "part-09",
+  "number": 91,
+  "type": "lesson",
+  "title": "Bol Taan",
+  "duration": "22 min",
+  "icon": "🗣️",
+  "tags": [
+    "improvisation",
+    "bol-taan"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Bol taan** — fast passages using bandish lyrics or akar in rhythmic runs."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Link:** Extends Part III palte and Part IX layakari."
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "content": "**Exercises:**\n• One bol taan phrase per bandish mukhda\n\n{{widget:improv-lab:bol-taan}}"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Bol taan uses:",
+      "options": [
+        "Lyric syllables in fast runs",
+        "Only tabla",
+        "No rhythm",
+        "Carnatic"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "ornaments": [
+    {
+      "id": "meend",
+      "name": "Meend",
+      "phrase": "S → G slow glide",
+      "tip": "One breath, no break between swaras"
+    },
+    {
+      "id": "gamak",
+      "name": "Gamak",
+      "phrase": "Oscillate on Sa",
+      "tip": "Fast but controlled"
+    },
+    {
+      "id": "murki",
+      "name": "Murki",
+      "phrase": "G R S",
+      "tip": "Light turn, not heavy"
+    },
+    {
+      "id": "kan",
+      "name": "Kan Swar",
+      "phrase": "N → R (Yaman)",
+      "tip": "Grace flick, not full meend"
+    },
+    {
+      "id": "sparsh",
+      "name": "Sparsh",
+      "phrase": "Touch Ma between G–P",
+      "tip": "Brief contact only"
+    },
+    {
+      "id": "krintan",
+      "name": "Krintan",
+      "phrase": "S R G R S",
+      "tip": "Sharp articulation"
+    },
+    {
+      "id": "andolan",
+      "name": "Andolan",
+      "phrase": "Komal Re waver",
+      "tip": "Slow oscillation on Bhairav Re/Dha"
+    },
+    {
+      "id": "khatka",
+      "name": "Khatka",
+      "phrase": "Accent on Ga in drut",
+      "tip": "Advanced — after layakari"
+    },
+    {
+      "id": "zamzama",
+      "name": "Zamzama",
+      "phrase": "Cascading run G M P N",
+      "tip": "Listen to masters first"
+    }
+  ]
+}

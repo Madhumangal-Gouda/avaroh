@@ -1,0 +1,87 @@
+{
+  "id": "ch-022",
+  "partId": "part-04",
+  "number": 22,
+  "type": "lesson",
+  "title": "Thaat Bhairav",
+  "duration": "22 min",
+  "icon": "🌄",
+  "tags": [
+    "thaat",
+    "bhairav"
+  ],
+  "sections": [
+    {
+      "id": "scale",
+      "title": "Scale & Vikrit Swaras",
+      "content": "**Thaat Bhairav** (ठाट Bhairav) — Bhatkhande parent scale #4 of 10.\n\n**Aroha / Avaroha (thaat sargam):**\n~~S r G M P d N | N d P M G r S~~\n\n**Vikrit summary:** Komal Re and komal Dha\n\n**Character:** Grave, devotional, dawn stillness. Andolan on komal Re and Dha.\n\n**Time association:** Early morning (6 – 9 AM)\n\n{{illustration:thaat-chart}}\n\n> **Guide:** Full comparison in Library → Thaat chart."
+    },
+    {
+      "id": "ragas",
+      "title": "Key Ragas",
+      "content": "**Vadi / samvadi hint:** Dha or Re (komal) as vadi in Bhairav\n\n**Ragas from this thaat** (study in Part V):\n• **Bhairav** — see Part V Raga Library\n• **Ahir Bhairav** — see Part V Raga Library\n• **Gauri** — see Part V Raga Library\n• **Ramkali** — see Part V Raga Library\n• **Bibhas** — see Part V Raga Library\n\n**Practice tip:** Learn thaat sargam for 2 weeks before any raga from this family. The thaat is not a raga — no pakad, no emotional rules."
+    },
+    {
+      "id": "riyaz",
+      "title": "Thaat Riyaz",
+      "content": "**Daily exercises (tanpura on, madhya saptak):**\n• S r G M P d N Ṡ — slow andolan on r and d\n• G r S | d P M G r S — Bhairav pakad cell\n• Mandra sargam: focus chest resonance on komal Re\n\n**Studio tip:** Set tanpura to your Sa — thaat practice uses the same drone; colour comes from vikrit swaras, not a new tonic.\n\n**Filter alankars:** Part III Ch 14 → difficulty 2+ when this thaat uses komal/tivra notes.\n\n**Common mistake:** Singing thaat sargam with raga pakad — keep it straight sargam first."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Thaat Bhairav notation:",
+      "options": [
+        "S r G M P d N",
+        "S r g M P d n",
+        "S R G M P D N only",
+        "S r G M' P D N"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Bhairav thaat uses komal:",
+      "options": [
+        "Re and Dha",
+        "Ga and Ni",
+        "Re and Ga",
+        "Ma and Pa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "A thaat is best practiced as:",
+      "options": [
+        "Fast taan",
+        "Slow sargam with tanpura",
+        "Without drone",
+        "Tabla solo"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Thaat sargam differs from raga because:",
+      "options": [
+        "It has no pakad rules",
+        "It uses different talas only",
+        "It has no swaras",
+        "It is always komal"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Part V contains:",
+      "options": [
+        "Individual raga chapters from this thaat",
+        "Only tabla lessons",
+        "Carnatic lessons",
+        "Film songs only"
+      ],
+      "correct": 0
+    }
+  ],
+  "ragaMeta": {
+    "thaat": "Bhairav",
+    "scale": "S r G M P d N"
+  },
+  "listening": []
+}

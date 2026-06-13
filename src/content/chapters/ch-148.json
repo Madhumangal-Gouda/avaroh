@@ -1,0 +1,55 @@
+{
+  "id": "ch-148",
+  "partId": "part-06",
+  "number": 148,
+  "legacyLessonId": 31,
+  "type": "lesson",
+  "title": "Keherwa — The 8-Beat Light Tala",
+  "duration": "18 min",
+  "icon": "🪘",
+  "tags": [
+    "legacy",
+    "tala"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Keherwa** (8 beats) is the most common light-classical tala — bhajans, thumri, film songs in classical style.\n\n**Structure:** 8 beats, 2 vibhags of 4\n**Clap:** Beat 1 (Sam), Beat 5 (Khali wave)\n\n**Tabla bols:**\nDha Ge Na Ti | Na Ka Dhi Na\n\n**Practice:** Clap Keherwa while humming Sa for 5 minutes. Then sing a simple S R G M phrase landing on Sam every cycle.\n\n**In your 20-min riyaz:** 2 minutes of Keherwa clap before sargam builds rhythmic instinct."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Keherwa has how many beats?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "16"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Khali in Keherwa is on beat:",
+      "options": [
+        "1",
+        "4",
+        "5",
+        "8"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Keherwa is commonly used in:",
+      "options": [
+        "Only dhrupad",
+        "Bhajans and light classical",
+        "Only Carnatic",
+        "Only instrumental"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

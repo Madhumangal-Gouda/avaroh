@@ -1,0 +1,64 @@
+{
+  "id": "ch-088",
+  "partId": "part-09",
+  "number": 88,
+  "type": "lesson",
+  "title": "Alaap",
+  "duration": "22 min",
+  "icon": "🌅",
+  "tags": [
+    "improvisation",
+    "alap"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Alaap** — free rhythm exploration of raga before tabla enters."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Method:** Unfold swaras slowly; establish vadi/samvadi; nom-tom in dhrupad ang.\n\n{{widget:improv-lab:alap}}"
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "content": "**Exercises:**\n• 5 min alap on one raga — no rhythm\n• Record and check vadi emphasis\n\n{{widget:improv-lab:alap}}"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Alaap is sung:",
+      "options": [
+        "Without tala",
+        "Only in drut",
+        "Without raga",
+        "In English"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

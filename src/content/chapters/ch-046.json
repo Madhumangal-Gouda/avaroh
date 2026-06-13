@@ -1,0 +1,127 @@
+{
+  "id": "ch-046",
+  "partId": "part-05",
+  "number": 46,
+  "type": "raga",
+  "title": "Raga Jaunpuri",
+  "duration": "28 min",
+  "icon": "🍂",
+  "tags": [
+    "raga",
+    "jaunpuri",
+    "asavari"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Jaunpuri** — Thaat **Asavari** · Sampoorna–Sampoorna\n\nJaunpuri is the archetypal Asavari thaat morning raga — three komal swaras with gentle pathos.\n\n**Thaat chapter:** Part IV Ch 26 (Asavari)\n\n{{illustration:raga-card:Jaunpuri}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** Komal Ga, Dha, Ni\n\n**Aroha:**\n~~S R g M P d n Ṡ~~\n\n**Avaroha:**\n~~Ṡ n d P M g R S~~\n\n**Pakad:**\n~~g M P — d n P — M g R S~~\n\n**Vadi:** Ma · **Samvadi:** Sa"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Morning\n**Season:** All seasons\n**Rasa / mood:** Karuna — gentle pathos\n\n**Chalan (movement rules):**\nM P d n descent zone. Similar to Darbari but lighter and morning-appropriate."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~g M P — opening~~\n• ~~d n P M g R S — pakad descent~~\n• ~~M P d n — Asavari zone~~\n\n**Sargam line:**\n~~S R g M P d n Ṡ | Ṡ n d P M g R S~~"
+    },
+    {
+      "id": "bandish",
+      "title": "Bandish",
+      "content": "**Taal:** Teentaal\n\n**Sthayi:**\n~~g M P d — n P M g R S~~\n\n**Antara:**\n~~M P d n — d P M g R S~~\n\n> Study slowly with tanpura before adding tabla. Landing on Sam is part of the bandish discipline."
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Gentle morning taans on g M P d n.\n\n**Raga-specific alankars:**\n• ~~g M P | M P d | P d n — Jaunpuri cells~~\n\n**Studio:** Set tanpura Sa — Asavari morning — g, d, n komal; lighter than Darbari."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Confusing with Darbari (too heavy)\n• Flat komal swaras\n• Evening practice\n\n**Practice routine:**\n• 10 min: Asavari thaat (Part IV Ch 26)\n• 10 min: Jaunpuri pakad\n• Morning only"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Jaunpuri** — Pandit Bhimsen Joshi · Morning Asavari\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Jaunpuri belongs to thaat:",
+      "options": [
+        "Asavari",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Jaunpuri vadi is:",
+      "options": [
+        "Ma",
+        "Sa",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Jaunpuri pakad includes:",
+      "options": [
+        "g M P",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Jaunpuri belongs to thaat:",
+      "options": [
+        "Kafi",
+        "Asavari",
+        "Bhairavi",
+        "Kalyan"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Jaunpuri",
+    "thaat": "Asavari",
+    "time": "Morning",
+    "mood": "Karuna — gentle pathos",
+    "season": "All seasons",
+    "aroha": "S R g M P d n Ṡ",
+    "avaroha": "Ṡ n d P M g R S",
+    "pakad": "g M P — d n P — M g R S",
+    "vadi": "Ma",
+    "samvadi": "Sa"
+  },
+  "listening": [
+    {
+      "title": "Raga Jaunpuri",
+      "artist": "Pandit Bhimsen Joshi",
+      "notes": "Morning Asavari"
+    }
+  ]
+}

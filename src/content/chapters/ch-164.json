@@ -1,0 +1,55 @@
+{
+  "id": "ch-164",
+  "partId": "part-05",
+  "number": 164,
+  "legacyLessonId": 16,
+  "type": "lesson",
+  "title": "Raga Bhairavi — The Farewell Raga",
+  "duration": "28 min",
+  "icon": "🌙",
+  "tags": [
+    "legacy",
+    "raga"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Raga Bhairavi** (राग भैरवी) is perhaps the most beloved Raga in all of Hindustani music. It traditionally ends every concert — a farewell that lingers.\n\n**Thaat:** Bhairavi\n**Time:** Early morning (but played at end of any concert, any time)\n**Rasa:** Karuna (compassion, yearning, sweet sadness)\n**Special quality:** Bhairavi is the most flexible Raga — all 5 vikrit swaras (r, g, d, n) can be used, and sometimes even notes from outside the Raga appear\n\n**Notes:** Komal Re, Komal Ga, Shuddha Ma, Shuddha Pa, Komal Dha, Komal Ni\n\n**Aroha:** S r G M P d n Ṡ (roughly)\n**Avaroha:** Ṡ n d P M G r S\n\n**Pakad:** M G r S — a simple but deeply moving phrase\n\n**Vadi:** Ma\n**Samvadi:** Sa\n\n**Why Bhairavi ends concerts:**\nThe 4 komal notes give Bhairavi a warmth and softness that feels like a loving farewell. After hours of complex, vigorous Ragas, Bhairavi brings everything home to the heart.\n\n**The great paradox of Bhairavi:** Despite being \"sad,\" it never feels depressing. The master Bhairavi singer Girija Devi called it \"the Raga that holds tears and smiles in the same breath.\"\n\n**Songs in Bhairavi you may know:** Many classical thumris, dadras, and bhajans use Bhairavi. The ghazal tradition also draws heavily from it."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Why is Raga Bhairavi traditionally sung at the END of concerts?",
+      "options": [
+        "It is the most difficult",
+        "Its warmth and softness create a loving farewell",
+        "It is prescribed for evening",
+        "It is the oldest Raga"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "How many komal (flat) swaras does Bhairavi use?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct": 3
+    },
+    {
+      "q": "The Vadi (most important note) of Bhairavi is:",
+      "options": [
+        "Sa",
+        "Re",
+        "Ma",
+        "Pa"
+      ],
+      "correct": 2
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

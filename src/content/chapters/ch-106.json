@@ -1,0 +1,70 @@
+{
+  "id": "ch-106",
+  "partId": "part-11",
+  "number": 106,
+  "type": "reference",
+  "title": "Mewati Gharana",
+  "duration": "22 min",
+  "icon": "📿",
+  "tags": [
+    "gharana",
+    "mewati"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Mewati Gharana Gharana** — Rajasthan devotional strain"
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Style:** Bhajan and khayal blend\n\n**Major artists:** Jasraj (Mewati affiliation)"
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Pandit Jasraj**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Mewati Gharana gharana is known for:",
+      "options": [
+        "Bhajan and khayal blend",
+        "Film only",
+        "Carnatic",
+        "No vocal"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Pandit Jasraj",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

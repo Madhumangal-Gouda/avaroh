@@ -1,0 +1,36 @@
+{
+  "id": "ch-007",
+  "partId": "part-02",
+  "number": 7,
+  "type": "lesson",
+  "title": "The Thaat System",
+  "duration": "24 min",
+  "icon": "🎹",
+  "tags": ["thaat", "theory"],
+  "sections": [
+    {
+      "id": "history",
+      "title": "History & Purpose",
+      "content": "**Thaat** (ठाट) is a parent scale — a classification system, not a raga itself.\n\n**Vishnunarayan Bhatkhande** (1860–1936) organized Hindustani ragas into **10 thaats** so students could learn systematically. Before this, ragas were transmitted orally with closely guarded knowledge.\n\nA thaat gives the **allowed swaras** (which notes may appear). A **raga** adds rules of movement, pakad, vadi/samvadi, time, and rasa."
+    },
+    {
+      "id": "ten-thaats",
+      "title": "The Ten Thaats",
+      "content": "Each thaat uses all seven swaras (sampoorna) in ascent and descent, with specific komal/tivra variants:\n\n1. **Bilawal** — all shuddha (like major scale)\n2. **Kalyan** — tivra Ma (Raga Yaman's thaat)\n3. **Khamaj** — komal Ni\n4. **Bhairav** — komal Re and Dha\n5. **Poorvi** — komal Re, tivra Ma, komal Dha\n6. **Marwa** — komal Re, tivra Ma (no Pa in some ragas)\n7. **Kafi** — komal Ga and Ni\n8. **Asavari** — komal Ga, Dha, Ni\n9. **Bhairavi** — komal Re, Ga, Dha, Ni\n10. **Todi** — komal Re, Ga, tivra Ma, komal Dha\n\n{{illustration:thaat-chart}}"
+    },
+    {
+      "id": "use",
+      "title": "Using Thaats in Riyaz",
+      "content": "Learn each thaat as a **slow sargam** before studying ragas from that family.\n\n**Example:** Kalyan thaat = S R G M' D N S — practice ascending and descending with tanpura.\n\n**Six time-zones of ragas** (from Raag Maalaa tradition):\n• 6–9 AM: Bhairav, Lalit, Gurjari Todi\n• 9 AM–12 PM: Sarang, Bhoopali\n• 12–3 PM: Bhimpalasi, Multani\n• 3–6 PM: Puriya, Shree, Marwa\n• 6–9 PM: Yaman, Kedar, Bihag\n• 9 PM–12 AM: Darbari, Mian ki Malhar, Desh\n\n> **Guide tab:** Cross-reference ragas you learn with their thaat.\n\n**Common mistake:** Singing a thaat like a raga. Thaats have no pakad or emotional rules — they are scale drills."
+    }
+  ],
+  "quiz": [
+    { "q": "How many thaats did Bhatkhande define?", "options": ["7", "8", "10", "12"], "correct": 2 },
+    { "q": "Raga Yaman belongs to which thaat?", "options": ["Bilawal", "Kalyan", "Bhairav", "Kafi"], "correct": 1 },
+    { "q": "A thaat is:", "options": ["A complete raga", "A parent scale for classification", "A tala", "An ornament"], "correct": 1 },
+    { "q": "Bhairav thaat uses:", "options": ["All shuddha swaras", "Komal Re and Dha", "Komal Ga and Ni only", "Tivra Ma only"], "correct": 1 },
+    { "q": "Thaat practice is best done as:", "options": ["Fast taan", "Slow sargam with tanpura", "Without drone", "Tabla solo"], "correct": 1 }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

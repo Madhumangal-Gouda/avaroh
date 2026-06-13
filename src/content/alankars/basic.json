@@ -1,0 +1,764 @@
+{
+  "version": 1,
+  "patterns": [
+    {
+      "id": "A001",
+      "thaat": "Bilawal",
+      "difficulty": 1,
+      "type": "linear",
+      "name": "Full aroha",
+      "notation": "S R G M P D N Ṡ",
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "M",
+        "P",
+        "D",
+        "N",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "A002",
+      "thaat": "Bilawal",
+      "difficulty": 1,
+      "type": "linear",
+      "name": "Full avaroha",
+      "notation": "Ṡ N D P M G R S",
+      "swaras": [
+        "Ṡ",
+        "N",
+        "D",
+        "P",
+        "M",
+        "G",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "A003",
+      "thaat": "Bilawal",
+      "difficulty": 1,
+      "type": "linear",
+      "name": "Aroha + avaroha",
+      "notation": "S R G M P D N Ṡ N D P M G R S",
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "M",
+        "P",
+        "D",
+        "N",
+        "Ṡ",
+        "N",
+        "D",
+        "P",
+        "M",
+        "G",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "A004",
+      "thaat": "Bilawal",
+      "difficulty": 1,
+      "type": "triplet",
+      "name": "Groups of 3 from S",
+      "notation": "S R G",
+      "swaras": [
+        "S",
+        "R",
+        "G"
+      ]
+    },
+    {
+      "id": "A005",
+      "thaat": "Bilawal",
+      "difficulty": 1,
+      "type": "triplet",
+      "name": "Groups of 3 from R",
+      "notation": "R G M",
+      "swaras": [
+        "R",
+        "G",
+        "M"
+      ]
+    },
+    {
+      "id": "A006",
+      "thaat": "Bilawal",
+      "difficulty": 1,
+      "type": "triplet",
+      "name": "Groups of 3 from G",
+      "notation": "G M P",
+      "swaras": [
+        "G",
+        "M",
+        "P"
+      ]
+    },
+    {
+      "id": "A007",
+      "thaat": "Bilawal",
+      "difficulty": 1,
+      "type": "triplet",
+      "name": "Groups of 3 from M",
+      "notation": "M P D",
+      "swaras": [
+        "M",
+        "P",
+        "D"
+      ]
+    },
+    {
+      "id": "A008",
+      "thaat": "Bilawal",
+      "difficulty": 1,
+      "type": "triplet",
+      "name": "Groups of 3 from P",
+      "notation": "P D N",
+      "swaras": [
+        "P",
+        "D",
+        "N"
+      ]
+    },
+    {
+      "id": "A009",
+      "thaat": "Bilawal",
+      "difficulty": 1,
+      "type": "skip",
+      "name": "Skip S–R",
+      "notation": "S R S R",
+      "swaras": [
+        "S",
+        "R",
+        "S",
+        "R"
+      ]
+    },
+    {
+      "id": "A010",
+      "thaat": "Bilawal",
+      "difficulty": 1,
+      "type": "skip",
+      "name": "Skip R–G",
+      "notation": "R G R G",
+      "swaras": [
+        "R",
+        "G",
+        "R",
+        "G"
+      ]
+    },
+    {
+      "id": "A011",
+      "thaat": "Bilawal",
+      "difficulty": 1,
+      "type": "skip",
+      "name": "Skip G–M",
+      "notation": "G M G M",
+      "swaras": [
+        "G",
+        "M",
+        "G",
+        "M"
+      ]
+    },
+    {
+      "id": "A012",
+      "thaat": "Bilawal",
+      "difficulty": 1,
+      "type": "skip",
+      "name": "Skip M–P",
+      "notation": "M P M P",
+      "swaras": [
+        "M",
+        "P",
+        "M",
+        "P"
+      ]
+    },
+    {
+      "id": "A013",
+      "thaat": "Bilawal",
+      "difficulty": 1,
+      "type": "skip",
+      "name": "Skip P–D",
+      "notation": "P D P D",
+      "swaras": [
+        "P",
+        "D",
+        "P",
+        "D"
+      ]
+    },
+    {
+      "id": "A014",
+      "thaat": "Bilawal",
+      "difficulty": 1,
+      "type": "skip",
+      "name": "Skip D–N",
+      "notation": "D N D N",
+      "swaras": [
+        "D",
+        "N",
+        "D",
+        "N"
+      ]
+    },
+    {
+      "id": "A015",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "jump",
+      "name": "Jump S–G",
+      "notation": "S G S G S",
+      "swaras": [
+        "S",
+        "G",
+        "S",
+        "G",
+        "S"
+      ]
+    },
+    {
+      "id": "A016",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "jump",
+      "name": "Jump S–M",
+      "notation": "S M S M S",
+      "swaras": [
+        "S",
+        "M",
+        "S",
+        "M",
+        "S"
+      ]
+    },
+    {
+      "id": "A017",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "jump",
+      "name": "Jump S–P",
+      "notation": "S P S P S",
+      "swaras": [
+        "S",
+        "P",
+        "S",
+        "P",
+        "S"
+      ]
+    },
+    {
+      "id": "A018",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "jump",
+      "name": "Jump S–N",
+      "notation": "S N S N S",
+      "swaras": [
+        "S",
+        "N",
+        "S",
+        "N",
+        "S"
+      ]
+    },
+    {
+      "id": "A019",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "jump",
+      "name": "Jump R–M",
+      "notation": "R M R M R",
+      "swaras": [
+        "R",
+        "M",
+        "R",
+        "M",
+        "R"
+      ]
+    },
+    {
+      "id": "A020",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "jump",
+      "name": "Jump R–P",
+      "notation": "R P R P R",
+      "swaras": [
+        "R",
+        "P",
+        "R",
+        "P",
+        "R"
+      ]
+    },
+    {
+      "id": "A021",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "jump",
+      "name": "Jump G–P",
+      "notation": "G P G P G",
+      "swaras": [
+        "G",
+        "P",
+        "G",
+        "P",
+        "G"
+      ]
+    },
+    {
+      "id": "A022",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "jump",
+      "name": "Jump G–N",
+      "notation": "G N G N G",
+      "swaras": [
+        "G",
+        "N",
+        "G",
+        "N",
+        "G"
+      ]
+    },
+    {
+      "id": "A023",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "jump",
+      "name": "Jump M–N",
+      "notation": "M N M N M",
+      "swaras": [
+        "M",
+        "N",
+        "M",
+        "N",
+        "M"
+      ]
+    },
+    {
+      "id": "A024",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "jump",
+      "name": "Jump P–Ṡ",
+      "notation": "P Ṡ P Ṡ P",
+      "swaras": [
+        "P",
+        "Ṡ",
+        "P",
+        "Ṡ",
+        "P"
+      ]
+    },
+    {
+      "id": "A025",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "zigzag",
+      "name": "Zigzag from S",
+      "notation": "S R S G R S",
+      "swaras": [
+        "S",
+        "R",
+        "S",
+        "G",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "A026",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "zigzag",
+      "name": "Zigzag from R",
+      "notation": "R G R M G R",
+      "swaras": [
+        "R",
+        "G",
+        "R",
+        "M",
+        "G",
+        "R"
+      ]
+    },
+    {
+      "id": "A027",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "zigzag",
+      "name": "Zigzag from G",
+      "notation": "G M G P M G",
+      "swaras": [
+        "G",
+        "M",
+        "G",
+        "P",
+        "M",
+        "G"
+      ]
+    },
+    {
+      "id": "A028",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "zigzag",
+      "name": "Zigzag from M",
+      "notation": "M P M D P M",
+      "swaras": [
+        "M",
+        "P",
+        "M",
+        "D",
+        "P",
+        "M"
+      ]
+    },
+    {
+      "id": "A029",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "zigzag",
+      "name": "Zigzag from P",
+      "notation": "P D P N D P",
+      "swaras": [
+        "P",
+        "D",
+        "P",
+        "N",
+        "D",
+        "P"
+      ]
+    },
+    {
+      "id": "A030",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "zigzag",
+      "name": "Zigzag from D",
+      "notation": "D N D undefined N D",
+      "swaras": [
+        "D",
+        "N",
+        "D",
+        null,
+        "N",
+        "D"
+      ]
+    },
+    {
+      "id": "A031",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "quad",
+      "name": "Four notes from S",
+      "notation": "S R G M",
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "M"
+      ]
+    },
+    {
+      "id": "A032",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "quad",
+      "name": "Four notes from R",
+      "notation": "R G M P",
+      "swaras": [
+        "R",
+        "G",
+        "M",
+        "P"
+      ]
+    },
+    {
+      "id": "A033",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "quad",
+      "name": "Four notes from G",
+      "notation": "G M P D",
+      "swaras": [
+        "G",
+        "M",
+        "P",
+        "D"
+      ]
+    },
+    {
+      "id": "A034",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "quad",
+      "name": "Four notes from M",
+      "notation": "M P D N",
+      "swaras": [
+        "M",
+        "P",
+        "D",
+        "N"
+      ]
+    },
+    {
+      "id": "A035",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "quad",
+      "name": "Four notes from P",
+      "notation": "P D N",
+      "swaras": [
+        "P",
+        "D",
+        "N"
+      ]
+    },
+    {
+      "id": "A036",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "repeat",
+      "name": "Repeat cell 35",
+      "notation": "D N D N",
+      "swaras": [
+        "D",
+        "N",
+        "D",
+        "N"
+      ]
+    },
+    {
+      "id": "A037",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "repeat",
+      "name": "Repeat cell 36",
+      "notation": "S R G S R G",
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "S",
+        "R",
+        "G"
+      ]
+    },
+    {
+      "id": "A038",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "repeat",
+      "name": "Repeat cell 37",
+      "notation": "R G M R G M",
+      "swaras": [
+        "R",
+        "G",
+        "M",
+        "R",
+        "G",
+        "M"
+      ]
+    },
+    {
+      "id": "A039",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "repeat",
+      "name": "Repeat cell 38",
+      "notation": "G M P G M P",
+      "swaras": [
+        "G",
+        "M",
+        "P",
+        "G",
+        "M",
+        "P"
+      ]
+    },
+    {
+      "id": "A040",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "repeat",
+      "name": "Repeat cell 39",
+      "notation": "M P D M P D",
+      "swaras": [
+        "M",
+        "P",
+        "D",
+        "M",
+        "P",
+        "D"
+      ]
+    },
+    {
+      "id": "A041",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "repeat",
+      "name": "Repeat cell 40",
+      "notation": "P D N P D N",
+      "swaras": [
+        "P",
+        "D",
+        "N",
+        "P",
+        "D",
+        "N"
+      ]
+    },
+    {
+      "id": "A042",
+      "thaat": "Bilawal",
+      "difficulty": 3,
+      "type": "repeat",
+      "name": "Repeat cell 41",
+      "notation": "D N D N",
+      "swaras": [
+        "D",
+        "N",
+        "D",
+        "N"
+      ]
+    },
+    {
+      "id": "A043",
+      "thaat": "Bilawal",
+      "difficulty": 3,
+      "type": "repeat",
+      "name": "Repeat cell 42",
+      "notation": "S R G S R G",
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "S",
+        "R",
+        "G"
+      ]
+    },
+    {
+      "id": "A044",
+      "thaat": "Bilawal",
+      "difficulty": 3,
+      "type": "repeat",
+      "name": "Repeat cell 43",
+      "notation": "R G M R G M",
+      "swaras": [
+        "R",
+        "G",
+        "M",
+        "R",
+        "G",
+        "M"
+      ]
+    },
+    {
+      "id": "A045",
+      "thaat": "Bilawal",
+      "difficulty": 3,
+      "type": "repeat",
+      "name": "Repeat cell 44",
+      "notation": "G M P G M P",
+      "swaras": [
+        "G",
+        "M",
+        "P",
+        "G",
+        "M",
+        "P"
+      ]
+    },
+    {
+      "id": "A046",
+      "thaat": "Bilawal",
+      "difficulty": 3,
+      "type": "repeat",
+      "name": "Repeat cell 45",
+      "notation": "M P D M P D",
+      "swaras": [
+        "M",
+        "P",
+        "D",
+        "M",
+        "P",
+        "D"
+      ]
+    },
+    {
+      "id": "A047",
+      "thaat": "Bilawal",
+      "difficulty": 3,
+      "type": "repeat",
+      "name": "Repeat cell 46",
+      "notation": "P D N P D N",
+      "swaras": [
+        "P",
+        "D",
+        "N",
+        "P",
+        "D",
+        "N"
+      ]
+    },
+    {
+      "id": "A048",
+      "thaat": "Bilawal",
+      "difficulty": 3,
+      "type": "repeat",
+      "name": "Repeat cell 47",
+      "notation": "D N D N",
+      "swaras": [
+        "D",
+        "N",
+        "D",
+        "N"
+      ]
+    },
+    {
+      "id": "A049",
+      "thaat": "Bilawal",
+      "difficulty": 3,
+      "type": "repeat",
+      "name": "Repeat cell 48",
+      "notation": "S R G S R G",
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "S",
+        "R",
+        "G"
+      ]
+    },
+    {
+      "id": "A050",
+      "thaat": "Bilawal",
+      "difficulty": 3,
+      "type": "repeat",
+      "name": "Repeat cell 49",
+      "notation": "R G M R G M",
+      "swaras": [
+        "R",
+        "G",
+        "M",
+        "R",
+        "G",
+        "M"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "ch-076",
+  "partId": "part-07",
+  "number": 76,
+  "type": "lesson",
+  "title": "Krintan",
+  "duration": "22 min",
+  "icon": "✂️",
+  "tags": [
+    "ornament",
+    "krintan"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Krintan** — cutting between notes with sharp articulation."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Context:** Rhythmic ornament in drut passages; advanced technique."
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "content": "**Exercises:**\n• Slow krintan S R G R S before speed\n\n{{widget:ornament-drill:krintan}}"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Krintan involves:",
+      "options": [
+        "Sharp cuts between notes",
+        "Only meend",
+        "Silence",
+        "Drone"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

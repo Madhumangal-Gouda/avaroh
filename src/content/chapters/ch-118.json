@@ -1,0 +1,74 @@
+{
+  "id": "ch-118",
+  "partId": "part-12",
+  "number": 118,
+  "type": "reference",
+  "title": "Girija Devi",
+  "duration": "22 min",
+  "icon": "💃",
+  "tags": [
+    "master"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Girija Devi** — Benaras · Thumri"
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Musical style:** Thumri queen, bol-banav master\n\n> Cross-link: Part XI gharana chapters."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Thumri in Khamaj**\n• **Dadra**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Girija Devi is associated with:",
+      "options": [
+        "Benaras",
+        "Film only",
+        "Carnatic",
+        "Tabla"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Thumri in Khamaj",
+      "artist": "",
+      "notes": ""
+    },
+    {
+      "title": "Dadra",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

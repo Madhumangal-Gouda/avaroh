@@ -1,0 +1,74 @@
+{
+  "id": "ch-116",
+  "partId": "part-12",
+  "number": 116,
+  "type": "reference",
+  "title": "Ustad Amir Khan",
+  "duration": "22 min",
+  "icon": "🌙",
+  "tags": [
+    "master"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Ustad Amir Khan** — Indore · Kirana influence"
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Musical style:** Vilambit serenity, slow alap master\n\n> Cross-link: Part XI gharana chapters."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Darbari Kanada**\n• **Marwa**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Ustad Amir Khan is associated with:",
+      "options": [
+        "Indore",
+        "Film only",
+        "Carnatic",
+        "Tabla"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Darbari Kanada",
+      "artist": "",
+      "notes": ""
+    },
+    {
+      "title": "Marwa",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

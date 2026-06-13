@@ -1,0 +1,132 @@
+{
+  "id": "ch-050",
+  "partId": "part-05",
+  "number": 50,
+  "type": "raga",
+  "title": "Raga Malkauns",
+  "duration": "28 min",
+  "icon": "🌌",
+  "tags": [
+    "raga",
+    "malkauns",
+    "bhairavi"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Malkauns** — Thaat **Bhairavi** · Audav–Audav\n\nMalkauns is among the oldest ragas — deep midnight meditation. Pentatonic with komal g, d, n.\n\n**Thaat chapter:** Part IV Ch 27 (Bhairavi)\n\n{{illustration:raga-card:Malkauns}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** Komal Ga, Dha, Ni (Ma and Re omitted)\n\n**Aroha:**\n~~S g M d n Ṡ~~\n\n**Avaroha:**\n~~Ṡ n d M g S~~\n\n**Pakad:**\n~~g M d — n d M g S~~\n\n**Vadi:** Ma · **Samvadi:** Sa"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Late night, midnight\n**Season:** All seasons\n**Rasa / mood:** Shanta — deep meditation\n\n**Chalan (movement rules):**\nExtremely slow. g M d n zone. No Re or Pa in typical performance. Hypnotic repetition."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~g M d — opening drone-like~~\n• ~~n d M g S — descent~~\n• ~~M d n Ṡ — sparse ascent~~\n\n**Sargam line:**\n~~S g M d n Ṡ | Ṡ n d M g S — very slow~~"
+    },
+    {
+      "id": "bandish",
+      "title": "Bandish",
+      "content": "**Taal:** Jhaptal\n\n**Sthayi:**\n~~g M d n — d M g S~~\n\n**Antara:**\n~~M d n Ṡ — n d M g S~~\n\n> Study slowly with tanpura before adding tabla. Landing on Sam is part of the bandish discipline."
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Rare — Malkauns is alap-dominant.\n\n**Raga-specific alankars:**\n• ~~g M d | M d n | n d M g S — slow only~~\n\n**Studio:** Set tanpura Sa — Midnight pentatonic — g, d, n komal; meditative."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Using Re or Pa\n• Fast taans too early\n• Light treatment\n\n**Practice routine:**\n• 20 min: vilambit alap only\n• Midnight riyaz if possible\n• Compare with Bhairavi thaat"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Malkauns** — Ustad Amir Khan · Midnight depth\n• **Raga Malkauns** — Pandit Bhimsen Joshi · Hypnotic repetition\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Malkauns belongs to thaat:",
+      "options": [
+        "Bhairavi",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Malkauns vadi is:",
+      "options": [
+        "Ma",
+        "Sa",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Malkauns pakad includes:",
+      "options": [
+        "g M d",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Malkauns typically omits:",
+      "options": [
+        "Ma and Sa",
+        "Re and Pa",
+        "Ga and Ni",
+        "Dha and Ni"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Malkauns",
+    "thaat": "Bhairavi",
+    "time": "Late night, midnight",
+    "mood": "Shanta — deep meditation",
+    "season": "All seasons",
+    "aroha": "S g M d n Ṡ",
+    "avaroha": "Ṡ n d M g S",
+    "pakad": "g M d — n d M g S",
+    "vadi": "Ma",
+    "samvadi": "Sa"
+  },
+  "listening": [
+    {
+      "title": "Raga Malkauns",
+      "artist": "Ustad Amir Khan",
+      "notes": "Midnight depth"
+    },
+    {
+      "title": "Raga Malkauns",
+      "artist": "Pandit Bhimsen Joshi",
+      "notes": "Hypnotic repetition"
+    }
+  ]
+}

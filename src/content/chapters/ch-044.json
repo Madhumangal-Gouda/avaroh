@@ -1,0 +1,132 @@
+{
+  "id": "ch-044",
+  "partId": "part-05",
+  "number": 44,
+  "type": "raga",
+  "title": "Raga Shree",
+  "duration": "28 min",
+  "icon": "👑",
+  "tags": [
+    "raga",
+    "shree",
+    "poorvi"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Shree** — Thaat **Poorvi** · Sampoorna–Sampoorna\n\nShree is ancient and regal — prescribed for sunset. Poorvi thaat's royal raga with komal Re and tivra Ma.\n\n**Thaat chapter:** Part IV Ch 23 (Poorvi)\n\n{{illustration:raga-card:Shree}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** Komal Re, tivra Ma, komal Dha\n\n**Aroha:**\n~~S r G M' P d N Ṡ~~\n\n**Avaroha:**\n~~Ṡ N d P M' G r S~~\n\n**Pakad:**\n~~r G M' — P d M' G r S~~\n\n**Vadi:** Re · **Samvadi:** Pa"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Sunset\n**Season:** All seasons\n**Rasa / mood:** Veera, Shringara — regal twilight\n\n**Chalan (movement rules):**\nRegal, measured alap. r G M' and P d M' G r S. Pa is important (unlike Lalit)."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~r G M' — royal opening~~\n• ~~P d N Ṡ — ascent~~\n• ~~d P M' G r S — descent~~\n\n**Sargam line:**\n~~S r G M' P d N Ṡ | Ṡ N d P M' G r S~~"
+    },
+    {
+      "id": "bandish",
+      "title": "Bandish",
+      "content": "**Taal:** Teentaal\n\n**Sthayi:**\n~~r G M' P — d N r S~~\n\n**Antara:**\n~~M' P d N — d P M' G r S~~\n\n> Study slowly with tanpura before adding tabla. Landing on Sam is part of the bandish discipline."
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Regal slow taans — sunset dignity.\n\n**Raga-specific alankars:**\n• ~~r G M' | M' P d | P d N — Shree cells~~\n\n**Studio:** Set tanpura Sa — Poorvi sunset — regal r G M'; Re vadi, Pa samvadi."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Casual treatment\n• Wrong time\n• Weak r G M' meend\n\n**Practice routine:**\n• 10 min: Poorvi thaat\n• 10 min: Shree pakad\n• Sunset riyaz"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Shree** — Pandit Bhimsen Joshi · Regal sunset\n• **Raga Shree** — Ustad Amir Khan · Poorvi depth\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Shree belongs to thaat:",
+      "options": [
+        "Poorvi",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Shree vadi is:",
+      "options": [
+        "Re",
+        "Pa",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Shree pakad includes:",
+      "options": [
+        "r G M'",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Shree is prescribed for:",
+      "options": [
+        "Dawn",
+        "Sunset",
+        "Midnight",
+        "Noon"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Shree",
+    "thaat": "Poorvi",
+    "time": "Sunset",
+    "mood": "Veera, Shringara — regal twilight",
+    "season": "All seasons",
+    "aroha": "S r G M' P d N Ṡ",
+    "avaroha": "Ṡ N d P M' G r S",
+    "pakad": "r G M' — P d M' G r S",
+    "vadi": "Re",
+    "samvadi": "Pa"
+  },
+  "listening": [
+    {
+      "title": "Raga Shree",
+      "artist": "Pandit Bhimsen Joshi",
+      "notes": "Regal sunset"
+    },
+    {
+      "title": "Raga Shree",
+      "artist": "Ustad Amir Khan",
+      "notes": "Poorvi depth"
+    }
+  ]
+}

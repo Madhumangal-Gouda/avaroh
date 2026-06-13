@@ -1,0 +1,70 @@
+{
+  "id": "ch-098",
+  "partId": "part-10",
+  "number": 98,
+  "type": "reference",
+  "title": "Sarangi",
+  "duration": "22 min",
+  "icon": "🎻",
+  "tags": [
+    "instrument",
+    "sarangi"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Sarangi** — bowed instrument mimicking vocal nuance; accompaniment and solo."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Sarangi** — bowed instrument mimicking vocal nuance; accompaniment and solo."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Ustad Sultan Khan sarangi**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Sarangi is known for:",
+      "options": [
+        "Vocal-like expression",
+        "Percussion",
+        "Drone only",
+        "Carnatic"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Ustad Sultan Khan sarangi",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

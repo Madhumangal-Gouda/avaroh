@@ -1,0 +1,9 @@
+{
+  "masters": [
+    { "name": "Miyan Tansen", "era": "16th c.", "gharana": "Gwalior lineage", "note": "Legendary court musician of Akbar" },
+    { "name": "Pandit Bhimsen Joshi", "era": "1922–2011", "gharana": "Kirana", "note": "Powerful voice, Puriya Dhanashri, Miyan ki Malhar" },
+    { "name": "Kishori Amonkar", "era": "1932–2017", "gharana": "Jaipur-Atrauli", "note": "Unique introspective style, Raga Bhoop" },
+    { "name": "Ustad Rashid Khan", "era": "1968–", "gharana": "Rampur-Sahaswan", "note": "Modern khayal, Yaman, Darbari" },
+    { "name": "Girija Devi", "era": "1929–2017", "gharana": "Benaras", "note": "Thumri and tappa queen" }
+  ]
+}

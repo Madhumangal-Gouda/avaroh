@@ -1,0 +1,70 @@
+{
+  "id": "ch-087",
+  "partId": "part-08",
+  "number": 87,
+  "type": "lesson",
+  "title": "Bhajan",
+  "duration": "22 min",
+  "icon": "🙏",
+  "tags": [
+    "gayaki",
+    "bhajan"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Bhajan** — devotional song; accessible entry to classical swara and raga ang."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Practice:** Often Keherwa tala. Good for building repertoire and public performance confidence."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Bhimsen Joshi bhajans**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Bhajan is primarily:",
+      "options": [
+        "Devotional song",
+        "Tabla solo",
+        "Dhrupad only",
+        "Film only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Bhimsen Joshi bhajans",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

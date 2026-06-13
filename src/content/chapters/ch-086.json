@@ -1,0 +1,70 @@
+{
+  "id": "ch-086",
+  "partId": "part-08",
+  "number": 86,
+  "type": "lesson",
+  "title": "Dadra",
+  "duration": "22 min",
+  "icon": "🌸",
+  "tags": [
+    "gayaki",
+    "dadra"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Dadra** — six-beat light classical form, folk tenderness."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Link:** Part VI Ch 63 Dadra tala.\n\n**Mood:** Intimate, lyrical — lighter than khayal."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Dadra in Raag Khamaj**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Dadra is in:",
+      "options": [
+        "6-beat tala",
+        "16-beat only",
+        "No tala",
+        "Carnatic"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Dadra in Raag Khamaj",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

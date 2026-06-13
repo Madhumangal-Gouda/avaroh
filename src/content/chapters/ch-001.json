@@ -1,0 +1,39 @@
+{
+  "id": "ch-001",
+  "partId": "part-01",
+  "number": 1,
+  "legacyLessonId": 1,
+  "type": "lesson",
+  "title": "Introduction to Indian Classical Music",
+  "duration": "18 min",
+  "icon": "🏛️",
+  "tags": ["foundations", "philosophy"],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "content": "Indian Classical Music (**Shastriya Sangeet**, शास्त्रीय संगीत) is one of the world's oldest living musical traditions — over 3,000 years old.\n\nUnlike much Western music, it is built on **improvisation within form** — not random freedom, but deep rules mastered over years.\n\n**Two pillars hold everything up:**\n• **Raga** (राग) — the melodic framework. A living personality with rules about notes, movement, and emotion.\n• **Tala** (ताल) — the rhythmic cycle. A repeating beat pattern within which you improvise.\n\nYou are learning **Hindustani Vocal** — the path of the Khayal singer.\n\n**Key principle:** There is no fixed pitch. Your Sa (tonic) is whatever frequency suits your voice. All other notes are relative to your Sa."
+    },
+    {
+      "id": "evolution",
+      "title": "History & Scriptures",
+      "content": "**Ancient roots**\n• **Samaveda** (1500 BCE) — hymns sung with precise intonation; earliest record of melodic thought.\n• **Natyashastra** (200 BCE) — Bharata's treatise on drama, music, and dance; defines ragas, rasas, and instruments.\n• **Sangita Ratnakara** (13th century) — encyclopedic work on theory still referenced today.\n\n**Medieval to modern**\n• **Dhrupad** (15th–17th c.) — austere, temple and court music; still practiced.\n• **Khayal** (18th c. onward) — the main vocal form you will study; allows greater improvisation.\n• **20th century** — All India Radio, gramophone, and gharana recordings preserved the oral tradition.\n\n{{illustration:icm-timeline}}\n\n{{illustration:icm-history-chart}}\n\n**Spiritual dimension:** Music is **sadhana** (spiritual practice). Many masters taught that correct pitch and disciplined riyaz purify the mind."
+    },
+    {
+      "id": "types",
+      "title": "Types of Indian Music",
+      "content": "**Classical (Shastriya)** — Raga-Tala based; years of training. This app focuses here.\n\n**Semi-classical** — Thumri, Dadra, Ghazal — lighter, lyrical, emotionally direct.\n\n**Devotional** — Bhajan, Kirtan, Abhang — spiritual song for congregation or solo.\n\n**Folk** — Region-specific (Baul, Lavani, Bihu…) — rich but separate from the classical curriculum.\n\n**Film music** — Often borrows ragas and talas; useful for ear training but not a substitute for riyaz.\n\n> **Your path:** Classical foundations first. Semi-classical enriches expression later — it does not replace Khayal training."
+    }
+  ],
+  "quiz": [
+    { "q": "What are the two pillars of Indian Classical Music?", "options": ["Melody and Harmony", "Raga and Tala", "Notes and Rhythm", "Shruti and Swara"], "correct": 1 },
+    { "q": "Which text describes the nine rasas?", "options": ["Rigveda", "Natyashastra", "Gitanjali", "Bhatkhande Paddhati"], "correct": 1 },
+    { "q": "Hindustani music is primarily:", "options": ["Composition-based", "Improvisational", "Written notation only", "Percussion-driven"], "correct": 1 },
+    { "q": "In Indian music, your Sa (tonic) is:", "options": ["Always C", "Always D", "Relative to your voice", "Fixed at 440 Hz"], "correct": 2 },
+    { "q": "Khayal became prominent in:", "options": ["Ancient Vedic period", "18th century onward", "1990s film era", "Carnatic tradition only"], "correct": 1 }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    { "title": "Raga Yaman — alap excerpt", "artist": "Any Kirana or Gwalior master", "notes": "Listen for slow unfolding, no rhythm" }
+  ]
+}

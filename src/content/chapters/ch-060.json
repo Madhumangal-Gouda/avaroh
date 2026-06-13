@@ -1,0 +1,99 @@
+{
+  "id": "ch-060",
+  "partId": "part-06",
+  "number": 60,
+  "type": "tala",
+  "title": "Tala Ektaal",
+  "duration": "25 min",
+  "icon": "🎭",
+  "tags": [
+    "tala",
+    "ektaal"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Tala Ektaal** (ताल Ektaal) — **12 matras**\n\nPrimary tala for vilambit khayal — slow compositions with space for alap ang in bandish.\n\n**Genre:** Vilambit khayal\n**Laya:** Vilambit (very slow) — one cycle may take 30–60 seconds\n\n> Part II Ch 9 introduced tala concepts. This chapter goes deep on one cycle."
+    },
+    {
+      "id": "structure",
+      "title": "Structure & Vibhags",
+      "content": "**Matras:** 12\n**Vibhags:** Vibhag 1: 2 matras · Vibhag 2: 2 matras · Vibhag 3: 2 matras · Vibhag 4: 2 matras · Vibhag 5: 2 matras · Vibhag 6: 2 matras\n\n**Hand gestures:** Clap: 1, 3, 9, 11 · Wave: 5, 7\n\n**Sam** is beat 1 — the point of resolution. Singer and tabla must arrive together at Sam.\n\n{{illustration:tala-beats:ektaal}}"
+    },
+    {
+      "id": "bols",
+      "title": "Tabla Bols",
+      "content": "**Bols by vibhag:**\n• ~~Tin Tin~~\n• ~~Na Dhin~~\n• ~~Dhin Na~~\n• ~~Tin Tin~~\n• ~~Na Dhin~~\n• ~~Dhin Na~~\n\n**Practice:** Speak bols aloud while keeping tala with hands — one avartan at vilambit speed first."
+    },
+    {
+      "id": "counting",
+      "title": "Clapping & Counting",
+      "content": "**Clap: 1, 3, 9, 11 · Wave: 5, 7**\n\n**Counting drill:**\n1. Count 1–12 repeatedly without clapping\n2. Add clap/wave on tali/khali beats only\n3. Add bols with mouth\n4. Only then sing on top\n\n**Common mistake:** Losing Sam after improvisation — always return to beat 1 with confidence."
+    },
+    {
+      "id": "player",
+      "title": "Tala Player",
+      "content": "**Interactive practice** — use the player below. Start at vilambit BPM, then madhya when stable.\n\n{{widget:tala-player:ektaal}}"
+    },
+    {
+      "id": "riyaz",
+      "title": "Daily Riyaz",
+      "content": "**Suggested routine:**\n• Count 12 beats with clap/wave pattern slowly\n• One vilambit bandish phrase per avartan\n• Never rush — Ektaal teaches patience\n\n**Riyaz tab:** Part VI talas appear in your daily plan after Ch 59. Clap 5 min before sargam."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Ektaal has how many matras?",
+      "options": [
+        "12",
+        "8",
+        "16",
+        "12"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Ektaal is primarily used for:",
+      "options": [
+        "Fast tarana",
+        "Vilambit khayal",
+        "Dadra only",
+        "Carnatic"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Sam is:",
+      "options": [
+        "Beat 1 — point of resolution",
+        "The last beat",
+        "Khali only",
+        "Optional"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Khali is marked by:",
+      "options": [
+        "Clap",
+        "Wave of hand",
+        "Foot stamp",
+        "Silence only"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before singing with tala you should:",
+      "options": [
+        "Skip counting",
+        "Internalize clap pattern first",
+        "Start at drut",
+        "Ignore Sam"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

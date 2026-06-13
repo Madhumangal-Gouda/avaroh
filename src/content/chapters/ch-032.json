@@ -1,0 +1,132 @@
+{
+  "id": "ch-032",
+  "partId": "part-05",
+  "number": 32,
+  "type": "raga",
+  "title": "Raga Bhimpalasi",
+  "duration": "28 min",
+  "icon": "☀️",
+  "tags": [
+    "raga",
+    "bhimpalasi",
+    "kafi"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Bhimpalasi** — Thaat **Kafi** · Audav–Sampoorna\n\nBhimpalasi's pentatonic ascent and full descent create its emotional arc — simple climb, rich exhale. A favourite for intermediate students.\n\n**Thaat chapter:** Part IV Ch 25 (Kafi)\n\n{{illustration:raga-card:Bhimpalasi}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** Komal Ga and komal Ni\n\n**Aroha:**\n~~S g M P n Ṡ~~\n\n**Avaroha:**\n~~Ṡ n D P M g R S~~\n\n**Pakad:**\n~~n D P — M g R S~~\n\n**Vadi:** Ma · **Samvadi:** Sa"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Afternoon, 12–3 PM\n**Season:** Summer afternoon\n**Rasa / mood:** Shringara, Karuna — longing\n\n**Chalan (movement rules):**\nSkip Re and Dha in aroha; they appear in avaroha. Komal Ga with slight andolan. n D P is the signature zone."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~g M P n Ṡ — pentatonic ascent~~\n• ~~n D P M g R S — pakad descent~~\n• ~~M g R S — resolve to Sa~~\n\n**Sargam line:**\n~~S g M P n Ṡ | Ṡ n D P M g R S~~"
+    },
+    {
+      "id": "bandish",
+      "title": "Bandish",
+      "content": "**Taal:** Teentaal\n\n**Sthayi:**\n~~g M P n — n D P M g R S~~\n\n**Antara:**\n~~Ṡ n D P — M g R S~~\n\n> Study slowly with tanpura before adding tabla. Landing on Sam is part of the bandish discipline."
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Taans often on g M P n — keep komal Ga tender.\n\n**Raga-specific alankars:**\n• ~~g M P | M P n | n D P — ascent cells~~\n• ~~n D P M g R S — pakad line~~\n\n**Studio:** Set tanpura Sa — Komal Ga and Ni — asymmetric ascent (5 notes) vs descent (7)."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Using Re in ascent\n• Rushing past komal Ga\n• Heavy Bhairav-style treatment\n\n**Practice routine:**\n• 10 min: Kafi thaat then Bhimpalasi pakad\n• 10 min: aroha/avaroha contrast drill\n• 5 min: afternoon riyaz only — respect time"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Bhimpalasi** — Pandit Kumar Gandharva · Afternoon longing\n• **Raga Bhimpalasi** — Pandit Jasraj · Clear aroha/avaroha contrast\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Bhimpalasi belongs to thaat:",
+      "options": [
+        "Kafi",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Bhimpalasi vadi is:",
+      "options": [
+        "Ma",
+        "Sa",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Bhimpalasi pakad includes:",
+      "options": [
+        "n D P",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Bhimpalasi aroha uses:",
+      "options": [
+        "All 7 notes",
+        "5 notes (no Re, Dha)",
+        "6 notes",
+        "4 notes"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Bhimpalasi",
+    "thaat": "Kafi",
+    "time": "Afternoon, 12–3 PM",
+    "mood": "Shringara, Karuna — longing",
+    "season": "Summer afternoon",
+    "aroha": "S g M P n Ṡ",
+    "avaroha": "Ṡ n D P M g R S",
+    "pakad": "n D P — M g R S",
+    "vadi": "Ma",
+    "samvadi": "Sa"
+  },
+  "listening": [
+    {
+      "title": "Raga Bhimpalasi",
+      "artist": "Pandit Kumar Gandharva",
+      "notes": "Afternoon longing"
+    },
+    {
+      "title": "Raga Bhimpalasi",
+      "artist": "Pandit Jasraj",
+      "notes": "Clear aroha/avaroha contrast"
+    }
+  ]
+}

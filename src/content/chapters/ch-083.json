@@ -1,0 +1,75 @@
+{
+  "id": "ch-083",
+  "partId": "part-08",
+  "number": 83,
+  "type": "lesson",
+  "title": "Tarana",
+  "duration": "22 min",
+  "icon": "🔮",
+  "tags": [
+    "gayaki",
+    "tarana"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Tarana** — fast syllables (nom, tom, dir, tan) instead of poetry; Amir Khusrau tradition."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Purpose:** Speed, rhythm, breath control. Master vilambit khayal first.\n\n**Bols:** nom · tom · dim · tanom · yalali — gharana variations."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Jasraj tarana**\n• **Shruti Sadolikar tarana**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Tarana uses:",
+      "options": [
+        "Abstract syllables",
+        "Sanskrit poetry only",
+        "English",
+        "Silence"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Jasraj tarana",
+      "artist": "",
+      "notes": ""
+    },
+    {
+      "title": "Shruti Sadolikar tarana",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "symbols": [
+    { "symbol": "S R G M P D N", "meaning": "Shuddha swaras (uppercase)" },
+    { "symbol": "r g d n", "meaning": "Komal swaras (lowercase)" },
+    { "symbol": "M' / M̄", "meaning": "Tivra Ma" },
+    { "symbol": "· below", "meaning": "Mandra saptak" },
+    { "symbol": "· above", "meaning": "Taar saptak" },
+    { "symbol": "S—", "meaning": "Held note (multiple beats)" },
+    { "symbol": "S-", "meaning": "Half duration" },
+    { "symbol": "|", "meaning": "Beat boundary / vibhag" }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "ch-117",
+  "partId": "part-12",
+  "number": 117,
+  "type": "reference",
+  "title": "Ustad Bade Ghulam Ali Khan",
+  "duration": "22 min",
+  "icon": "👑",
+  "tags": [
+    "master"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Ustad Bade Ghulam Ali Khan** — Patiala gharana"
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Musical style:** Thumri-khyal blend, unmatched tonal beauty\n\n> Cross-link: Part XI gharana chapters."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Thumri**\n• **Sindhura**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Ustad Bade Ghulam Ali Khan is associated with:",
+      "options": [
+        "Patiala gharana",
+        "Film only",
+        "Carnatic",
+        "Tabla"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Thumri",
+      "artist": "",
+      "notes": ""
+    },
+    {
+      "title": "Sindhura",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

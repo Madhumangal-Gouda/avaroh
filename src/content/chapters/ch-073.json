@@ -1,0 +1,64 @@
+{
+  "id": "ch-073",
+  "partId": "part-07",
+  "number": 73,
+  "type": "lesson",
+  "title": "Murki",
+  "duration": "22 min",
+  "icon": "🌀",
+  "tags": [
+    "ornament",
+    "murki"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Murki** (मुर्की) is a quick turn of 3–4 notes — a decorative flourish."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Technique:** Light, precise clusters like G R S or M G R. Never heavy in vilambit alap early on."
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "content": "**Exercises:**\n• G R S murki slowly, then medium speed\n• Use in drut bandish only after vilambit secure\n\n{{widget:ornament-drill:murki}}"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Murki involves:",
+      "options": [
+        "One note only",
+        "Quick turn of 3–4 notes",
+        "Silence",
+        "Tala cycle"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

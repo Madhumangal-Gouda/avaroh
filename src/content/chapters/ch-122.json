@@ -1,0 +1,64 @@
+{
+  "id": "ch-122",
+  "partId": "part-13",
+  "number": 122,
+  "type": "assessment",
+  "title": "Part Exams",
+  "duration": "22 min",
+  "icon": "📝",
+  "tags": [
+    "assessment",
+    "exam"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Self-assessment** — quiz scores across each part validate readiness to advance."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**13 part exams** — aggregate chapter quizzes per part. Pass threshold: 70%.\n\n{{widget:part-exams}}"
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "content": "**Exercises:**\n• Take Part I exam when Parts 1–2 complete\n• Re-study weak chapters\n\n{{widget:part-exams}}"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Part exams help:",
+      "options": [
+        "Identify weak areas",
+        "Replace riyaz",
+        "Skip chapters",
+        "Avoid listening"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

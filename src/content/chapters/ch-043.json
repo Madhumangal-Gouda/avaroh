@@ -1,0 +1,122 @@
+{
+  "id": "ch-043",
+  "partId": "part-05",
+  "number": 43,
+  "type": "raga",
+  "title": "Raga Multani",
+  "duration": "28 min",
+  "icon": "🏜️",
+  "tags": [
+    "raga",
+    "multani",
+    "todi"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Multani** — Thaat **Todi** · Sampoorna–Sampoorna\n\nMultani from the Todi family — often sung without Pa in alap, with Afghan/Persian associations in name.\n\n**Thaat chapter:** Part IV Ch 28 (Todi)\n\n{{illustration:raga-card:Multani}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** Komal Re, Ga, Dha + tivra Ma; no Pa\n\n**Aroha:**\n~~S r g M' d N Ṡ~~\n\n**Avaroha:**\n~~Ṡ N d M' g r S~~\n\n**Pakad:**\n~~r g M' — d N r S~~\n\n**Vadi:** Pa (in thaat) · **Samvadi:** Sa"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Afternoon\n**Season:** All seasons\n**Rasa / mood:** Karuna — introspective depth\n\n**Chalan (movement rules):**\nTodi thaat colours without full Todi gravity. r g M' and d N r S. Often no Pa."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~r g M' — Multani opening~~\n• ~~d N r S — resolve~~\n• ~~M' d N Ṡ — sparse ascent~~\n\n**Sargam line:**\n~~S r g M' d N Ṡ | Ṡ N d M' g r S~~"
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Slow Todi-family taans.\n\n**Raga-specific alankars:**\n• ~~r g M' | M' d N | d N r S~~\n\n**Studio:** Set tanpura Sa — Todi family — often no Pa; r g M' zone."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Using Pa prominently\n• Confusing with full Todi pakad\n• Rushing\n\n**Practice routine:**\n• Compare Todi vs Multani\n• 10 min: r g M' d N drill\n• Todi thaat prep"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Multani** — Ustad Amir Khan · Afternoon Todi ang\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Multani belongs to thaat:",
+      "options": [
+        "Todi",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Multani vadi is:",
+      "options": [
+        "Pa (in thaat)",
+        "Sa",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Multani pakad includes:",
+      "options": [
+        "r g M'",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Multani belongs to thaat:",
+      "options": [
+        "Marwa",
+        "Todi",
+        "Kalyan",
+        "Bhairav"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Multani",
+    "thaat": "Todi",
+    "time": "Afternoon",
+    "mood": "Karuna — introspective depth",
+    "season": "All seasons",
+    "aroha": "S r g M' d N Ṡ",
+    "avaroha": "Ṡ N d M' g r S",
+    "pakad": "r g M' — d N r S",
+    "vadi": "Pa (in thaat)",
+    "samvadi": "Sa"
+  },
+  "listening": [
+    {
+      "title": "Raga Multani",
+      "artist": "Ustad Amir Khan",
+      "notes": "Afternoon Todi ang"
+    }
+  ]
+}

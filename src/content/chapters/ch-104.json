@@ -1,0 +1,70 @@
+{
+  "id": "ch-104",
+  "partId": "part-11",
+  "number": 104,
+  "type": "reference",
+  "title": "Agra Gharana",
+  "duration": "22 min",
+  "icon": "🦁",
+  "tags": [
+    "gharana",
+    "agra"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Agra Gharana Gharana** — Faiyaz Khan lineage"
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Style:** Powerful voice, nom-tom alap, deep resonance\n\n**Major artists:** Faiyaz Khan, Sharafat Hussain Khan"
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Ustad Faiyaz Khan**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Agra Gharana gharana is known for:",
+      "options": [
+        "Powerful voice, nom-tom alap, deep reson",
+        "Film only",
+        "Carnatic",
+        "No vocal"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Ustad Faiyaz Khan",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

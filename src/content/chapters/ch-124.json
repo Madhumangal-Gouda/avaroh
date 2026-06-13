@@ -1,0 +1,64 @@
+{
+  "id": "ch-124",
+  "partId": "part-13",
+  "number": 124,
+  "type": "assessment",
+  "title": "Ear Training Tests",
+  "duration": "22 min",
+  "icon": "👂",
+  "tags": [
+    "assessment",
+    "ear"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Ear tests** — extends Part III Ch 17 with scored levels aligned to curriculum."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Levels:** Swara ID · Raga family · Time of day association.\n\n{{widget:ear-training}}"
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "content": "**Exercises:**\n• Score 80%+ on Level 1 before Level 2\n• Weekly 5-min ear test\n\n{{widget:ear-training}}"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Ear training tests measure:",
+      "options": [
+        "Listening discrimination",
+        "Volume only",
+        "Lyrics memory",
+        "Tabla speed"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

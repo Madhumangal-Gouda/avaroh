@@ -1,0 +1,87 @@
+{
+  "id": "ch-028",
+  "partId": "part-04",
+  "number": 28,
+  "type": "lesson",
+  "title": "Thaat Todi",
+  "duration": "22 min",
+  "icon": "🎭",
+  "tags": [
+    "thaat",
+    "todi"
+  ],
+  "sections": [
+    {
+      "id": "scale",
+      "title": "Scale & Vikrit Swaras",
+      "content": "**Thaat Todi** (ठाट Todi) — Bhatkhande parent scale #10 of 10.\n\n**Aroha / Avaroha (thaat sargam):**\n~~S r g M' P d N | N d P M' g r S~~\n\n**Vikrit summary:** Komal Re, Ga, Dha + tivra Ma\n\n**Character:** Serious, introspective, guru-shishya gravity. Dense microtonal shading.\n\n**Time association:** Morning (9 – 12 AM)\n\n{{illustration:thaat-chart}}\n\n> **Guide:** Full comparison in Library → Thaat chart."
+    },
+    {
+      "id": "ragas",
+      "title": "Key Ragas",
+      "content": "**Vadi / samvadi hint:** Dha or Ga\n\n**Ragas from this thaat** (study in Part V):\n• **Todi** — see Part V Raga Library\n• **Multani** — see Part V Raga Library\n• **Lalit** — see Part V Raga Library\n• **Gurjari Todi** — see Part V Raga Library\n• **Bilaskhani Todi** — see Part V Raga Library\n\n**Practice tip:** Learn thaat sargam for 2 weeks before any raga from this family. The thaat is not a raga — no pakad, no emotional rules."
+    },
+    {
+      "id": "riyaz",
+      "title": "Thaat Riyaz",
+      "content": "**Daily exercises (tanpura on, madhya saptak):**\n• S r g M' P d N Ṡ — isolate tivra Ma from komal Ga\n• r g M' | d N r S — Todi thaat phrase\n• Andolan on r and g — never flat komal notes\n\n**Studio tip:** Set tanpura to your Sa — thaat practice uses the same drone; colour comes from vikrit swaras, not a new tonic.\n\n**Filter alankars:** Part III Ch 14 → difficulty 2+ when this thaat uses komal/tivra notes.\n\n**Common mistake:** Singing thaat sargam with raga pakad — keep it straight sargam first."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Thaat Todi notation:",
+      "options": [
+        "S r g M' P d N",
+        "S r g M P d n",
+        "S R G M P D N only",
+        "S r G M' P D N"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Todi thaat combines:",
+      "options": [
+        "Komal Re, Ga, Dha and tivra Ma",
+        "All shuddha",
+        "Komal Ni only",
+        "No Pa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "A thaat is best practiced as:",
+      "options": [
+        "Fast taan",
+        "Slow sargam with tanpura",
+        "Without drone",
+        "Tabla solo"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Thaat sargam differs from raga because:",
+      "options": [
+        "It has no pakad rules",
+        "It uses different talas only",
+        "It has no swaras",
+        "It is always komal"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Part V contains:",
+      "options": [
+        "Individual raga chapters from this thaat",
+        "Only tabla lessons",
+        "Carnatic lessons",
+        "Film songs only"
+      ],
+      "correct": 0
+    }
+  ],
+  "ragaMeta": {
+    "thaat": "Todi",
+    "scale": "S r g M' P d N"
+  },
+  "listening": []
+}

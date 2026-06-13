@@ -1,0 +1,64 @@
+{
+  "id": "ch-079",
+  "partId": "part-07",
+  "number": 79,
+  "type": "lesson",
+  "title": "Zamzama",
+  "duration": "22 min",
+  "icon": "🔀",
+  "tags": [
+    "ornament",
+    "zamzama"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Zamzama** — cascading ornament linking multiple swaras in quick succession."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Context:** Advanced khayal and tarana ornament; gharana-specific flavours."
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "content": "**Exercises:**\n• Study zamzama in Rashid Khan recordings before attempting\n\n{{widget:ornament-drill:zamzama}}"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Zamzama is:",
+      "options": [
+        "Cascading quick ornaments",
+        "Single note hold",
+        "Tala khali",
+        "Alap only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

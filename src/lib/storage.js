@@ -32,3 +32,14 @@ export function markRiyazToday() {
 export function getStreak() {
   return loadJSON("sg_streak", { count: 0, lastDate: null });
 }
+
+/** Load progress with legacy key migration; persists when keys change. */
+export function loadProgress(migrateFn) {
+  const raw = loadJSON("sg_progress", {});
+  if (typeof migrateFn !== "function") return raw;
+  const migrated = migrateFn(raw);
+  if (JSON.stringify(migrated) !== JSON.stringify(raw)) {
+    saveJSON("sg_progress", migrated);
+  }
+  return migrated;
+}

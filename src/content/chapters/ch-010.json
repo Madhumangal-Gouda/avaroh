@@ -1,0 +1,36 @@
+{
+  "id": "ch-010",
+  "partId": "part-02",
+  "number": 10,
+  "type": "lesson",
+  "title": "Laya — Tempo & Layakari",
+  "duration": "22 min",
+  "icon": "🎲",
+  "tags": ["laya", "rhythm"],
+  "sections": [
+    {
+      "id": "tempo",
+      "title": "Three Tempos",
+      "content": "**Laya** (लय) is tempo — the speed at which matras pass.\n\n• **Vilambit** — very slow; meditative alap and bandish\n• **Madhya** — medium; most learning happens here\n• **Drut** — fast; taan and virtuosity\n• **Ati-drut** — very fast; advanced only\n\nVilambit builds rasa and pitch control. Drut is a reward for mastery — not a starting point."
+    },
+    {
+      "id": "layakari",
+      "title": "Layakari — Rhythmic Play",
+      "content": "**Layakari** subdivides beats while keeping the same tala cycle:\n\n• **Barabar (1:1)** — one note per beat\n• **Dugun (2:1)** — two notes per beat\n• **Tigun (3:1)** — three per beat\n• **Chaugun (4:1)** — four per beat\n\n**Rule:** The tala cycle and Sam stay fixed — only note density changes.\n\n**Tihai** (तिहाई): a phrase sung **three times**, landing exactly on Sam. One of the most satisfying moments in a concert."
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "content": "**Exercise:** In Teentaal at madhya laya, sing S R G M (barabar), then S R G M in dugun — still arriving at Sam.\n\n> **Try it:** Riyaz tab metronome — start BPM 50, increase only when Sam stays precise.\n\n**Next:** Part VI tala chapters + future TalaPlayer for audio."
+    }
+  ],
+  "quiz": [
+    { "q": "'Vilambit' laya means:", "options": ["Very fast", "Medium", "Very slow", "Irregular"], "correct": 2 },
+    { "q": "'Dugun' means:", "options": ["Half speed", "Normal speed", "Double notes per beat", "Triple speed"], "correct": 2 },
+    { "q": "A tihai is sung:", "options": ["Once", "Twice", "Three times landing on Sam", "Without tala"], "correct": 2 },
+    { "q": "In layakari, what must stay constant?", "options": ["Note pitch only", "Tala cycle and Sam", "Volume", "Raga pakad"], "correct": 1 },
+    { "q": "Beginners should start laya practice at:", "options": ["Drut", "Vilambit or madhya", "Ati-drut", "Random tempo"], "correct": 1 }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "ch-012",
+  "partId": "part-02",
+  "number": 12,
+  "legacyLessonId": 12,
+  "type": "lesson",
+  "title": "Voice Production & Care",
+  "duration": "20 min",
+  "icon": "💨",
+  "tags": ["voice", "health"],
+  "sections": [
+    {
+      "id": "breath",
+      "title": "Breathing",
+      "content": "Your voice is your instrument — irreplaceable. Protect it.\n\n**Diaphragmatic breathing:** Hand on belly; belly expands on inhale (not chest). Foundation of all singing.\n\n**Exercise 1 — Sustained Sa:** Deep breath, sing Sa, hold without strain. Goal: 15–20 sec initially, 30+ after months.\n\n**Exercise 2 — One-breath sargam:** S R G M P D N S N D P M G R S on one breath. Don't gasp."
+    },
+    {
+      "id": "resonance",
+      "title": "Resonance & Projection",
+      "content": "**Resonance** — sound amplified in chest (mandra), pharynx (madhya), head (taar). Good singers feel vibration, not throat tension.\n\n{{illustration:voice-resonance}}\n\n**Projection** comes from breath support and open throat — not shouting. Think \"forward and up,\" not \"loud.\"\n\n**Avoid:** Pushing from the throat, clenching jaw, raising shoulders on inhale."
+    },
+    {
+      "id": "care",
+      "title": "Vocal Health",
+      "content": "**Rules:**\n• Never sing when hoarse — rest completely\n• Warm up slowly; never start with high notes\n• No ice water before/during riyaz\n• Avoid shouting and whispering (both strain)\n• Steam inhalation helps; sleep repairs the voice\n\n**Stop immediately if:** Pain, scratchiness, abnormal cracking, throat tightness.\n\n> Honey-ginger (adrak) is traditional support — not a substitute for rest."
+    }
+  ],
+  "quiz": [
+    { "q": "Correct singing breath uses the:", "options": ["Chest only", "Diaphragm", "Shoulders", "Throat push"], "correct": 1 },
+    { "q": "When hoarse, you should:", "options": ["Sing softly", "Rest completely", "Drink cold water", "Practice louder"], "correct": 1 },
+    { "q": "Projection comes from:", "options": ["Shouting", "Breath support and resonance", "Whispering", "Skipping warm-up"], "correct": 1 },
+    { "q": "Sustained Sa goal after ~6 months:", "options": ["5 sec", "30+ sec", "2 min", "No hold needed"], "correct": 1 },
+    { "q": "Throat pain while singing means:", "options": ["Push harder", "Stop and rest", "Switch to drut", "Ignore it"], "correct": 1 }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

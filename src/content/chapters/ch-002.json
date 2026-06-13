@@ -1,0 +1,36 @@
+{
+  "id": "ch-002",
+  "partId": "part-01",
+  "number": 2,
+  "type": "lesson",
+  "title": "Hindustani vs Carnatic Music",
+  "duration": "16 min",
+  "icon": "🎭",
+  "tags": ["traditions", "comparison"],
+  "sections": [
+    {
+      "id": "origins",
+      "title": "Origins & Geography",
+      "content": "India has two great classical traditions that share ancient roots but diverged over centuries.\n\n**Hindustani** — North India, influenced by Persian and Mughal court culture. Emphasis on vocal improvisation (alap, taan), sitar, sarod, tabla.\n\n**Carnatic** — South India (Tamil Nadu, Karnataka, Andhra, Kerala). Stronger links to temple music and composed **kritis**. Primary instruments: veena, violin, mridangam.\n\nBoth use ragas and talas, but name, group, and perform them differently."
+    },
+    {
+      "id": "style",
+      "title": "Style & Performance",
+      "content": "**Hindustani vocal:** Khayal and dhrupad dominate. Long alap without rhythm, then bandish with tabla. Improvisation is central.\n\n**Carnatic vocal:** Begins with structured exercises (sarali, janta varisais), then varnams and kritis. Improvisation (raga alapana, neraval, swara kalpana) follows strict forms.\n\n**Language:** Hindustani uses Hindi, Urdu, Braj bhasha in bandishes. Carnatic compositions are mostly Telugu, Tamil, Kannada, Sanskrit.\n\n**Notation:** Hindustani — Bhatkhande or Paluskar swaralipi. Carnatic — solfège syllables (Sa Ri Ga Ma) in script form."
+    },
+    {
+      "id": "compare",
+      "title": "Comparison",
+      "content": "{{illustration:hindustani-carnatic}}\n\n**Similarities:** Raga-melody, tala-rhythm, drone (tanpura/shruti), oral tradition, guru-shishya parampara.\n\n**For you:** This app teaches **Hindustani vocal**. Understanding Carnatic helps you appreciate Indian music as a whole — but your riyaz, ragas, and talas follow the Hindustani system."
+    }
+  ],
+  "quiz": [
+    { "q": "Hindustani music is primarily associated with:", "options": ["South India", "North India", "East India only", "Western countries"], "correct": 1 },
+    { "q": "Carnatic compositions are often in:", "options": ["Urdu only", "Telugu, Tamil, Kannada, Sanskrit", "English", "Persian"], "correct": 1 },
+    { "q": "The main Hindustani vocal form studied in this app is:", "options": ["Tarana only", "Khayal", "Carnatic varnam", "Qawwali"], "correct": 1 },
+    { "q": "Both traditions share:", "options": ["Western harmony", "Raga and Tala", "Fixed 440 Hz Sa", "Equal temperament only"], "correct": 1 },
+    { "q": "Carnatic primary percussion is:", "options": ["Tabla", "Mridangam", "Pakhawaj", "Dholak"], "correct": 1 }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

@@ -1,0 +1,55 @@
+{
+  "id": "ch-127",
+  "partId": "part-03",
+  "number": 127,
+  "legacyLessonId": 27,
+  "type": "lesson",
+  "title": "Paltaas — Scale Patterns in Speed",
+  "duration": "18 min",
+  "icon": "🔄",
+  "tags": [
+    "riyaz",
+    "legacy"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Paltaas** are faster sargam patterns — the bridge between slow alankars and taan.\n\n**Beginner paltaa:**\nS R G R S | R G M G R | G M P M G | M P D P M | P D N D P | D N S N D |\n\n**Rules:**\n• Always with tanpura\n• Start so slow that every note is pure\n• Speed is earned, not forced\n• If pitch breaks, slow down immediately\n\n**Daily:** 5 minutes of paltaas after sargam in your 20-min riyaz."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Paltaas are:",
+      "options": [
+        "Rhythmic bols",
+        "Faster sargam patterns",
+        "Types of tabla",
+        "Raga names"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "When pitch breaks during paltaas you should:",
+      "options": [
+        "Sing louder",
+        "Slow down immediately",
+        "Skip the note",
+        "Change raga"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Paltaas should always be practiced:",
+      "options": [
+        "Without tanpura",
+        "With tanpura",
+        "Only at night",
+        "Only in taar saptak"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

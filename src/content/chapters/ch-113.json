@@ -1,0 +1,74 @@
+{
+  "id": "ch-113",
+  "partId": "part-12",
+  "number": 113,
+  "type": "reference",
+  "title": "Kishori Amonkar",
+  "duration": "22 min",
+  "icon": "✨",
+  "tags": [
+    "master"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Kishori Amonkar** — Jaipur-Atrauli"
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Musical style:** Unique introspective style, rare ragas\n\n> Cross-link: Part XI gharana chapters."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Bageshri**\n• **Jaunpuri**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Kishori Amonkar is associated with:",
+      "options": [
+        "Jaipur-Atrauli",
+        "Film only",
+        "Carnatic",
+        "Tabla"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Bageshri",
+      "artist": "",
+      "notes": ""
+    },
+    {
+      "title": "Jaunpuri",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

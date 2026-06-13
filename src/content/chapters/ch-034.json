@@ -1,0 +1,132 @@
+{
+  "id": "ch-034",
+  "partId": "part-05",
+  "number": 34,
+  "type": "raga",
+  "title": "Raga Bhoopali",
+  "duration": "28 min",
+  "icon": "🪷",
+  "tags": [
+    "raga",
+    "bhoopali",
+    "kalyan"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Bhoopali** — Thaat **Kalyan** · Audav–Audav\n\nAlso called Bhupali — a serene pentatonic raga. With only five shuddha notes, intonation errors are immediately obvious. Gateway raga after sargam.\n\n**Thaat chapter:** Part IV Ch 20 (Kalyan)\n\n{{illustration:raga-card:Bhoopali}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** All shuddha (Ma and Ni omitted)\n\n**Aroha:**\n~~S R G P D Ṡ~~\n\n**Avaroha:**\n~~Ṡ D P G R S~~\n\n**Pakad:**\n~~G R S — D P G R S~~\n\n**Vadi:** Ga · **Samvadi:** Dha"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Late morning\n**Season:** All seasons\n**Rasa / mood:** Shanta, Bhakti — simplicity\n\n**Chalan (movement rules):**\nPure intervals only. No Ma or Ni ever. Devotional, unhurried. G R S is the anchor."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~G R S — mandra opening~~\n• ~~R G P D Ṡ — simple ascent~~\n• ~~D P G R S — descent pakad~~\n\n**Sargam line:**\n~~S R G P D Ṡ | Ṡ D P G R S~~"
+    },
+    {
+      "id": "bandish",
+      "title": "Bandish",
+      "content": "**Taal:** Teentaal\n\n**Sthayi:**\n~~G R S — P D P G R S~~\n\n**Antara:**\n~~Ṡ D P G — R S~~\n\n> Study slowly with tanpura before adding tabla. Landing on Sam is part of the bandish discipline."
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Simple sapaat on R G P D — purity over speed.\n\n**Raga-specific alankars:**\n• ~~S R G | R G P | G P D — triplet cells~~\n• ~~G R S | D P G R S — pakad~~\n\n**Studio:** Set tanpura Sa — Shuddha pentatonic — Ga vadi; no Ma/Ni means pitch must be exact."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Accidentally singing Ma or Ni\n• Over-ornamenting — keep it pure\n• Confusing with Yaman (which needs M')\n\n**Practice routine:**\n• 15 min: pentatonic sargam slow\n• 10 min: G R S pakad\n• Pitch lab on Ga and Pa"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Bhoopali** — Pandit Hariprasad Chaurasia · Flute purity — adapt to voice\n• **Raga Bhoopali** — Pandit Jasraj · Vocal clarity\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Bhoopali belongs to thaat:",
+      "options": [
+        "Kalyan",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Bhoopali vadi is:",
+      "options": [
+        "Ga",
+        "Dha",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Bhoopali pakad includes:",
+      "options": [
+        "G R S",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Bhoopali omits:",
+      "options": [
+        "Re and Dha",
+        "Ma and Ni",
+        "Sa and Pa",
+        "Ga and Pa"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Bhoopali",
+    "thaat": "Kalyan",
+    "time": "Late morning",
+    "mood": "Shanta, Bhakti — simplicity",
+    "season": "All seasons",
+    "aroha": "S R G P D Ṡ",
+    "avaroha": "Ṡ D P G R S",
+    "pakad": "G R S — D P G R S",
+    "vadi": "Ga",
+    "samvadi": "Dha"
+  },
+  "listening": [
+    {
+      "title": "Raga Bhoopali",
+      "artist": "Pandit Hariprasad Chaurasia",
+      "notes": "Flute purity — adapt to voice"
+    },
+    {
+      "title": "Raga Bhoopali",
+      "artist": "Pandit Jasraj",
+      "notes": "Vocal clarity"
+    }
+  ]
+}

@@ -1,0 +1,645 @@
+{
+  "version": 1,
+  "patterns": [
+    {
+      "id": "P001",
+      "thaat": "Bilawal",
+      "raga": null,
+      "difficulty": 1,
+      "type": "ascending",
+      "name": "Bilawal ascending palta",
+      "notation": "S R G R S | R G M G R | G M P M G | M P D P M | P D N D P",
+      "cells": [
+        "S R G R S",
+        "R G M G R",
+        "G M P M G",
+        "M P D P M",
+        "P D N D P"
+      ],
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "R",
+        "S",
+        "R",
+        "G",
+        "M",
+        "G",
+        "R",
+        "G",
+        "M",
+        "P",
+        "M",
+        "G",
+        "M",
+        "P",
+        "D",
+        "P",
+        "M",
+        "P",
+        "D",
+        "N",
+        "D",
+        "P"
+      ]
+    },
+    {
+      "id": "P002",
+      "thaat": "Bilawal",
+      "raga": null,
+      "difficulty": 1,
+      "type": "descending",
+      "name": "Bilawal descending palta",
+      "notation": "Ṡ N D N Ṡ | N D P D N | D P M P D | P M G M P | M G R G M | G R S R G",
+      "cells": [
+        "Ṡ N D N Ṡ",
+        "N D P D N",
+        "D P M P D",
+        "P M G M P",
+        "M G R G M",
+        "G R S R G"
+      ],
+      "swaras": [
+        "Ṡ",
+        "N",
+        "D",
+        "N",
+        "Ṡ",
+        "N",
+        "D",
+        "P",
+        "D",
+        "N",
+        "D",
+        "P",
+        "M",
+        "P",
+        "D",
+        "P",
+        "M",
+        "G",
+        "M",
+        "P",
+        "M",
+        "G",
+        "R",
+        "G",
+        "M",
+        "G",
+        "R",
+        "S",
+        "R",
+        "G"
+      ]
+    },
+    {
+      "id": "P003",
+      "thaat": "Kalyan",
+      "raga": "Yaman",
+      "difficulty": 2,
+      "type": "ascending",
+      "name": "Kalyan / Yaman palta",
+      "notation": "S R G R S | R G M' G R | G M' P M' G | M' P D P M' | P D N D P",
+      "cells": [
+        "S R G R S",
+        "R G M' G R",
+        "G M' P M' G",
+        "M' P D P M'",
+        "P D N D P"
+      ],
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "R",
+        "S",
+        "R",
+        "G",
+        "M'",
+        "G",
+        "R",
+        "G",
+        "M'",
+        "P",
+        "M'",
+        "G",
+        "M'",
+        "P",
+        "D",
+        "P",
+        "M'",
+        "P",
+        "D",
+        "N",
+        "D",
+        "P"
+      ]
+    },
+    {
+      "id": "P004",
+      "thaat": "Bhairav",
+      "raga": "Bhairav",
+      "difficulty": 2,
+      "type": "ascending",
+      "name": "Bhairav palta",
+      "notation": "S r G r S | r G M G r | G M P M G | M P d P M | P d N d P",
+      "cells": [
+        "S r G r S",
+        "r G M G r",
+        "G M P M G",
+        "M P d P M",
+        "P d N d P"
+      ],
+      "swaras": [
+        "S",
+        "r",
+        "G",
+        "r",
+        "S",
+        "r",
+        "G",
+        "M",
+        "G",
+        "r",
+        "G",
+        "M",
+        "P",
+        "M",
+        "G",
+        "M",
+        "P",
+        "d",
+        "P",
+        "M",
+        "P",
+        "d",
+        "N",
+        "d",
+        "P"
+      ]
+    },
+    {
+      "id": "P005",
+      "thaat": "Kafi",
+      "raga": "Bhairavi",
+      "difficulty": 2,
+      "type": "ascending",
+      "name": "Kafi palta",
+      "notation": "S R g R S | R g M g R | g M P M g | M P D P M | P D n D P",
+      "cells": [
+        "S R g R S",
+        "R g M g R",
+        "g M P M g",
+        "M P D P M",
+        "P D n D P"
+      ],
+      "swaras": [
+        "S",
+        "R",
+        "g",
+        "R",
+        "S",
+        "R",
+        "g",
+        "M",
+        "g",
+        "R",
+        "g",
+        "M",
+        "P",
+        "M",
+        "g",
+        "M",
+        "P",
+        "D",
+        "P",
+        "M",
+        "P",
+        "D",
+        "n",
+        "D",
+        "P"
+      ]
+    },
+    {
+      "id": "P006",
+      "thaat": "Asavari",
+      "raga": "Asavari",
+      "difficulty": 2,
+      "type": "ascending",
+      "name": "Asavari palta",
+      "notation": "S R g R S | R g M g R | g M P M g | M P d P M | P d n d P",
+      "cells": [
+        "S R g R S",
+        "R g M g R",
+        "g M P M g",
+        "M P d P M",
+        "P d n d P"
+      ],
+      "swaras": [
+        "S",
+        "R",
+        "g",
+        "R",
+        "S",
+        "R",
+        "g",
+        "M",
+        "g",
+        "R",
+        "g",
+        "M",
+        "P",
+        "M",
+        "g",
+        "M",
+        "P",
+        "d",
+        "P",
+        "M",
+        "P",
+        "d",
+        "n",
+        "d",
+        "P"
+      ]
+    },
+    {
+      "id": "P007",
+      "thaat": "Bilawal",
+      "raga": null,
+      "difficulty": 1,
+      "type": "drill",
+      "name": "Sa center drill",
+      "notation": "S R S G S R S",
+      "cells": [
+        "S R S G S R S"
+      ],
+      "swaras": [
+        "S",
+        "R",
+        "S",
+        "G",
+        "S",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "P008",
+      "thaat": "Bilawal",
+      "raga": null,
+      "difficulty": 1,
+      "type": "drill",
+      "name": "Re–Ga pivot",
+      "notation": "R G R G M G R",
+      "cells": [
+        "R G R G M G R"
+      ],
+      "swaras": [
+        "R",
+        "G",
+        "R",
+        "G",
+        "M",
+        "G",
+        "R"
+      ]
+    },
+    {
+      "id": "P009",
+      "thaat": "Bilawal",
+      "raga": null,
+      "difficulty": 1,
+      "type": "drill",
+      "name": "Ma–Pa pivot",
+      "notation": "M P M P D P M",
+      "cells": [
+        "M P M P D P M"
+      ],
+      "swaras": [
+        "M",
+        "P",
+        "M",
+        "P",
+        "D",
+        "P",
+        "M"
+      ]
+    },
+    {
+      "id": "P010",
+      "thaat": "Bilawal",
+      "raga": null,
+      "difficulty": 2,
+      "type": "drill",
+      "name": "Upper reach",
+      "notation": "P D P N P D N Ṡ N D P",
+      "cells": [
+        "P D P N P D N Ṡ N D P"
+      ],
+      "swaras": [
+        "P",
+        "D",
+        "P",
+        "N",
+        "P",
+        "D",
+        "N",
+        "Ṡ",
+        "N",
+        "D",
+        "P"
+      ]
+    },
+    {
+      "id": "P011",
+      "thaat": "Kalyan",
+      "raga": "Yaman",
+      "difficulty": 2,
+      "type": "drill",
+      "name": "Yaman Ni touch",
+      "notation": "N Ṡ N D N Ṡ N",
+      "cells": [
+        "N Ṡ N D N Ṡ N"
+      ],
+      "swaras": [
+        "N",
+        "Ṡ",
+        "N",
+        "D",
+        "N",
+        "Ṡ",
+        "N"
+      ]
+    },
+    {
+      "id": "P012",
+      "thaat": "Bhairav",
+      "raga": "Bhairav",
+      "difficulty": 2,
+      "type": "drill",
+      "name": "Bhairav Re oscillation",
+      "notation": "r G r S r G M",
+      "cells": [
+        "r G r S r G M"
+      ],
+      "swaras": [
+        "r",
+        "G",
+        "r",
+        "S",
+        "r",
+        "G",
+        "M"
+      ]
+    },
+    {
+      "id": "P013",
+      "thaat": "Bilawal",
+      "raga": null,
+      "difficulty": 2,
+      "type": "mirror",
+      "name": "Bilawal mirror 1",
+      "notation": "S R G R S",
+      "cells": [
+        "S R G R S"
+      ],
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "P014",
+      "thaat": "Bilawal",
+      "raga": null,
+      "difficulty": 2,
+      "type": "mirror",
+      "name": "Bilawal mirror 2",
+      "notation": "R G M G R",
+      "cells": [
+        "R G M G R"
+      ],
+      "swaras": [
+        "R",
+        "G",
+        "M",
+        "G",
+        "R"
+      ]
+    },
+    {
+      "id": "P015",
+      "thaat": "Bilawal",
+      "raga": null,
+      "difficulty": 2,
+      "type": "mirror",
+      "name": "Bilawal mirror 3",
+      "notation": "G M P M G",
+      "cells": [
+        "G M P M G"
+      ],
+      "swaras": [
+        "G",
+        "M",
+        "P",
+        "M",
+        "G"
+      ]
+    },
+    {
+      "id": "P016",
+      "thaat": "Bilawal",
+      "raga": null,
+      "difficulty": 2,
+      "type": "variation",
+      "name": "Bilawal variation 15",
+      "notation": "S R G M M G R",
+      "cells": [
+        "S R G M M G R"
+      ],
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "M",
+        "M",
+        "G",
+        "R"
+      ]
+    },
+    {
+      "id": "P017",
+      "thaat": "Bilawal",
+      "raga": null,
+      "difficulty": 2,
+      "type": "variation",
+      "name": "Bilawal variation 16",
+      "notation": "R G M P P M G",
+      "cells": [
+        "R G M P P M G"
+      ],
+      "swaras": [
+        "R",
+        "G",
+        "M",
+        "P",
+        "P",
+        "M",
+        "G"
+      ]
+    },
+    {
+      "id": "P018",
+      "thaat": "Bilawal",
+      "raga": null,
+      "difficulty": 2,
+      "type": "variation",
+      "name": "Bilawal variation 17",
+      "notation": "G M P D D P M",
+      "cells": [
+        "G M P D D P M"
+      ],
+      "swaras": [
+        "G",
+        "M",
+        "P",
+        "D",
+        "D",
+        "P",
+        "M"
+      ]
+    },
+    {
+      "id": "P019",
+      "thaat": "Bilawal",
+      "raga": null,
+      "difficulty": 2,
+      "type": "variation",
+      "name": "Bilawal variation 18",
+      "notation": "M P D N N D P",
+      "cells": [
+        "M P D N N D P"
+      ],
+      "swaras": [
+        "M",
+        "P",
+        "D",
+        "N",
+        "N",
+        "D",
+        "P"
+      ]
+    },
+    {
+      "id": "P020",
+      "thaat": "Bilawal",
+      "raga": null,
+      "difficulty": 2,
+      "type": "variation",
+      "name": "Bilawal variation 19",
+      "notation": "P D N Ṡ Ṡ N D",
+      "cells": [
+        "P D N Ṡ Ṡ N D"
+      ],
+      "swaras": [
+        "P",
+        "D",
+        "N",
+        "Ṡ",
+        "Ṡ",
+        "N",
+        "D"
+      ]
+    },
+    {
+      "id": "P021",
+      "thaat": "Bilawal",
+      "raga": null,
+      "difficulty": 2,
+      "type": "variation",
+      "name": "Bilawal variation 20",
+      "notation": "S R G M M G R",
+      "cells": [
+        "S R G M M G R"
+      ],
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "M",
+        "M",
+        "G",
+        "R"
+      ]
+    },
+    {
+      "id": "P022",
+      "thaat": "Bilawal",
+      "raga": null,
+      "difficulty": 3,
+      "type": "variation",
+      "name": "Bilawal variation 21",
+      "notation": "R G M P P M G",
+      "cells": [
+        "R G M P P M G"
+      ],
+      "swaras": [
+        "R",
+        "G",
+        "M",
+        "P",
+        "P",
+        "M",
+        "G"
+      ]
+    },
+    {
+      "id": "P023",
+      "thaat": "Bilawal",
+      "raga": null,
+      "difficulty": 3,
+      "type": "variation",
+      "name": "Bilawal variation 22",
+      "notation": "G M P D D P M",
+      "cells": [
+        "G M P D D P M"
+      ],
+      "swaras": [
+        "G",
+        "M",
+        "P",
+        "D",
+        "D",
+        "P",
+        "M"
+      ]
+    },
+    {
+      "id": "P024",
+      "thaat": "Bilawal",
+      "raga": null,
+      "difficulty": 3,
+      "type": "variation",
+      "name": "Bilawal variation 23",
+      "notation": "M P D N N D P",
+      "cells": [
+        "M P D N N D P"
+      ],
+      "swaras": [
+        "M",
+        "P",
+        "D",
+        "N",
+        "N",
+        "D",
+        "P"
+      ]
+    }
+  ]
+}

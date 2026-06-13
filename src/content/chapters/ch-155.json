@@ -1,0 +1,54 @@
+{
+  "id": "ch-155",
+  "partId": "part-01",
+  "number": 155,
+  "legacyLessonId": 5,
+  "type": "lesson",
+  "title": "Rasa — The Emotional Soul of Music",
+  "duration": "14 min",
+  "icon": "💫",
+  "tags": [
+    "legacy"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Rasa** (रस) is the emotional essence that music evokes. The ancient treatise Natyashastra (200 BCE) describes 9 primary rasas:\n\n| Rasa | Emotion | Color | Deity |\n|------|---------|-------|-------|\n| Shringara | Love, beauty | Green | Vishnu |\n| Hasya | Joy, humor | White | Shiva |\n| Karuna | Compassion, grief | Grey | Yama |\n| Raudra | Fury, anger | Red | Rudra |\n| Vira | Heroism, courage | Gold | Indra |\n| Bhayanaka | Fear, terror | Black | Kala |\n| Bibhatsa | Disgust, aversion | Blue | Shiva |\n| Adbhuta | Wonder, amazement | Yellow | Brahma |\n| Shanta | Peace, serenity | White | Vishnu |\n\n**Every Raga has a primary Rasa.** Raga Yaman evokes Shringara (romantic longing at dusk). Raga Bhairav evokes deep spiritual contemplation at dawn. This is why Ragas have prescribed times — the emotional atmosphere of a specific time of day matches the Rasa of the Raga.\n\n**For singers:** You are not performing notes. You are communicating an emotional experience. Technical perfection without Rasa is like a beautifully printed page with no meaning. Masters say: *Pehle Rasa, phir Raga* — first the emotion, then the Raga."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "How many primary Rasas are described in Natyashastra?",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "12"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Raga Yaman primarily evokes:",
+      "options": [
+        "Fear",
+        "Shringara (romantic longing)",
+        "Fury",
+        "Peace"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "'Pehle Rasa, phir Raga' means:",
+      "options": [
+        "First the Raga, then emotion",
+        "First emotion, then the Raga",
+        "Practice before performing",
+        "Listen before singing"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

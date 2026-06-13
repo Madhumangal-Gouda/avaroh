@@ -1,0 +1,70 @@
+{
+  "id": "ch-101",
+  "partId": "part-11",
+  "number": 101,
+  "type": "reference",
+  "title": "Gwalior Gharana",
+  "duration": "22 min",
+  "icon": "🏛️",
+  "tags": [
+    "gharana",
+    "gwalior"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Gwalior Gharana Gharana** — Oldest gharana; Tansen lineage"
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Style:** Balanced, clear, tappa and khayal\n\n**Major artists:** Krishnarao Shankar Pandit, Veena Sahasrabuddhe"
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Gwalior khayal archive**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Gwalior Gharana gharana is known for:",
+      "options": [
+        "Balanced, clear, tappa and khayal",
+        "Film only",
+        "Carnatic",
+        "No vocal"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Gwalior khayal archive",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

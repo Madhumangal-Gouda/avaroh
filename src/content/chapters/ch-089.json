@@ -1,0 +1,64 @@
+{
+  "id": "ch-089",
+  "partId": "part-09",
+  "number": 89,
+  "type": "lesson",
+  "title": "Bol Alaap",
+  "duration": "22 min",
+  "icon": "📣",
+  "tags": [
+    "improvisation",
+    "bol-alap"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Bol alap** — rhythmic alap using akar or nom-tom syllables with implicit pulse."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Bridge:** Between free alap and bandish. Builds laya sense before full tabla."
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "content": "**Exercises:**\n• Nom-tom on Sa–Pa–Sa with internal Teentaal count\n\n{{widget:improv-lab:bol-alap}}"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Bol alap uses:",
+      "options": [
+        "Rhythmic syllables in alap",
+        "Only tabla",
+        "Film lyrics",
+        "Silence"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

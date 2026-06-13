@@ -1,0 +1,74 @@
+{
+  "id": "ch-114",
+  "partId": "part-12",
+  "number": 114,
+  "type": "reference",
+  "title": "Ustad Rashid Khan",
+  "duration": "22 min",
+  "icon": "🎤",
+  "tags": [
+    "master"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Ustad Rashid Khan** — Rampur-Sahaswan"
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Musical style:** Modern khayal clarity, virtuosic taan\n\n> Cross-link: Part XI gharana chapters."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Yaman**\n• **Chhayanat**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Ustad Rashid Khan is associated with:",
+      "options": [
+        "Rampur-Sahaswan",
+        "Film only",
+        "Carnatic",
+        "Tabla"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Yaman",
+      "artist": "",
+      "notes": ""
+    },
+    {
+      "title": "Chhayanat",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

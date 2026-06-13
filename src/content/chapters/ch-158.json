@@ -1,0 +1,55 @@
+{
+  "id": "ch-158",
+  "partId": "part-03",
+  "number": 158,
+  "legacyLessonId": 8,
+  "type": "lesson",
+  "title": "Alankars — Melodic Exercises",
+  "duration": "25 min",
+  "icon": "🏋️",
+  "tags": [
+    "legacy",
+    "riyaz"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Alankars** (अलंकार) are systematic melodic patterns — the scales and arpeggios of Indian Classical Music.\n\n**Alankar 1 — Straight scale:**\nS R G M P D N Ṡ | Ṡ N D P M G R S\n\n**Alankar 2 — Skip pattern:**\nS R S R | R G R G | G M G M...\n\n**Alankar 3 — Groups of 3:**\nS R G | R G M | G M P | M P D...\n\n**Practice method:** Start slow, tanpura on, all three saptaks."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What does 'Alankar' literally mean?",
+      "options": [
+        "Scale",
+        "Ornament/decoration",
+        "Exercise",
+        "Pattern"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "When should you increase speed?",
+      "options": [
+        "After 5 minutes",
+        "When every note is pitch-perfect",
+        "When bored",
+        "After one week"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Alankars should be practiced:",
+      "options": [
+        "Without tanpura",
+        "Middle octave only",
+        "With tanpura in all saptaks",
+        "Morning only"
+      ],
+      "correct": 2
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

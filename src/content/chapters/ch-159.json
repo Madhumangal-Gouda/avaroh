@@ -1,0 +1,55 @@
+{
+  "id": "ch-159",
+  "partId": "part-07",
+  "number": 159,
+  "legacyLessonId": 9,
+  "type": "lesson",
+  "title": "Gayaki Ang — Vocal Ornaments",
+  "duration": "20 min",
+  "icon": "✨",
+  "tags": [
+    "legacy",
+    "ornamentation"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Meend** — smooth glide between notes (learn first)\n**Gamak** — rapid oscillation\n**Andolan** — gentle vibrato on a note\n**Murki** — quick turn of 3–4 notes\n**Kan Swara** — grace note before main swara\n\n> Full ornamentation chapters in **Part VII**."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is 'Meend'?",
+      "options": [
+        "Rhythmic pattern",
+        "Smooth glide between notes",
+        "A Raga",
+        "Octave jump"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Beginners should focus on:",
+      "options": [
+        "Gamak",
+        "Murki",
+        "Meend",
+        "Khatka"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "'Andolan' is:",
+      "options": [
+        "Fast oscillation",
+        "Gentle slow vibrato",
+        "Grace note",
+        "Sharp trill"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

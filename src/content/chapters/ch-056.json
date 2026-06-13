@@ -1,0 +1,132 @@
+{
+  "id": "ch-056",
+  "partId": "part-05",
+  "number": 56,
+  "type": "raga",
+  "title": "Raga Miyan ki Malhar",
+  "duration": "28 min",
+  "icon": "⛈️",
+  "tags": [
+    "raga",
+    "miyan-ki-malhar",
+    "bhairavi"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Miyan ki Malhar** — Thaat **Bhairavi** · Sampoorna–Sampoorna\n\nMiyan ki Malhar is Tansen's monsoon raga — the N S D N (mandra) phrase evokes thunder and rain.\n\n**Thaat chapter:** Part IV Ch 27 (Bhairavi)\n\n{{illustration:raga-card:Miyan ki Malhar}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** Komal Re, Ga, Dha, Ni + special N S D N pattern\n\n**Aroha:**\n~~S R g M P d n Ṡ~~\n\n**Avaroha:**\n~~Ṡ n d P M g R S~~\n\n**Pakad:**\n~~N S D N — P M g R S~~\n\n**Vadi:** Ma · **Samvadi:** Sa"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Monsoon / any (rain ragas)\n**Season:** Monsoon\n**Rasa / mood:** Veera, Shringara — storm joy\n\n**Chalan (movement rules):**\nBhairavi thaat with iconic N S D N mandra phrase. Dramatic, storm-like. Monsoon essential."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~N S D N — thunder phrase~~\n• ~~M g R S — resolve~~\n• ~~P d n Ṡ — storm ascent~~\n\n**Sargam line:**\n~~S R g M P d n Ṡ | Ṡ n d P M g R S — with N S D N mandra~~"
+    },
+    {
+      "id": "bandish",
+      "title": "Bandish",
+      "content": "**Taal:** Teentaal\n\n**Sthayi:**\n~~N S D N — P M g R S~~\n\n**Antara:**\n~~M P d n — d P M g R S~~\n\n> Study slowly with tanpura before adding tabla. Landing on Sam is part of the bandish discipline."
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Dramatic monsoon taans — N S D N motif returns.\n\n**Raga-specific alankars:**\n• ~~N S D N | M g R S | P d n — Malhar cells~~\n\n**Studio:** Set tanpura Sa — Bhairavi thaat monsoon — N S D N thunder phrase essential."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Missing N S D N phrase\n• Flat monsoon emotion\n• Ignoring mandra thunder effect\n\n**Practice routine:**\n• 15 min: N S D N mandra drill\n• Monsoon season intensive\n• Compare with Desh (both rain ragas)"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Miyan ki Malhar** — Pandit Bhimsen Joshi · Thunder reference\n• **Raga Miyan ki Malhar** — Pandit Jasraj · Monsoon drama\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Miyan ki Malhar belongs to thaat:",
+      "options": [
+        "Bhairavi",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Miyan ki Malhar vadi is:",
+      "options": [
+        "Ma",
+        "Sa",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Miyan ki Malhar pakad includes:",
+      "options": [
+        "N S D N",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Miyan ki Malhar's iconic phrase is:",
+      "options": [
+        "N R G M' D",
+        "N S D N",
+        "G r S",
+        "R M P N"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Miyan ki Malhar",
+    "thaat": "Bhairavi",
+    "time": "Monsoon / any (rain ragas)",
+    "mood": "Veera, Shringara — storm joy",
+    "season": "Monsoon",
+    "aroha": "S R g M P d n Ṡ",
+    "avaroha": "Ṡ n d P M g R S",
+    "pakad": "N S D N — P M g R S",
+    "vadi": "Ma",
+    "samvadi": "Sa"
+  },
+  "listening": [
+    {
+      "title": "Raga Miyan ki Malhar",
+      "artist": "Pandit Bhimsen Joshi",
+      "notes": "Thunder reference"
+    },
+    {
+      "title": "Raga Miyan ki Malhar",
+      "artist": "Pandit Jasraj",
+      "notes": "Monsoon drama"
+    }
+  ]
+}

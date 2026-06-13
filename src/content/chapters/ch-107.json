@@ -1,0 +1,70 @@
+{
+  "id": "ch-107",
+  "partId": "part-11",
+  "number": 107,
+  "type": "reference",
+  "title": "Rampur-Sahaswan Gharana",
+  "duration": "22 min",
+  "icon": "🌟",
+  "tags": [
+    "gharana",
+    "rampur-sahaswan"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Rampur-Sahaswan Gharana Gharana** — Ustad Inayat Khan"
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Style:** Serious khayal, sapaat taan\n\n**Major artists:** Rashid Khan, Nissar Hussain Khan"
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Ustad Rashid Khan**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Rampur-Sahaswan Gharana gharana is known for:",
+      "options": [
+        "Serious khayal, sapaat taan",
+        "Film only",
+        "Carnatic",
+        "No vocal"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Ustad Rashid Khan",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

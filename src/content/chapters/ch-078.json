@@ -1,0 +1,64 @@
+{
+  "id": "ch-078",
+  "partId": "part-07",
+  "number": 78,
+  "type": "lesson",
+  "title": "Khatka",
+  "duration": "22 min",
+  "icon": "⚡",
+  "tags": [
+    "ornament",
+    "khatka"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Khatka** — sudden accent or bite on a swara within fast passage."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Context:** Drut taans and tarana; use after layakari fundamentals."
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "content": "**Exercises:**\n• Light khatka on Ga in drut sargam\n\n{{widget:ornament-drill:khatka}}"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Khatka is used mainly in:",
+      "options": [
+        "Vilambit alap only",
+        "Fast passages",
+        "Silence",
+        "Tuning"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

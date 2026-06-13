@@ -1,0 +1,132 @@
+{
+  "id": "ch-039",
+  "partId": "part-05",
+  "number": 39,
+  "type": "raga",
+  "title": "Raga Puriya",
+  "duration": "28 min",
+  "icon": "🌆",
+  "tags": [
+    "raga",
+    "puriya",
+    "poorvi"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Puriya** — Thaat **Poorvi** · Sampoorna–Sampoorna\n\nPuriya captures sunset emotion — komal Re, tivra Ma, and komal Dha together create Poorvi thaat's twilight character.\n\n**Thaat chapter:** Part IV Ch 23 (Poorvi)\n\n{{illustration:raga-card:Puriya}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** Komal Re, tivra Ma, komal Dha\n\n**Aroha:**\n~~S r G M' P d N Ṡ~~\n\n**Avaroha:**\n~~Ṡ N d P M' G r S~~\n\n**Pakad:**\n~~r G M' — M' P d N~~\n\n**Vadi:** Ga · **Samvadi:** Ni"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Sunset, 4–7 PM\n**Season:** All seasons\n**Rasa / mood:** Shringara, Karuna — twilight longing\n\n**Chalan (movement rules):**\nMeend from r to M'. Ga vadi with Ni samvadi. Serious, introspective movement."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~r G M' — Poorvi opening~~\n• ~~M' P d N — twilight ascent~~\n• ~~d P M' G r S — descent~~\n\n**Sargam line:**\n~~S r G M' P d N Ṡ | Ṡ N d P M' G r S~~"
+    },
+    {
+      "id": "bandish",
+      "title": "Bandish",
+      "content": "**Taal:** Teentaal\n\n**Sthayi:**\n~~r G M' P — d N r S~~\n\n**Antara:**\n~~M' P d N — d P M' G r S~~\n\n> Study slowly with tanpura before adding tabla. Landing on Sam is part of the bandish discipline."
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Slow Poorvi-ang taans on r G M' d N.\n\n**Raga-specific alankars:**\n• ~~r G M' | M' P d | P d N — Poorvi cells~~\n\n**Studio:** Set tanpura Sa — Poorvi sunset — r, M', d together; Ga vadi."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Bilawal habits on Pa\n• Flat komal Re\n• Wrong time — sunset zone matters\n\n**Practice routine:**\n• 10 min: Poorvi thaat (Part IV Ch 23)\n• 10 min: r G M' meend\n• Sunset listening ritual"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Puriya** — Ustad Amir Khan · Sunset reference\n• **Raga Puriya** — Pandit Bhimsen Joshi · Ga-centric vadi\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Puriya belongs to thaat:",
+      "options": [
+        "Poorvi",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Puriya vadi is:",
+      "options": [
+        "Ga",
+        "Ni",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Puriya pakad includes:",
+      "options": [
+        "r G M'",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Puriya belongs to thaat:",
+      "options": [
+        "Bilawal",
+        "Poorvi",
+        "Kafi",
+        "Bhairav"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Puriya",
+    "thaat": "Poorvi",
+    "time": "Sunset, 4–7 PM",
+    "mood": "Shringara, Karuna — twilight longing",
+    "season": "All seasons",
+    "aroha": "S r G M' P d N Ṡ",
+    "avaroha": "Ṡ N d P M' G r S",
+    "pakad": "r G M' — M' P d N",
+    "vadi": "Ga",
+    "samvadi": "Ni"
+  },
+  "listening": [
+    {
+      "title": "Raga Puriya",
+      "artist": "Ustad Amir Khan",
+      "notes": "Sunset reference"
+    },
+    {
+      "title": "Raga Puriya",
+      "artist": "Pandit Bhimsen Joshi",
+      "notes": "Ga-centric vadi"
+    }
+  ]
+}

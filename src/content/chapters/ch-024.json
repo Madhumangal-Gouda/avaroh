@@ -1,0 +1,87 @@
+{
+  "id": "ch-024",
+  "partId": "part-04",
+  "number": 24,
+  "type": "lesson",
+  "title": "Thaat Marwa",
+  "duration": "22 min",
+  "icon": "🔥",
+  "tags": [
+    "thaat",
+    "marwa"
+  ],
+  "sections": [
+    {
+      "id": "scale",
+      "title": "Scale & Vikrit Swaras",
+      "content": "**Thaat Marwa** (ठाट Marwa) — Bhatkhande parent scale #6 of 10.\n\n**Aroha / Avaroha (thaat sargam):**\n~~S r G M' P D N | N D P M' G r S~~\n\n**Vikrit summary:** Komal Re, tivra Ma — **no Pa** in many Marwa ragas\n\n**Character:** Intense, austere, fire-like. Pa often omitted in performance.\n\n**Time association:** Late afternoon / sunset\n\n{{illustration:thaat-chart}}\n\n> **Guide:** Full comparison in Library → Thaat chart."
+    },
+    {
+      "id": "ragas",
+      "title": "Key Ragas",
+      "content": "**Vadi / samvadi hint:** Re or Ni — restless tension without Pa anchor\n\n**Ragas from this thaat** (study in Part V):\n• **Marwa** — see Part V Raga Library\n• **Sohini** — see Part V Raga Library\n• **Puriya Dhanashri** — see Part V Raga Library\n• **Bhatiyar** — see Part V Raga Library\n\n**Practice tip:** Learn thaat sargam for 2 weeks before any raga from this family. The thaat is not a raga — no pakad, no emotional rules."
+    },
+    {
+      "id": "riyaz",
+      "title": "Thaat Riyaz",
+      "content": "**Daily exercises (tanpura on, madhya saptak):**\n• S r G M' D N Ṡ — practice **without Pa**\n• r N D M' G r S — signature Marwa zone\n• Slow meend r to M' — feel the augmented second\n\n**Studio tip:** Set tanpura to your Sa — thaat practice uses the same drone; colour comes from vikrit swaras, not a new tonic.\n\n**Filter alankars:** Part III Ch 14 → difficulty 2+ when this thaat uses komal/tivra notes.\n\n**Common mistake:** Singing thaat sargam with raga pakad — keep it straight sargam first."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Thaat Marwa notation:",
+      "options": [
+        "S r G M' P D N",
+        "S r g M P d n",
+        "S R G M P D N only",
+        "S r G M' P D N"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Marwa thaat is often sung without:",
+      "options": [
+        "Sa",
+        "Pa",
+        "Ni",
+        "Re"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "A thaat is best practiced as:",
+      "options": [
+        "Fast taan",
+        "Slow sargam with tanpura",
+        "Without drone",
+        "Tabla solo"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Thaat sargam differs from raga because:",
+      "options": [
+        "It has no pakad rules",
+        "It uses different talas only",
+        "It has no swaras",
+        "It is always komal"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Part V contains:",
+      "options": [
+        "Individual raga chapters from this thaat",
+        "Only tabla lessons",
+        "Carnatic lessons",
+        "Film songs only"
+      ],
+      "correct": 0
+    }
+  ],
+  "ragaMeta": {
+    "thaat": "Marwa",
+    "scale": "S r G M' P D N"
+  },
+  "listening": []
+}

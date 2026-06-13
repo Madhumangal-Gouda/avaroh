@@ -1,0 +1,64 @@
+{
+  "id": "ch-075",
+  "partId": "part-07",
+  "number": 75,
+  "type": "lesson",
+  "title": "Sparsh",
+  "duration": "22 min",
+  "icon": "👆",
+  "tags": [
+    "ornament",
+    "sparsh"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Sparsh** (स्पर्श) — touching a note lightly without sustaining it."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Context:** More common in instrumental playing; vocalists use sparingly for emphasis."
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "content": "**Exercises:**\n• Touch Ma briefly between G and P in sargam\n\n{{widget:ornament-drill:sparsh}}"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Sparsh means:",
+      "options": [
+        "Light touch on a note",
+        "Long sustain",
+        "Silence",
+        "Taan"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

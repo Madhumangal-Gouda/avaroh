@@ -1,0 +1,55 @@
+{
+  "id": "ch-161",
+  "partId": "part-03",
+  "number": 161,
+  "legacyLessonId": 13,
+  "type": "lesson",
+  "title": "Anatomy of a Raga",
+  "duration": "25 min",
+  "icon": "🔬",
+  "tags": [
+    "legacy",
+    "riyaz"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "A Raga is defined by several precise characteristics. Understanding these makes you able to identify, sing, and eventually create Ragas.\n\n**The defining elements of every Raga:**\n\n**1. Aroha** (आरोह) — Ascending scale. The notes used going UP.\n**2. Avaroha** (अवरोह) — Descending scale. The notes used going DOWN. (Often different from Aroha!)\n**3. Pakad** (पकड़) — \"Catch\" — the signature phrase that immediately identifies the Raga. Like a fingerprint.\n**4. Vadi** (वादी) — The king note. The most important, most emphasized swara.\n**5. Samvadi** (संवादी) — The queen note. The second most important. Usually a fourth or fifth away from Vadi.\n**6. Anuvadi** — Supporting notes (used but not emphasized)\n**7. Vivadi** — Forbidden notes (not used in this Raga)\n\n**Jati (थाट/जाति) — Number of notes:**\n• Audav: 5 notes in Aroha or Avaroha (pentatonic)\n• Shadav: 6 notes\n• Sampoorna: all 7 notes\n\n**Time and Season:**\nEvery Raga has a prescribed time of day and sometimes a season. This is not arbitrary — the emotional character of the Raga matches the atmosphere of that time.\n\n**Raga vs Scale:** A Western scale has direction and notes. A Raga has all that PLUS specific ornamentation rules, forbidden phrases, characteristic movements, emotional essence, and time theory. It is infinitely more complex."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is the 'Pakad' of a Raga?",
+      "options": [
+        "The ascending scale",
+        "The descending scale",
+        "The signature identifying phrase",
+        "The most important note"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "'Vadi' means:",
+      "options": [
+        "Ascending scale",
+        "The king/most important note",
+        "A forbidden note",
+        "The signature phrase"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "An 'Audav' Raga has how many notes in its scale?",
+      "options": [
+        "7",
+        "6",
+        "5",
+        "4"
+      ],
+      "correct": 2
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

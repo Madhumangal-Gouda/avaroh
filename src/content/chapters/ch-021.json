@@ -1,0 +1,87 @@
+{
+  "id": "ch-021",
+  "partId": "part-04",
+  "number": 21,
+  "type": "lesson",
+  "title": "Thaat Khamaj",
+  "duration": "22 min",
+  "icon": "🌸",
+  "tags": [
+    "thaat",
+    "khamaj"
+  ],
+  "sections": [
+    {
+      "id": "scale",
+      "title": "Scale & Vikrit Swaras",
+      "content": "**Thaat Khamaj** (ठाट Khamaj) — Bhatkhande parent scale #3 of 10.\n\n**Aroha / Avaroha (thaat sargam):**\n~~S R G M P D n | n D P M G R S~~\n\n**Vikrit summary:** Komal Ni (n) — all others shuddha\n\n**Character:** Light, folk-tinged, playful. Komal Ni gives a gentle pull toward Sa.\n\n**Time association:** Second quarter of night / light genres\n\n{{illustration:thaat-chart}}\n\n> **Guide:** Full comparison in Library → Thaat chart."
+    },
+    {
+      "id": "ragas",
+      "title": "Key Ragas",
+      "content": "**Vadi / samvadi hint:** Ga or Pa in Khamaj-family ragas\n\n**Ragas from this thaat** (study in Part V):\n• **Khamaj** — see Part V Raga Library\n• **Desh** — see Part V Raga Library\n• **Jhinjhoti** — see Part V Raga Library\n• **Gara** — see Part V Raga Library\n• **Saraswati** — see Part V Raga Library\n\n**Practice tip:** Learn thaat sargam for 2 weeks before any raga from this family. The thaat is not a raga — no pakad, no emotional rules."
+    },
+    {
+      "id": "riyaz",
+      "title": "Thaat Riyaz",
+      "content": "**Daily exercises (tanpura on, madhya saptak):**\n• S R G M P D n Ṡ | Ṡ n D P M G R S\n• S R G M P n D n S — emphasize komal Ni resolution\n• P D n D P M G R S — folk-style descent\n\n**Studio tip:** Set tanpura to your Sa — thaat practice uses the same drone; colour comes from vikrit swaras, not a new tonic.\n\n**Filter alankars:** Part III Ch 14 → difficulty 2+ when this thaat uses komal/tivra notes.\n\n**Common mistake:** Singing thaat sargam with raga pakad — keep it straight sargam first."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Thaat Khamaj notation:",
+      "options": [
+        "S R G M P D n",
+        "S r g M P d n",
+        "S R G M P D N only",
+        "S r G M' P D N"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Khamaj thaat uses komal:",
+      "options": [
+        "Re and Dha",
+        "Ga and Dha",
+        "Ni only",
+        "Ma and Ni"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "A thaat is best practiced as:",
+      "options": [
+        "Fast taan",
+        "Slow sargam with tanpura",
+        "Without drone",
+        "Tabla solo"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Thaat sargam differs from raga because:",
+      "options": [
+        "It has no pakad rules",
+        "It uses different talas only",
+        "It has no swaras",
+        "It is always komal"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Part V contains:",
+      "options": [
+        "Individual raga chapters from this thaat",
+        "Only tabla lessons",
+        "Carnatic lessons",
+        "Film songs only"
+      ],
+      "correct": 0
+    }
+  ],
+  "ragaMeta": {
+    "thaat": "Khamaj",
+    "scale": "S R G M P D n"
+  },
+  "listening": []
+}

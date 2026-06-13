@@ -1,0 +1,70 @@
+{
+  "id": "ch-100",
+  "partId": "part-10",
+  "number": 100,
+  "type": "reference",
+  "title": "Bansuri",
+  "duration": "22 min",
+  "icon": "🪈",
+  "tags": [
+    "instrument",
+    "bansuri"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Bansuri** — bamboo flute; Hariprasad Chaurasia tradition."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Vocalists:** Flute recordings excellent for breath and phrasing models."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Pandit Hariprasad Chaurasia — Bhoopali**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Bansuri is:",
+      "options": [
+        "Bamboo flute",
+        "String instrument",
+        "Tabla",
+        "Harmonium"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Pandit Hariprasad Chaurasia — Bhoopali",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

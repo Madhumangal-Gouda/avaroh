@@ -1,0 +1,87 @@
+{
+  "id": "ch-025",
+  "partId": "part-04",
+  "number": 25,
+  "type": "lesson",
+  "title": "Thaat Kafi",
+  "duration": "22 min",
+  "icon": "🌿",
+  "tags": [
+    "thaat",
+    "kafi"
+  ],
+  "sections": [
+    {
+      "id": "scale",
+      "title": "Scale & Vikrit Swaras",
+      "content": "**Thaat Kafi** (ठाट Kafi) — Bhatkhande parent scale #7 of 10.\n\n**Aroha / Avaroha (thaat sargam):**\n~~S R g M P D n | n D P M g R S~~\n\n**Vikrit summary:** Komal Ga and komal Ni\n\n**Character:** Earthly, gentle, semi-classical warmth. Folk and thumri friendly.\n\n**Time association:** Spring / afternoon\n\n{{illustration:thaat-chart}}\n\n> **Guide:** Full comparison in Library → Thaat chart."
+    },
+    {
+      "id": "ragas",
+      "title": "Key Ragas",
+      "content": "**Vadi / samvadi hint:** Ma or Pa in Kafi-family ragas\n\n**Ragas from this thaat** (study in Part V):\n• **Kafi** — see Part V Raga Library\n• **Bhimpalasi** — see Part V Raga Library\n• **Barwa** — see Part V Raga Library\n• **Sindhura** — see Part V Raga Library\n• **Dhanashri** — see Part V Raga Library\n\n**Practice tip:** Learn thaat sargam for 2 weeks before any raga from this family. The thaat is not a raga — no pakad, no emotional rules."
+    },
+    {
+      "id": "riyaz",
+      "title": "Thaat Riyaz",
+      "content": "**Daily exercises (tanpura on, madhya saptak):**\n• S R g M P D n Ṡ — tender komal Ga\n• S g M P n Ṡ — Bhimpalasi-style ascent zone\n• g M P D n | n D P M g R S — full descent\n\n**Studio tip:** Set tanpura to your Sa — thaat practice uses the same drone; colour comes from vikrit swaras, not a new tonic.\n\n**Filter alankars:** Part III Ch 14 → difficulty 2+ when this thaat uses komal/tivra notes.\n\n**Common mistake:** Singing thaat sargam with raga pakad — keep it straight sargam first."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Thaat Kafi notation:",
+      "options": [
+        "S R g M P D n",
+        "S r g M P d n",
+        "S R G M P D N only",
+        "S r G M' P D N"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Kafi thaat uses komal:",
+      "options": [
+        "Re and Dha",
+        "Ga and Ni",
+        "Re and Ga",
+        "Ma and Dha"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "A thaat is best practiced as:",
+      "options": [
+        "Fast taan",
+        "Slow sargam with tanpura",
+        "Without drone",
+        "Tabla solo"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Thaat sargam differs from raga because:",
+      "options": [
+        "It has no pakad rules",
+        "It uses different talas only",
+        "It has no swaras",
+        "It is always komal"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Part V contains:",
+      "options": [
+        "Individual raga chapters from this thaat",
+        "Only tabla lessons",
+        "Carnatic lessons",
+        "Film songs only"
+      ],
+      "correct": 0
+    }
+  ],
+  "ragaMeta": {
+    "thaat": "Kafi",
+    "scale": "S R g M P D n"
+  },
+  "listening": []
+}

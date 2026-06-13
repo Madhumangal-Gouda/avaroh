@@ -1,0 +1,55 @@
+{
+  "id": "ch-140",
+  "partId": "part-08",
+  "number": 140,
+  "legacyLessonId": 23,
+  "type": "lesson",
+  "title": "Khayal — The Heart of Hindustani Vocal",
+  "duration": "35 min",
+  "icon": "🎤",
+  "tags": [
+    "legacy",
+    "gayaki"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Khayal** (ख़याल) — meaning \"imagination\" or \"thought\" — is the dominant form of Hindustani Classical vocal music. It reached its peak under the Mughal emperors and remains the primary classical form today.\n\n**Structure of a Khayal performance:**\n\n**1. Alap** (आलाप) — Slow, free exploration of the Raga without rhythm. The tanpura plays; no tabla. This is the meditative heart. Can last 5–30 minutes. Introduces the Raga gradually, note by note.\n\n**2. Vilambit Khayal** — Slow composition (Bandish) set to Ektaal or Tilwada. The singer introduces the fixed composition, then improvises extensively.\n\n**3. Drut Khayal** — Fast composition, usually in Teentaal. More energetic; Taans (fast melodic runs) become prominent.\n\n**4. Tarana** — (Optional) A fast, abstract vocal composition using syllables (na, dir, da, ni) instead of words.\n\n**The Bandish** (बंदिश) — Fixed composition:\n• **Sthayi** — First section, stays in lower/middle register\n• **Antara** — Second section, reaches into upper register\n\n**What makes Khayal great:**\nKhayal is the most improvisational of Indian classical forms. Within the strict grammar of the Raga, the singer is free. Every performance is unique. This balance — absolute rules, infinite freedom — is the genius of the form."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "'Khayal' means:",
+      "options": [
+        "Scale",
+        "Imagination/thought",
+        "Rhythm",
+        "Composition"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "'Alap' is performed:",
+      "options": [
+        "With fast tabla",
+        "Without rhythm, with tanpura only",
+        "In Teentaal only",
+        "After the Bandish"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "The 'Sthayi' of a Bandish stays in:",
+      "options": [
+        "Only Taar saptak",
+        "Lower/middle register",
+        "Only Mandra saptak",
+        "All three saptaks equally"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

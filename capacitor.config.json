@@ -1,6 +1,6 @@
 {
   "appId": "com.sangeetguru.app",
-  "appName": "Sangeet Guru",
+  "appName": "SwarSargam",
   "webDir": "out",
   "android": {
     "allowMixedContent": false,

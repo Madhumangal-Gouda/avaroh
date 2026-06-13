@@ -1,0 +1,64 @@
+{
+  "id": "ch-071",
+  "partId": "part-07",
+  "number": 71,
+  "type": "lesson",
+  "title": "Meend",
+  "duration": "22 min",
+  "icon": "〰️",
+  "tags": [
+    "ornament",
+    "meend"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "What is Meend?",
+      "content": "**Meend** (मींद) is a smooth glide between two swaras — the foundation of Hindustani vocal expression.\n\nWithout meend, sargam sounds mechanical. With meend, the raga breathes."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Technique:** Connect swaras in one breath without re-articulating each note. Start slowly S→R, R→G, G→M on tanpura.\n\n**Context:** Essential in alap, bandish, and thumri. Bhairav family uses meend on komal swaras.\n\n**Common mistake:** Breaking the glide into two separate notes."
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "content": "**Exercises:**\n• S→G meend in madhya saptak — 5 min daily\n• R→M→P slow glide landing on Sam\n• Listen to Jasraj meend in Yaman before imitating\n\n{{widget:ornament-drill:meend}}"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Meend is:",
+      "options": [
+        "Smooth glide between notes",
+        "A tala",
+        "Fast taan",
+        "Tabla bol"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

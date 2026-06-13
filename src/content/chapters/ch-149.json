@@ -1,0 +1,55 @@
+{
+  "id": "ch-149",
+  "partId": "part-06",
+  "number": 149,
+  "legacyLessonId": 32,
+  "type": "lesson",
+  "title": "Rupak Taal — Seven Beats of Grace",
+  "duration": "20 min",
+  "icon": "7️⃣",
+  "tags": [
+    "legacy",
+    "tala"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Rupak Taal** has 7 beats in 3 vibhags (3+2+2). Uniquely, Sam (beat 1) is Khali — the cycle begins in emptiness.\n\n**Bols:** Tin Tin Na | Dhin Na | Dhin Na\n\n**Hand pattern:** Wave on 1, clap on 4, clap on 6\n\n**Why it matters:** Many beautiful bandishes and taranas use Rupak. Its asymmetry creates a floating feeling.\n\n**Exercise:** Count 1-2-3 4-5 6-7 repeatedly until it feels natural before singing on top."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Rupak Taal has how many beats?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "12"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "What is unique about Sam in Rupak?",
+      "options": [
+        "It is the loudest beat",
+        "Sam is Khali (wave)",
+        "There is no Sam",
+        "Sam is only for tabla"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Rupak vibhag structure is:",
+      "options": [
+        "4+4+4+4",
+        "3+2+2",
+        "2+2+2+2",
+        "6+6"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

@@ -1,0 +1,132 @@
+{
+  "id": "ch-051",
+  "partId": "part-05",
+  "number": 51,
+  "type": "raga",
+  "title": "Raga Bageshri",
+  "duration": "28 min",
+  "icon": "💫",
+  "tags": [
+    "raga",
+    "bageshri",
+    "kafi"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Bageshri** — Thaat **Kafi** · Sampoorna–Sampoorna\n\nBageshri is a beloved night raga — komal Ga and Ni with omitted Pa in aroha. Yearning, romantic depth.\n\n**Thaat chapter:** Part IV Ch 25 (Kafi)\n\n{{illustration:raga-card:Bageshri}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** Komal Ga and Ni\n\n**Aroha:**\n~~S R g M D n Ṡ~~\n\n**Avaroha:**\n~~Ṡ n D M g R S~~\n\n**Pakad:**\n~~g M D — n D M g R S~~\n\n**Vadi:** Ma · **Samvadi:** Sa"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Night, 9 PM–midnight\n**Season:** All seasons\n**Rasa / mood:** Shringara, Karuna — yearning beauty\n\n**Chalan (movement rules):**\nSkip Pa in ascent often. g M D n zone. Meend-heavy night raga."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~g M D — opening yearning~~\n• ~~n D M g R S — pakad descent~~\n• ~~D n Ṡ — night ascent~~\n\n**Sargam line:**\n~~S R g M D n Ṡ | Ṡ n D M g R S~~"
+    },
+    {
+      "id": "bandish",
+      "title": "Bandish",
+      "content": "**Taal:** Teentaal\n\n**Sthayi:**\n~~g M D n — n D M g R S~~\n\n**Antara:**\n~~Ṡ n D M — g R S~~\n\n> Study slowly with tanpura before adding tabla. Landing on Sam is part of the bandish discipline."
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Yearning slow taans on g M D n.\n\n**Raga-specific alankars:**\n• ~~g M D | M D n | n D M g R S~~\n\n**Studio:** Set tanpura Sa — Kafi ang night — g, n komal; yearning meend."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Folk Kafi lightness\n• Using Pa in ascent habitually\n• Rushing night alap\n\n**Practice routine:**\n• 10 min: g M D n drill\n• Compare Bhimpalasi vs Bageshri\n• Night riyaz"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Bageshri** — Pandit Bhimsen Joshi · Night yearning\n• **Raga Bageshri** — Ustad Amir Khan · Vilambit depth\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Bageshri belongs to thaat:",
+      "options": [
+        "Kafi",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Bageshri vadi is:",
+      "options": [
+        "Ma",
+        "Sa",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Bageshri pakad includes:",
+      "options": [
+        "g M D",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Bageshri is a ___ raga.",
+      "options": [
+        "Morning pentatonic",
+        "Night yearning",
+        "Folk Holi only",
+        "Tabla solo"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Bageshri",
+    "thaat": "Kafi",
+    "time": "Night, 9 PM–midnight",
+    "mood": "Shringara, Karuna — yearning beauty",
+    "season": "All seasons",
+    "aroha": "S R g M D n Ṡ",
+    "avaroha": "Ṡ n D M g R S",
+    "pakad": "g M D — n D M g R S",
+    "vadi": "Ma",
+    "samvadi": "Sa"
+  },
+  "listening": [
+    {
+      "title": "Raga Bageshri",
+      "artist": "Pandit Bhimsen Joshi",
+      "notes": "Night yearning"
+    },
+    {
+      "title": "Raga Bageshri",
+      "artist": "Ustad Amir Khan",
+      "notes": "Vilambit depth"
+    }
+  ]
+}

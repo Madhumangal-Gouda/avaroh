@@ -1,0 +1,87 @@
+{
+  "id": "ch-026",
+  "partId": "part-04",
+  "number": 26,
+  "type": "lesson",
+  "title": "Thaat Asavari",
+  "duration": "22 min",
+  "icon": "🍂",
+  "tags": [
+    "thaat",
+    "asavari"
+  ],
+  "sections": [
+    {
+      "id": "scale",
+      "title": "Scale & Vikrit Swaras",
+      "content": "**Thaat Asavari** (ठाट Asavari) — Bhatkhande parent scale #8 of 10.\n\n**Aroha / Avaroha (thaat sargam):**\n~~S R g M P d n | n d P M g R S~~\n\n**Vikrit summary:** Komal Ga, Dha, and Ni\n\n**Character:** Melancholic, grounded, pathos without Bhairavi's full darkness.\n\n**Time association:** Morning / devotional mood\n\n{{illustration:thaat-chart}}\n\n> **Guide:** Full comparison in Library → Thaat chart."
+    },
+    {
+      "id": "ragas",
+      "title": "Key Ragas",
+      "content": "**Vadi / samvadi hint:** Ma or Pa\n\n**Ragas from this thaat** (study in Part V):\n• **Asavari** — see Part V Raga Library\n• **Jaunpuri** — see Part V Raga Library\n• **Darbari Kanada (related)** — see Part V Raga Library\n• **Adana** — see Part V Raga Library\n\n**Practice tip:** Learn thaat sargam for 2 weeks before any raga from this family. The thaat is not a raga — no pakad, no emotional rules."
+    },
+    {
+      "id": "riyaz",
+      "title": "Thaat Riyaz",
+      "content": "**Daily exercises (tanpura on, madhya saptak):**\n• S R g M P d n Ṡ — three komal swaras in descent\n• M P d n | n d P M g R S — Jaunpuri zone\n• Mandra g and d — chest-heavy practice\n\n**Studio tip:** Set tanpura to your Sa — thaat practice uses the same drone; colour comes from vikrit swaras, not a new tonic.\n\n**Filter alankars:** Part III Ch 14 → difficulty 2+ when this thaat uses komal/tivra notes.\n\n**Common mistake:** Singing thaat sargam with raga pakad — keep it straight sargam first."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Thaat Asavari notation:",
+      "options": [
+        "S R g M P d n",
+        "S r g M P d n",
+        "S R G M P D N only",
+        "S r G M' P D N"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Asavari thaat has komal:",
+      "options": [
+        "Ga, Dha, Ni",
+        "Re, Ga, Dha",
+        "Re and Dha only",
+        "All swaras komal"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "A thaat is best practiced as:",
+      "options": [
+        "Fast taan",
+        "Slow sargam with tanpura",
+        "Without drone",
+        "Tabla solo"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Thaat sargam differs from raga because:",
+      "options": [
+        "It has no pakad rules",
+        "It uses different talas only",
+        "It has no swaras",
+        "It is always komal"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Part V contains:",
+      "options": [
+        "Individual raga chapters from this thaat",
+        "Only tabla lessons",
+        "Carnatic lessons",
+        "Film songs only"
+      ],
+      "correct": 0
+    }
+  ],
+  "ragaMeta": {
+    "thaat": "Asavari",
+    "scale": "S R g M P d n"
+  },
+  "listening": []
+}

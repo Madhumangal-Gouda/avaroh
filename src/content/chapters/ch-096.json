@@ -1,0 +1,75 @@
+{
+  "id": "ch-096",
+  "partId": "part-10",
+  "number": 96,
+  "type": "reference",
+  "title": "Sitar",
+  "duration": "22 min",
+  "icon": "🎸",
+  "tags": [
+    "instrument",
+    "sitar"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Sitar** — iconic plucked string instrument; Vilayat Khan and Ravi Shankar lineages."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Vocalist relevance:** Listen to sitar for meend and raga exposition reference."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Ustad Vilayat Khan — Yaman**\n• **Pandit Ravi Shankar**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Sitar is primarily:",
+      "options": [
+        "Plucked string instrument",
+        "Drum",
+        "Flute",
+        "Voice"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Ustad Vilayat Khan — Yaman",
+      "artist": "",
+      "notes": ""
+    },
+    {
+      "title": "Pandit Ravi Shankar",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

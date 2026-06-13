@@ -1,0 +1,64 @@
+{
+  "id": "ch-092",
+  "partId": "part-09",
+  "number": 92,
+  "type": "lesson",
+  "title": "Sapaat Taan & Layakari",
+  "duration": "22 min",
+  "icon": "⚡",
+  "tags": [
+    "improvisation",
+    "taan"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Sapaat taan** — straight fast runs on swaras. **Layakari** — barabar, dugun, tigun, chaugun subdivisions."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Tihai:** Phrase sung 3 times ending on Sam — satisfying rhythmic resolution.\n\n{{widget:improv-lab:taan}}"
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "content": "**Exercises:**\n• Barabar then dugun S R G M on Teentaal\n• Simple 3-beat tihai on Pa→Sa\n\n{{widget:improv-lab:taan}}"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Layakari dugun means:",
+      "options": [
+        "Two notes per beat",
+        "Half speed",
+        "No tala",
+        "One note only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

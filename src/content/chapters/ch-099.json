@@ -1,0 +1,70 @@
+{
+  "id": "ch-099",
+  "partId": "part-10",
+  "number": 99,
+  "type": "reference",
+  "title": "Santoor",
+  "duration": "22 min",
+  "icon": "🎼",
+  "tags": [
+    "instrument",
+    "santoor"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Santoor** — hammered dulcimer; Shivkumar Sharma popularized in Hindustani context."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Santoor** — hammered dulcimer; Shivkumar Sharma popularized in Hindustani context."
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Pandit Shivkumar Sharma**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Santoor is played with:",
+      "options": [
+        "Hammers/mallets",
+        "Bow only",
+        "Plucking only",
+        "Breath"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Pandit Shivkumar Sharma",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

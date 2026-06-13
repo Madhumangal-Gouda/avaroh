@@ -1,0 +1,2264 @@
+{
+  "version": 1,
+  "patterns": [
+    {
+      "id": "C001",
+      "thaat": "Kalyan",
+      "raga": "Yaman",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Yaman N R G 1",
+      "notation": "N R G",
+      "swaras": [
+        "N",
+        "R",
+        "G"
+      ]
+    },
+    {
+      "id": "C002",
+      "thaat": "Kalyan",
+      "raga": "Yaman",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Yaman R G M' 2",
+      "notation": "R G M'",
+      "swaras": [
+        "R",
+        "G",
+        "M'"
+      ]
+    },
+    {
+      "id": "C003",
+      "thaat": "Kalyan",
+      "raga": "Yaman",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Yaman G M' P — pakad cells 3",
+      "notation": "G M' P",
+      "swaras": [
+        "G",
+        "M'",
+        "P"
+      ]
+    },
+    {
+      "id": "C004",
+      "thaat": "Kalyan",
+      "raga": "Yaman",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Yaman M' P D N 4",
+      "notation": "M' P D N",
+      "swaras": [
+        "M'",
+        "P",
+        "D",
+        "N"
+      ]
+    },
+    {
+      "id": "C005",
+      "thaat": "Kalyan",
+      "raga": "Yaman",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Yaman N D P M' — evening arc 5",
+      "notation": "N D P M'",
+      "swaras": [
+        "N",
+        "D",
+        "P",
+        "M'"
+      ]
+    },
+    {
+      "id": "C006",
+      "thaat": "Bhairav",
+      "raga": "Bhairav",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Bhairav G r S 1",
+      "notation": "G r S",
+      "swaras": [
+        "G",
+        "r",
+        "S"
+      ]
+    },
+    {
+      "id": "C007",
+      "thaat": "Bhairav",
+      "raga": "Bhairav",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Bhairav r G M 2",
+      "notation": "r G M",
+      "swaras": [
+        "r",
+        "G",
+        "M"
+      ]
+    },
+    {
+      "id": "C008",
+      "thaat": "Bhairav",
+      "raga": "Bhairav",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Bhairav M P d — pakad fragments 3",
+      "notation": "M P d",
+      "swaras": [
+        "M",
+        "P",
+        "d"
+      ]
+    },
+    {
+      "id": "C009",
+      "thaat": "Bhairav",
+      "raga": "Bhairav",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Bhairav S r G M P d N Ṡ — full slow sargam 4",
+      "notation": "S r G M P d N Ṡ",
+      "swaras": [
+        "S",
+        "r",
+        "G",
+        "M",
+        "P",
+        "d",
+        "N",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "C010",
+      "thaat": "Bhairav",
+      "raga": "Bhairav",
+      "difficulty": 3,
+      "type": "pakad",
+      "name": "Bhairav d P M G r S 5",
+      "notation": "d P M G r S",
+      "swaras": [
+        "d",
+        "P",
+        "M",
+        "G",
+        "r",
+        "S"
+      ]
+    },
+    {
+      "id": "C011",
+      "thaat": "Bhairavi",
+      "raga": "Bhairavi",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Bhairavi M g r S 1",
+      "notation": "M g r S",
+      "swaras": [
+        "M",
+        "g",
+        "r",
+        "S"
+      ]
+    },
+    {
+      "id": "C012",
+      "thaat": "Bhairavi",
+      "raga": "Bhairavi",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Bhairavi g M P 2",
+      "notation": "g M P",
+      "swaras": [
+        "g",
+        "M",
+        "P"
+      ]
+    },
+    {
+      "id": "C013",
+      "thaat": "Bhairavi",
+      "raga": "Bhairavi",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Bhairavi P d n — descending cells 3",
+      "notation": "P d n",
+      "swaras": [
+        "P",
+        "d",
+        "n"
+      ]
+    },
+    {
+      "id": "C014",
+      "thaat": "Bhairavi",
+      "raga": "Bhairavi",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Bhairavi S r g M P d n Ṡ — vilambit only 4",
+      "notation": "S r g M P d n Ṡ",
+      "swaras": [
+        "S",
+        "r",
+        "g",
+        "M",
+        "P",
+        "d",
+        "n",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "C015",
+      "thaat": "Bhairavi",
+      "raga": "Bhairavi",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Bhairavi aroha opening 5",
+      "notation": "S r g M P d",
+      "swaras": [
+        "S",
+        "r",
+        "g",
+        "M",
+        "P",
+        "d"
+      ]
+    },
+    {
+      "id": "C016",
+      "thaat": "Kafi",
+      "raga": "Bhimpalasi",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Bhimpalasi g M P 1",
+      "notation": "g M P",
+      "swaras": [
+        "g",
+        "M",
+        "P"
+      ]
+    },
+    {
+      "id": "C017",
+      "thaat": "Kafi",
+      "raga": "Bhimpalasi",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Bhimpalasi M P n 2",
+      "notation": "M P n",
+      "swaras": [
+        "M",
+        "P",
+        "n"
+      ]
+    },
+    {
+      "id": "C018",
+      "thaat": "Kafi",
+      "raga": "Bhimpalasi",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Bhimpalasi n D P — ascent cells 3",
+      "notation": "n D P",
+      "swaras": [
+        "n",
+        "D",
+        "P"
+      ]
+    },
+    {
+      "id": "C019",
+      "thaat": "Kafi",
+      "raga": "Bhimpalasi",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Bhimpalasi n D P M g R S — pakad line 4",
+      "notation": "n D P M g R S",
+      "swaras": [
+        "n",
+        "D",
+        "P",
+        "M",
+        "g",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "C020",
+      "thaat": "Kafi",
+      "raga": "Bhimpalasi",
+      "difficulty": 3,
+      "type": "pakad",
+      "name": "Bhimpalasi M g R S 5",
+      "notation": "M g R S",
+      "swaras": [
+        "M",
+        "g",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "C021",
+      "thaat": "Khamaj",
+      "raga": "Desh",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Desh R M P 1",
+      "notation": "R M P",
+      "swaras": [
+        "R",
+        "M",
+        "P"
+      ]
+    },
+    {
+      "id": "C022",
+      "thaat": "Khamaj",
+      "raga": "Desh",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Desh M P N 2",
+      "notation": "M P N",
+      "swaras": [
+        "M",
+        "P",
+        "N"
+      ]
+    },
+    {
+      "id": "C023",
+      "thaat": "Khamaj",
+      "raga": "Desh",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Desh N D P — pakad cells 3",
+      "notation": "N D P",
+      "swaras": [
+        "N",
+        "D",
+        "P"
+      ]
+    },
+    {
+      "id": "C024",
+      "thaat": "Khamaj",
+      "raga": "Desh",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Desh S R M P N Ṡ — ascent practice 4",
+      "notation": "S R M P N Ṡ",
+      "swaras": [
+        "S",
+        "R",
+        "M",
+        "P",
+        "N",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "C025",
+      "thaat": "Khamaj",
+      "raga": "Desh",
+      "difficulty": 3,
+      "type": "pakad",
+      "name": "Desh M G R S 5",
+      "notation": "M G R S",
+      "swaras": [
+        "M",
+        "G",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "C026",
+      "thaat": "Kalyan",
+      "raga": "Bhoopali",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Bhoopali S R G 1",
+      "notation": "S R G",
+      "swaras": [
+        "S",
+        "R",
+        "G"
+      ]
+    },
+    {
+      "id": "C027",
+      "thaat": "Kalyan",
+      "raga": "Bhoopali",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Bhoopali R G P 2",
+      "notation": "R G P",
+      "swaras": [
+        "R",
+        "G",
+        "P"
+      ]
+    },
+    {
+      "id": "C028",
+      "thaat": "Kalyan",
+      "raga": "Bhoopali",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Bhoopali G P D — triplet cells 3",
+      "notation": "G P D",
+      "swaras": [
+        "G",
+        "P",
+        "D"
+      ]
+    },
+    {
+      "id": "C029",
+      "thaat": "Kalyan",
+      "raga": "Bhoopali",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Bhoopali G R S 4",
+      "notation": "G R S",
+      "swaras": [
+        "G",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "C030",
+      "thaat": "Kalyan",
+      "raga": "Bhoopali",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Bhoopali D P G R S — pakad 5",
+      "notation": "D P G R S",
+      "swaras": [
+        "D",
+        "P",
+        "G",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "C031",
+      "thaat": "Kafi",
+      "raga": "Kafi",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Kafi g M P 1",
+      "notation": "g M P",
+      "swaras": [
+        "g",
+        "M",
+        "P"
+      ]
+    },
+    {
+      "id": "C032",
+      "thaat": "Kafi",
+      "raga": "Kafi",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Kafi P D n 2",
+      "notation": "P D n",
+      "swaras": [
+        "P",
+        "D",
+        "n"
+      ]
+    },
+    {
+      "id": "C033",
+      "thaat": "Kafi",
+      "raga": "Kafi",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Kafi n D P — Kafi cells 3",
+      "notation": "n D P",
+      "swaras": [
+        "n",
+        "D",
+        "P"
+      ]
+    },
+    {
+      "id": "C034",
+      "thaat": "Kafi",
+      "raga": "Kafi",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Kafi S R g M P D n Ṡ — full sargam 4",
+      "notation": "S R g M P D n Ṡ",
+      "swaras": [
+        "S",
+        "R",
+        "g",
+        "M",
+        "P",
+        "D",
+        "n",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "C035",
+      "thaat": "Kafi",
+      "raga": "Kafi",
+      "difficulty": 3,
+      "type": "pakad",
+      "name": "Kafi M g R S 5",
+      "notation": "M g R S",
+      "swaras": [
+        "M",
+        "g",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "C036",
+      "thaat": "Asavari",
+      "raga": "Darbari Kanada",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Darbari Kanada g M P 1",
+      "notation": "g M P",
+      "swaras": [
+        "g",
+        "M",
+        "P"
+      ]
+    },
+    {
+      "id": "C037",
+      "thaat": "Asavari",
+      "raga": "Darbari Kanada",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Darbari Kanada M P d 2",
+      "notation": "M P d",
+      "swaras": [
+        "M",
+        "P",
+        "d"
+      ]
+    },
+    {
+      "id": "C038",
+      "thaat": "Asavari",
+      "raga": "Darbari Kanada",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Darbari Kanada d n P — slow cells only 3",
+      "notation": "d n P",
+      "swaras": [
+        "d",
+        "n",
+        "P"
+      ]
+    },
+    {
+      "id": "C039",
+      "thaat": "Asavari",
+      "raga": "Darbari Kanada",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Darbari Kanada Never fast alankars in Darbari riyaz 4",
+      "notation": "Never fast alankars in Darbari riyaz",
+      "swaras": [
+        "Never",
+        "fast",
+        "alankars",
+        "in",
+        "Darbari",
+        "riyaz"
+      ]
+    },
+    {
+      "id": "C040",
+      "thaat": "Asavari",
+      "raga": "Darbari Kanada",
+      "difficulty": 3,
+      "type": "pakad",
+      "name": "Darbari Kanada M g R S 5",
+      "notation": "M g R S",
+      "swaras": [
+        "M",
+        "g",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "C041",
+      "thaat": "Kalyan",
+      "raga": "Kedar",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Kedar M' P M P 1",
+      "notation": "M' P M P",
+      "swaras": [
+        "M'",
+        "P",
+        "M",
+        "P"
+      ]
+    },
+    {
+      "id": "C042",
+      "thaat": "Kalyan",
+      "raga": "Kedar",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Kedar P D N 2",
+      "notation": "P D N",
+      "swaras": [
+        "P",
+        "D",
+        "N"
+      ]
+    },
+    {
+      "id": "C043",
+      "thaat": "Kalyan",
+      "raga": "Kedar",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Kedar N R S — motif drills 3",
+      "notation": "N R S",
+      "swaras": [
+        "N",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "C044",
+      "thaat": "Kalyan",
+      "raga": "Kedar",
+      "difficulty": 3,
+      "type": "pakad",
+      "name": "Kedar D N R S 4",
+      "notation": "D N R S",
+      "swaras": [
+        "D",
+        "N",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "C045",
+      "thaat": "Kalyan",
+      "raga": "Kedar",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Kedar aroha opening 5",
+      "notation": "S R G M' P M",
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "M'",
+        "P",
+        "M"
+      ]
+    },
+    {
+      "id": "C046",
+      "thaat": "Poorvi",
+      "raga": "Lalit",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Lalit r G M' 1",
+      "notation": "r G M'",
+      "swaras": [
+        "r",
+        "G",
+        "M'"
+      ]
+    },
+    {
+      "id": "C047",
+      "thaat": "Poorvi",
+      "raga": "Lalit",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Lalit M' d N 2",
+      "notation": "M' d N",
+      "swaras": [
+        "M'",
+        "d",
+        "N"
+      ]
+    },
+    {
+      "id": "C048",
+      "thaat": "Poorvi",
+      "raga": "Lalit",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Lalit d N r S — no Pa cells 3",
+      "notation": "d N r S",
+      "swaras": [
+        "d",
+        "N",
+        "r",
+        "S"
+      ]
+    },
+    {
+      "id": "C049",
+      "thaat": "Poorvi",
+      "raga": "Lalit",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Lalit aroha opening 4",
+      "notation": "S r G M' d N",
+      "swaras": [
+        "S",
+        "r",
+        "G",
+        "M'",
+        "d",
+        "N"
+      ]
+    },
+    {
+      "id": "C050",
+      "thaat": "Poorvi",
+      "raga": "Lalit",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Lalit aroha peak 5",
+      "notation": "G M' d N Ṡ",
+      "swaras": [
+        "G",
+        "M'",
+        "d",
+        "N",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "C051",
+      "thaat": "Poorvi",
+      "raga": "Puriya",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Puriya r G M' 1",
+      "notation": "r G M'",
+      "swaras": [
+        "r",
+        "G",
+        "M'"
+      ]
+    },
+    {
+      "id": "C052",
+      "thaat": "Poorvi",
+      "raga": "Puriya",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Puriya M' P d 2",
+      "notation": "M' P d",
+      "swaras": [
+        "M'",
+        "P",
+        "d"
+      ]
+    },
+    {
+      "id": "C053",
+      "thaat": "Poorvi",
+      "raga": "Puriya",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Puriya P d N — Poorvi cells 3",
+      "notation": "P d N",
+      "swaras": [
+        "P",
+        "d",
+        "N"
+      ]
+    },
+    {
+      "id": "C054",
+      "thaat": "Poorvi",
+      "raga": "Puriya",
+      "difficulty": 3,
+      "type": "pakad",
+      "name": "Puriya M' P d N 4",
+      "notation": "M' P d N",
+      "swaras": [
+        "M'",
+        "P",
+        "d",
+        "N"
+      ]
+    },
+    {
+      "id": "C055",
+      "thaat": "Poorvi",
+      "raga": "Puriya",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Puriya aroha opening 5",
+      "notation": "S r G M' P d",
+      "swaras": [
+        "S",
+        "r",
+        "G",
+        "M'",
+        "P",
+        "d"
+      ]
+    },
+    {
+      "id": "C056",
+      "thaat": "Marwa",
+      "raga": "Marwa",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Marwa r G M' 1",
+      "notation": "r G M'",
+      "swaras": [
+        "r",
+        "G",
+        "M'"
+      ]
+    },
+    {
+      "id": "C057",
+      "thaat": "Marwa",
+      "raga": "Marwa",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Marwa M' D N 2",
+      "notation": "M' D N",
+      "swaras": [
+        "M'",
+        "D",
+        "N"
+      ]
+    },
+    {
+      "id": "C058",
+      "thaat": "Marwa",
+      "raga": "Marwa",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Marwa r N D M' — no Pa 3",
+      "notation": "r N D M'",
+      "swaras": [
+        "r",
+        "N",
+        "D",
+        "M'"
+      ]
+    },
+    {
+      "id": "C059",
+      "thaat": "Marwa",
+      "raga": "Marwa",
+      "difficulty": 3,
+      "type": "pakad",
+      "name": "Marwa G r S 4",
+      "notation": "G r S",
+      "swaras": [
+        "G",
+        "r",
+        "S"
+      ]
+    },
+    {
+      "id": "C060",
+      "thaat": "Marwa",
+      "raga": "Marwa",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Marwa aroha opening 5",
+      "notation": "S r G M' D N",
+      "swaras": [
+        "S",
+        "r",
+        "G",
+        "M'",
+        "D",
+        "N"
+      ]
+    },
+    {
+      "id": "C061",
+      "thaat": "Marwa",
+      "raga": "Sohini",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Sohini N D M' G 1",
+      "notation": "N D M' G",
+      "swaras": [
+        "N",
+        "D",
+        "M'",
+        "G"
+      ]
+    },
+    {
+      "id": "C062",
+      "thaat": "Marwa",
+      "raga": "Sohini",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Sohini r G M' 2",
+      "notation": "r G M'",
+      "swaras": [
+        "r",
+        "G",
+        "M'"
+      ]
+    },
+    {
+      "id": "C063",
+      "thaat": "Marwa",
+      "raga": "Sohini",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Sohini M' D N — Sohini cells 3",
+      "notation": "M' D N",
+      "swaras": [
+        "M'",
+        "D",
+        "N"
+      ]
+    },
+    {
+      "id": "C064",
+      "thaat": "Marwa",
+      "raga": "Sohini",
+      "difficulty": 3,
+      "type": "pakad",
+      "name": "Sohini r G M' D N 4",
+      "notation": "r G M' D N",
+      "swaras": [
+        "r",
+        "G",
+        "M'",
+        "D",
+        "N"
+      ]
+    },
+    {
+      "id": "C065",
+      "thaat": "Marwa",
+      "raga": "Sohini",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Sohini aroha opening 5",
+      "notation": "S r G M' D N",
+      "swaras": [
+        "S",
+        "r",
+        "G",
+        "M'",
+        "D",
+        "N"
+      ]
+    },
+    {
+      "id": "C066",
+      "thaat": "Todi",
+      "raga": "Todi",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Todi r g M' 1",
+      "notation": "r g M'",
+      "swaras": [
+        "r",
+        "g",
+        "M'"
+      ]
+    },
+    {
+      "id": "C067",
+      "thaat": "Todi",
+      "raga": "Todi",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Todi M' P d 2",
+      "notation": "M' P d",
+      "swaras": [
+        "M'",
+        "P",
+        "d"
+      ]
+    },
+    {
+      "id": "C068",
+      "thaat": "Todi",
+      "raga": "Todi",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Todi d N r S — Todi cells 3",
+      "notation": "d N r S",
+      "swaras": [
+        "d",
+        "N",
+        "r",
+        "S"
+      ]
+    },
+    {
+      "id": "C069",
+      "thaat": "Todi",
+      "raga": "Todi",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Todi aroha opening 4",
+      "notation": "S r g M' P d",
+      "swaras": [
+        "S",
+        "r",
+        "g",
+        "M'",
+        "P",
+        "d"
+      ]
+    },
+    {
+      "id": "C070",
+      "thaat": "Todi",
+      "raga": "Todi",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Todi aroha peak 5",
+      "notation": "M' P d N Ṡ",
+      "swaras": [
+        "M'",
+        "P",
+        "d",
+        "N",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "C071",
+      "thaat": "Todi",
+      "raga": "Multani",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Multani r g M' 1",
+      "notation": "r g M'",
+      "swaras": [
+        "r",
+        "g",
+        "M'"
+      ]
+    },
+    {
+      "id": "C072",
+      "thaat": "Todi",
+      "raga": "Multani",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Multani M' d N 2",
+      "notation": "M' d N",
+      "swaras": [
+        "M'",
+        "d",
+        "N"
+      ]
+    },
+    {
+      "id": "C073",
+      "thaat": "Todi",
+      "raga": "Multani",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Multani d N r S 3",
+      "notation": "d N r S",
+      "swaras": [
+        "d",
+        "N",
+        "r",
+        "S"
+      ]
+    },
+    {
+      "id": "C074",
+      "thaat": "Todi",
+      "raga": "Multani",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Multani aroha opening 4",
+      "notation": "S r g M' d N",
+      "swaras": [
+        "S",
+        "r",
+        "g",
+        "M'",
+        "d",
+        "N"
+      ]
+    },
+    {
+      "id": "C075",
+      "thaat": "Todi",
+      "raga": "Multani",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Multani aroha peak 5",
+      "notation": "g M' d N Ṡ",
+      "swaras": [
+        "g",
+        "M'",
+        "d",
+        "N",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "C076",
+      "thaat": "Poorvi",
+      "raga": "Shree",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Shree r G M' 1",
+      "notation": "r G M'",
+      "swaras": [
+        "r",
+        "G",
+        "M'"
+      ]
+    },
+    {
+      "id": "C077",
+      "thaat": "Poorvi",
+      "raga": "Shree",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Shree M' P d 2",
+      "notation": "M' P d",
+      "swaras": [
+        "M'",
+        "P",
+        "d"
+      ]
+    },
+    {
+      "id": "C078",
+      "thaat": "Poorvi",
+      "raga": "Shree",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Shree P d N — Shree cells 3",
+      "notation": "P d N",
+      "swaras": [
+        "P",
+        "d",
+        "N"
+      ]
+    },
+    {
+      "id": "C079",
+      "thaat": "Poorvi",
+      "raga": "Shree",
+      "difficulty": 3,
+      "type": "pakad",
+      "name": "Shree P d M' G r S 4",
+      "notation": "P d M' G r S",
+      "swaras": [
+        "P",
+        "d",
+        "M'",
+        "G",
+        "r",
+        "S"
+      ]
+    },
+    {
+      "id": "C080",
+      "thaat": "Poorvi",
+      "raga": "Shree",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Shree aroha opening 5",
+      "notation": "S r G M' P d",
+      "swaras": [
+        "S",
+        "r",
+        "G",
+        "M'",
+        "P",
+        "d"
+      ]
+    },
+    {
+      "id": "C081",
+      "thaat": "Kalyan",
+      "raga": "Hindol",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Hindol M' P D 1",
+      "notation": "M' P D",
+      "swaras": [
+        "M'",
+        "P",
+        "D"
+      ]
+    },
+    {
+      "id": "C082",
+      "thaat": "Kalyan",
+      "raga": "Hindol",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Hindol P D Ṡ 2",
+      "notation": "P D Ṡ",
+      "swaras": [
+        "P",
+        "D",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "C083",
+      "thaat": "Kalyan",
+      "raga": "Hindol",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Hindol D P M' R S 3",
+      "notation": "D P M' R S",
+      "swaras": [
+        "D",
+        "P",
+        "M'",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "C084",
+      "thaat": "Kalyan",
+      "raga": "Hindol",
+      "difficulty": 3,
+      "type": "pakad",
+      "name": "Hindol P M' R S 4",
+      "notation": "P M' R S",
+      "swaras": [
+        "P",
+        "M'",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "C085",
+      "thaat": "Kalyan",
+      "raga": "Hindol",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Hindol aroha opening 5",
+      "notation": "S R M' P D Ṡ",
+      "swaras": [
+        "S",
+        "R",
+        "M'",
+        "P",
+        "D",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "C086",
+      "thaat": "Asavari",
+      "raga": "Jaunpuri",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Jaunpuri g M P 1",
+      "notation": "g M P",
+      "swaras": [
+        "g",
+        "M",
+        "P"
+      ]
+    },
+    {
+      "id": "C087",
+      "thaat": "Asavari",
+      "raga": "Jaunpuri",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Jaunpuri M P d 2",
+      "notation": "M P d",
+      "swaras": [
+        "M",
+        "P",
+        "d"
+      ]
+    },
+    {
+      "id": "C088",
+      "thaat": "Asavari",
+      "raga": "Jaunpuri",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Jaunpuri P d n — Jaunpuri cells 3",
+      "notation": "P d n",
+      "swaras": [
+        "P",
+        "d",
+        "n"
+      ]
+    },
+    {
+      "id": "C089",
+      "thaat": "Asavari",
+      "raga": "Jaunpuri",
+      "difficulty": 3,
+      "type": "pakad",
+      "name": "Jaunpuri d n P 4",
+      "notation": "d n P",
+      "swaras": [
+        "d",
+        "n",
+        "P"
+      ]
+    },
+    {
+      "id": "C090",
+      "thaat": "Asavari",
+      "raga": "Jaunpuri",
+      "difficulty": 3,
+      "type": "pakad",
+      "name": "Jaunpuri M g R S 5",
+      "notation": "M g R S",
+      "swaras": [
+        "M",
+        "g",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "C091",
+      "thaat": "Kalyan",
+      "raga": "Hamsadhwani",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Hamsadhwani R G P 1",
+      "notation": "R G P",
+      "swaras": [
+        "R",
+        "G",
+        "P"
+      ]
+    },
+    {
+      "id": "C092",
+      "thaat": "Kalyan",
+      "raga": "Hamsadhwani",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Hamsadhwani G P N 2",
+      "notation": "G P N",
+      "swaras": [
+        "G",
+        "P",
+        "N"
+      ]
+    },
+    {
+      "id": "C093",
+      "thaat": "Kalyan",
+      "raga": "Hamsadhwani",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Hamsadhwani P N Ṡ — Hamsadhwani cells 3",
+      "notation": "P N Ṡ",
+      "swaras": [
+        "P",
+        "N",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "C094",
+      "thaat": "Kalyan",
+      "raga": "Hamsadhwani",
+      "difficulty": 3,
+      "type": "pakad",
+      "name": "Hamsadhwani P G R S 4",
+      "notation": "P G R S",
+      "swaras": [
+        "P",
+        "G",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "C095",
+      "thaat": "Kalyan",
+      "raga": "Hamsadhwani",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Hamsadhwani aroha opening 5",
+      "notation": "S R G P N Ṡ",
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "P",
+        "N",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "C096",
+      "thaat": "Kalyan",
+      "raga": "Kirwani",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Kirwani M' G R S 1",
+      "notation": "M' G R S",
+      "swaras": [
+        "M'",
+        "G",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "C097",
+      "thaat": "Kalyan",
+      "raga": "Kirwani",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Kirwani n D P 2",
+      "notation": "n D P",
+      "swaras": [
+        "n",
+        "D",
+        "P"
+      ]
+    },
+    {
+      "id": "C098",
+      "thaat": "Kalyan",
+      "raga": "Kirwani",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Kirwani P D n — Kirwani cells 3",
+      "notation": "P D n",
+      "swaras": [
+        "P",
+        "D",
+        "n"
+      ]
+    },
+    {
+      "id": "C099",
+      "thaat": "Kalyan",
+      "raga": "Kirwani",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Kirwani aroha opening 4",
+      "notation": "S R G M' P D",
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "M'",
+        "P",
+        "D"
+      ]
+    },
+    {
+      "id": "C100",
+      "thaat": "Kalyan",
+      "raga": "Kirwani",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Kirwani aroha peak 5",
+      "notation": "M' P D n Ṡ",
+      "swaras": [
+        "M'",
+        "P",
+        "D",
+        "n",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "C101",
+      "thaat": "Kafi",
+      "raga": "Charukeshi",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Charukeshi g M P 1",
+      "notation": "g M P",
+      "swaras": [
+        "g",
+        "M",
+        "P"
+      ]
+    },
+    {
+      "id": "C102",
+      "thaat": "Kafi",
+      "raga": "Charukeshi",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Charukeshi M P d 2",
+      "notation": "M P d",
+      "swaras": [
+        "M",
+        "P",
+        "d"
+      ]
+    },
+    {
+      "id": "C103",
+      "thaat": "Kafi",
+      "raga": "Charukeshi",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Charukeshi P d n — Charukeshi cells 3",
+      "notation": "P d n",
+      "swaras": [
+        "P",
+        "d",
+        "n"
+      ]
+    },
+    {
+      "id": "C104",
+      "thaat": "Kafi",
+      "raga": "Charukeshi",
+      "difficulty": 3,
+      "type": "pakad",
+      "name": "Charukeshi d n P 4",
+      "notation": "d n P",
+      "swaras": [
+        "d",
+        "n",
+        "P"
+      ]
+    },
+    {
+      "id": "C105",
+      "thaat": "Kafi",
+      "raga": "Charukeshi",
+      "difficulty": 3,
+      "type": "pakad",
+      "name": "Charukeshi M g r S 5",
+      "notation": "M g r S",
+      "swaras": [
+        "M",
+        "g",
+        "r",
+        "S"
+      ]
+    },
+    {
+      "id": "C106",
+      "thaat": "Bhairavi",
+      "raga": "Malkauns",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Malkauns g M d 1",
+      "notation": "g M d",
+      "swaras": [
+        "g",
+        "M",
+        "d"
+      ]
+    },
+    {
+      "id": "C107",
+      "thaat": "Bhairavi",
+      "raga": "Malkauns",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Malkauns M d n 2",
+      "notation": "M d n",
+      "swaras": [
+        "M",
+        "d",
+        "n"
+      ]
+    },
+    {
+      "id": "C108",
+      "thaat": "Bhairavi",
+      "raga": "Malkauns",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Malkauns n d M g S — slow only 3",
+      "notation": "n d M g S",
+      "swaras": [
+        "n",
+        "d",
+        "M",
+        "g",
+        "S"
+      ]
+    },
+    {
+      "id": "C109",
+      "thaat": "Bhairavi",
+      "raga": "Malkauns",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Malkauns aroha opening 4",
+      "notation": "S g M d n Ṡ",
+      "swaras": [
+        "S",
+        "g",
+        "M",
+        "d",
+        "n",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "C110",
+      "thaat": "Bhairavi",
+      "raga": "Malkauns",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Malkauns aroha peak 5",
+      "notation": "g M d n Ṡ",
+      "swaras": [
+        "g",
+        "M",
+        "d",
+        "n",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "C111",
+      "thaat": "Kafi",
+      "raga": "Bageshri",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Bageshri g M D 1",
+      "notation": "g M D",
+      "swaras": [
+        "g",
+        "M",
+        "D"
+      ]
+    },
+    {
+      "id": "C112",
+      "thaat": "Kafi",
+      "raga": "Bageshri",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Bageshri M D n 2",
+      "notation": "M D n",
+      "swaras": [
+        "M",
+        "D",
+        "n"
+      ]
+    },
+    {
+      "id": "C113",
+      "thaat": "Kafi",
+      "raga": "Bageshri",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Bageshri n D M g R S 3",
+      "notation": "n D M g R S",
+      "swaras": [
+        "n",
+        "D",
+        "M",
+        "g",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "C114",
+      "thaat": "Kafi",
+      "raga": "Bageshri",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Bageshri aroha opening 4",
+      "notation": "S R g M D n",
+      "swaras": [
+        "S",
+        "R",
+        "g",
+        "M",
+        "D",
+        "n"
+      ]
+    },
+    {
+      "id": "C115",
+      "thaat": "Kafi",
+      "raga": "Bageshri",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Bageshri aroha peak 5",
+      "notation": "g M D n Ṡ",
+      "swaras": [
+        "g",
+        "M",
+        "D",
+        "n",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "C116",
+      "thaat": "Bilawal",
+      "raga": "Alhaiya Bilawal",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Alhaiya Bilawal N R G 1",
+      "notation": "N R G",
+      "swaras": [
+        "N",
+        "R",
+        "G"
+      ]
+    },
+    {
+      "id": "C117",
+      "thaat": "Bilawal",
+      "raga": "Alhaiya Bilawal",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Alhaiya Bilawal R G M 2",
+      "notation": "R G M",
+      "swaras": [
+        "R",
+        "G",
+        "M"
+      ]
+    },
+    {
+      "id": "C118",
+      "thaat": "Bilawal",
+      "raga": "Alhaiya Bilawal",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Alhaiya Bilawal G M P — Bilawal cells 3",
+      "notation": "G M P",
+      "swaras": [
+        "G",
+        "M",
+        "P"
+      ]
+    },
+    {
+      "id": "C119",
+      "thaat": "Bilawal",
+      "raga": "Alhaiya Bilawal",
+      "difficulty": 3,
+      "type": "pakad",
+      "name": "Alhaiya Bilawal M P D P M G R S 4",
+      "notation": "M P D P M G R S",
+      "swaras": [
+        "M",
+        "P",
+        "D",
+        "P",
+        "M",
+        "G",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "C120",
+      "thaat": "Bilawal",
+      "raga": "Alhaiya Bilawal",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Alhaiya Bilawal aroha opening 5",
+      "notation": "S R G M P D",
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "M",
+        "P",
+        "D"
+      ]
+    },
+    {
+      "id": "C121",
+      "thaat": "Kalyan",
+      "raga": "Chhayanat",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Chhayanat N R G M' 1",
+      "notation": "N R G M'",
+      "swaras": [
+        "N",
+        "R",
+        "G",
+        "M'"
+      ]
+    },
+    {
+      "id": "C122",
+      "thaat": "Kalyan",
+      "raga": "Chhayanat",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Chhayanat M' D N 2",
+      "notation": "M' D N",
+      "swaras": [
+        "M'",
+        "D",
+        "N"
+      ]
+    },
+    {
+      "id": "C123",
+      "thaat": "Kalyan",
+      "raga": "Chhayanat",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Chhayanat D N R S 3",
+      "notation": "D N R S",
+      "swaras": [
+        "D",
+        "N",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "C124",
+      "thaat": "Kalyan",
+      "raga": "Chhayanat",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Chhayanat aroha opening 4",
+      "notation": "S R G M' D N",
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "M'",
+        "D",
+        "N"
+      ]
+    },
+    {
+      "id": "C125",
+      "thaat": "Kalyan",
+      "raga": "Chhayanat",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Chhayanat aroha peak 5",
+      "notation": "G M' D N Ṡ",
+      "swaras": [
+        "G",
+        "M'",
+        "D",
+        "N",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "C126",
+      "thaat": "Bhairav",
+      "raga": "Ahir Bhairav",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Ahir Bhairav G r S 1",
+      "notation": "G r S",
+      "swaras": [
+        "G",
+        "r",
+        "S"
+      ]
+    },
+    {
+      "id": "C127",
+      "thaat": "Bhairav",
+      "raga": "Ahir Bhairav",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Ahir Bhairav M P d 2",
+      "notation": "M P d",
+      "swaras": [
+        "M",
+        "P",
+        "d"
+      ]
+    },
+    {
+      "id": "C128",
+      "thaat": "Bhairav",
+      "raga": "Ahir Bhairav",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Ahir Bhairav P d n — Ahir Bhairav cells 3",
+      "notation": "P d n",
+      "swaras": [
+        "P",
+        "d",
+        "n"
+      ]
+    },
+    {
+      "id": "C129",
+      "thaat": "Bhairav",
+      "raga": "Ahir Bhairav",
+      "difficulty": 3,
+      "type": "pakad",
+      "name": "Ahir Bhairav M P d n S 4",
+      "notation": "M P d n S",
+      "swaras": [
+        "M",
+        "P",
+        "d",
+        "n",
+        "S"
+      ]
+    },
+    {
+      "id": "C130",
+      "thaat": "Bhairav",
+      "raga": "Ahir Bhairav",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Ahir Bhairav aroha opening 5",
+      "notation": "S r G M P d",
+      "swaras": [
+        "S",
+        "r",
+        "G",
+        "M",
+        "P",
+        "d"
+      ]
+    },
+    {
+      "id": "C131",
+      "thaat": "Khamaj",
+      "raga": "Jhinjhoti",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Jhinjhoti G M P 1",
+      "notation": "G M P",
+      "swaras": [
+        "G",
+        "M",
+        "P"
+      ]
+    },
+    {
+      "id": "C132",
+      "thaat": "Khamaj",
+      "raga": "Jhinjhoti",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Jhinjhoti P D n 2",
+      "notation": "P D n",
+      "swaras": [
+        "P",
+        "D",
+        "n"
+      ]
+    },
+    {
+      "id": "C133",
+      "thaat": "Khamaj",
+      "raga": "Jhinjhoti",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Jhinjhoti n D P — Jhinjhoti cells 3",
+      "notation": "n D P",
+      "swaras": [
+        "n",
+        "D",
+        "P"
+      ]
+    },
+    {
+      "id": "C134",
+      "thaat": "Khamaj",
+      "raga": "Jhinjhoti",
+      "difficulty": 3,
+      "type": "pakad",
+      "name": "Jhinjhoti M G R S 4",
+      "notation": "M G R S",
+      "swaras": [
+        "M",
+        "G",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "C135",
+      "thaat": "Khamaj",
+      "raga": "Jhinjhoti",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Jhinjhoti aroha opening 5",
+      "notation": "S R G M P D",
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "M",
+        "P",
+        "D"
+      ]
+    },
+    {
+      "id": "C136",
+      "thaat": "Bhairavi",
+      "raga": "Miyan ki Malhar",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Miyan ki Malhar N S D N 1",
+      "notation": "N S D N",
+      "swaras": [
+        "N",
+        "S",
+        "D",
+        "N"
+      ]
+    },
+    {
+      "id": "C137",
+      "thaat": "Bhairavi",
+      "raga": "Miyan ki Malhar",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Miyan ki Malhar M g R S 2",
+      "notation": "M g R S",
+      "swaras": [
+        "M",
+        "g",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "C138",
+      "thaat": "Bhairavi",
+      "raga": "Miyan ki Malhar",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Miyan ki Malhar P d n — Malhar cells 3",
+      "notation": "P d n",
+      "swaras": [
+        "P",
+        "d",
+        "n"
+      ]
+    },
+    {
+      "id": "C139",
+      "thaat": "Bhairavi",
+      "raga": "Miyan ki Malhar",
+      "difficulty": 3,
+      "type": "pakad",
+      "name": "Miyan ki Malhar P M g R S 4",
+      "notation": "P M g R S",
+      "swaras": [
+        "P",
+        "M",
+        "g",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "C140",
+      "thaat": "Bhairavi",
+      "raga": "Miyan ki Malhar",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Miyan ki Malhar aroha opening 5",
+      "notation": "S R g M P d",
+      "swaras": [
+        "S",
+        "R",
+        "g",
+        "M",
+        "P",
+        "d"
+      ]
+    },
+    {
+      "id": "C141",
+      "thaat": "Todi",
+      "raga": "Gurjari Todi",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Gurjari Todi r g M' 1",
+      "notation": "r g M'",
+      "swaras": [
+        "r",
+        "g",
+        "M'"
+      ]
+    },
+    {
+      "id": "C142",
+      "thaat": "Todi",
+      "raga": "Gurjari Todi",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Gurjari Todi M' P d 2",
+      "notation": "M' P d",
+      "swaras": [
+        "M'",
+        "P",
+        "d"
+      ]
+    },
+    {
+      "id": "C143",
+      "thaat": "Todi",
+      "raga": "Gurjari Todi",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Gurjari Todi d N r S 3",
+      "notation": "d N r S",
+      "swaras": [
+        "d",
+        "N",
+        "r",
+        "S"
+      ]
+    },
+    {
+      "id": "C144",
+      "thaat": "Todi",
+      "raga": "Gurjari Todi",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Gurjari Todi aroha opening 4",
+      "notation": "S r g M' P d",
+      "swaras": [
+        "S",
+        "r",
+        "g",
+        "M'",
+        "P",
+        "d"
+      ]
+    },
+    {
+      "id": "C145",
+      "thaat": "Todi",
+      "raga": "Gurjari Todi",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Gurjari Todi aroha peak 5",
+      "notation": "M' P d N Ṡ",
+      "swaras": [
+        "M'",
+        "P",
+        "d",
+        "N",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "C146",
+      "thaat": "Bilawal",
+      "raga": "Deshkar",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Deshkar G R S 1",
+      "notation": "G R S",
+      "swaras": [
+        "G",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "C147",
+      "thaat": "Bilawal",
+      "raga": "Deshkar",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Deshkar R G P 2",
+      "notation": "R G P",
+      "swaras": [
+        "R",
+        "G",
+        "P"
+      ]
+    },
+    {
+      "id": "C148",
+      "thaat": "Bilawal",
+      "raga": "Deshkar",
+      "difficulty": 3,
+      "type": "raga-cell",
+      "name": "Deshkar P D Ṡ — Deshkar cells 3",
+      "notation": "P D Ṡ",
+      "swaras": [
+        "P",
+        "D",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "C149",
+      "thaat": "Bilawal",
+      "raga": "Deshkar",
+      "difficulty": 3,
+      "type": "pakad",
+      "name": "Deshkar P D P G R S 4",
+      "notation": "P D P G R S",
+      "swaras": [
+        "P",
+        "D",
+        "P",
+        "G",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "C150",
+      "thaat": "Bilawal",
+      "raga": "Deshkar",
+      "difficulty": 3,
+      "type": "aroha",
+      "name": "Deshkar aroha opening 5",
+      "notation": "S R G P D Ṡ",
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "P",
+        "D",
+        "Ṡ"
+      ]
+    }
+  ]
+}

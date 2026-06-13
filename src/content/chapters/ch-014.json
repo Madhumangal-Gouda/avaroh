@@ -1,0 +1,36 @@
+{
+  "id": "ch-014",
+  "partId": "part-03",
+  "number": 14,
+  "type": "lesson",
+  "title": "Alankars — Melodic Patterns",
+  "duration": "28 min",
+  "icon": "🎹",
+  "tags": ["riyaz", "alankar"],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "What Are Alankars?",
+      "content": "**Alankar** (अलंकार) means ornament — in riyaz it means **systematic melodic exercises**, the sargam equivalent of scales and arpeggios.\n\n**Why they matter:**\n• Train pitch accuracy before speed\n• Build muscle memory for swara relationships\n• Prepare the voice for raga phrases\n\n**Golden rule:** Never increase speed until every note is **shruti-shuddh** (pure) at slow tempo with tanpura.\n\n> **Supplementary:** Legacy lesson **Alankars — Melodic Exercises** (ch-108) has quick examples to copy in a notebook."
+    },
+    {
+      "id": "types",
+      "title": "Types & Progression",
+      "content": "**Level 1 — Linear:** Full aroha / avaroha — S R G M P D N Ṡ and back.\n\n**Level 1 — Skip:** S R S R | R G R G — repeats each pair.\n\n**Level 1 — Triplets:** S R G | R G M | G M P — groups of three.\n\n**Level 2 — Jumps:** S G S G S | S P S P S — interval training.\n\n**Level 2 — Zigzag:** S R S G R S — changes direction within the cell.\n\n**Progression path:**\n1. Madhya saptak only · 60 BPM · 2 weeks\n2. Add mandra + taar · 70 BPM · 2 weeks\n3. Level 2 thaat patterns · 80 BPM · 1 month\n4. Level 3 raga cells · only when Pitch Lab shows ±8 cents consistently\n\n**Library:** 300 patterns — 50 basic (Bilawal), 100 thaat-specific, 150 raga-specific. Filter by level, thaat, or raga in the player.\n\n**Practice method:** Tanpura on · one pattern 5–10 min · then next. Never race through all patterns in one day."
+    },
+    {
+      "id": "player",
+      "title": "Practice Player",
+      "content": "Use the player below — pick a pattern, set BPM, press **Play** to follow the highlighted swara. Enable **Pitch check** to compare your voice while you sing.\n\n{{widget:alankar-player}}\n\n> **Try it:** Studio → Pitch Lab for full-screen pitch training between alankar sets."
+    }
+  ],
+  "quiz": [
+    { "q": "Alankar literally means:", "options": ["Rhythm cycle", "Ornament / decorative pattern", "Raga king note", "Drone"], "correct": 1 },
+    { "q": "When should you increase alankar speed?", "options": ["After 5 minutes", "When every note is pitch-perfect slowly", "When bored", "After one week regardless"], "correct": 1 },
+    { "q": "Alankars should be practiced:", "options": ["Without tanpura", "Taar saptak only", "With tanpura, all saptaks when ready", "Evenings only"], "correct": 2 },
+    { "q": "Skip patterns like S R S R train:", "options": ["Tabla bols", "Adjacent swara pairs", "Only komal swaras", "Tivra Ma only"], "correct": 1 },
+    { "q": "This chapter's player includes how many patterns?", "options": ["50", "100", "300", "500"], "correct": 2 }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

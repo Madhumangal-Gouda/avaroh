@@ -1,0 +1,99 @@
+{
+  "id": "ch-069",
+  "partId": "part-06",
+  "number": 69,
+  "type": "tala",
+  "title": "Tala Jhoomra",
+  "duration": "20 min",
+  "icon": "🌀",
+  "tags": [
+    "tala",
+    "jhoomra"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Tala Jhoomra** (ताल Jhoomra) — **14 matras**\n\nSlow khayal and dhrupad-related compositions — 14 beats with Jhoomra ang.\n\n**Genre:** Vilambit khayal, dhrupad-related\n**Laya:** Vilambit to madhya\n\n> Part II Ch 9 introduced tala concepts. This chapter goes deep on one cycle."
+    },
+    {
+      "id": "structure",
+      "title": "Structure & Vibhags",
+      "content": "**Matras:** 14\n**Vibhags:** Vibhag 1: 3 matras · Vibhag 2: 4 matras · Vibhag 3: 3 matras · Vibhag 4: 4 matras\n\n**Hand gestures:** Clap: 1, 8 · Wave: 4, 11\n\n**Sam** is beat 1 — the point of resolution. Singer and tabla must arrive together at Sam.\n\n{{illustration:tala-beats:jhoomra}}"
+    },
+    {
+      "id": "bols",
+      "title": "Tabla Bols",
+      "content": "**Bols by vibhag:**\n• ~~Dha Dhin Ta~~\n• ~~Dha Dhin Dhin Ta~~\n• ~~Dha Dhin Ta~~\n• ~~Dha Dhin Dhin Ta~~\n\n**Practice:** Speak bols aloud while keeping tala with hands — one avartan at vilambit speed first."
+    },
+    {
+      "id": "counting",
+      "title": "Clapping & Counting",
+      "content": "**Clap: 1, 8 · Wave: 4, 11**\n\n**Counting drill:**\n1. Count 1–14 repeatedly without clapping\n2. Add clap/wave on tali/khali beats only\n3. Add bols with mouth\n4. Only then sing on top\n\n**Common mistake:** Losing Sam after improvisation — always return to beat 1 with confidence."
+    },
+    {
+      "id": "player",
+      "title": "Tala Player",
+      "content": "**Interactive practice** — use the player below. Start at vilambit BPM, then madhya when stable.\n\n{{widget:tala-player:jhoomra}}"
+    },
+    {
+      "id": "riyaz",
+      "title": "Daily Riyaz",
+      "content": "**Suggested routine:**\n• Similar structure to Deepchandi — compare clap patterns\n• Very slow vilambit practice\n• Advanced after Ektaal and Tilwada\n\n**Riyaz tab:** Part VI talas appear in your daily plan after Ch 59. Clap 5 min before sargam."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Jhoomra has how many matras?",
+      "options": [
+        "14",
+        "8",
+        "16",
+        "12"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Jhoomra has the same matras as:",
+      "options": [
+        "Teentaal",
+        "Deepchandi (14)",
+        "Dadra",
+        "Rupak"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Sam is:",
+      "options": [
+        "Beat 1 — point of resolution",
+        "The last beat",
+        "Khali only",
+        "Optional"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Khali is marked by:",
+      "options": [
+        "Clap",
+        "Wave of hand",
+        "Foot stamp",
+        "Silence only"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before singing with tala you should:",
+      "options": [
+        "Skip counting",
+        "Internalize clap pattern first",
+        "Start at drut",
+        "Ignore Sam"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

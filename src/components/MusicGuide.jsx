@@ -1,17 +1,37 @@
 "use client";
 
 import { useState } from "react";
-import { CONCEPTS, GUIDE_TABS, getRagaReferences, getTaalReferences } from "@/lib/musicGuide";
+import {
+  CONCEPTS,
+  GUIDE_TABS,
+  getRagaReferences,
+  getTaalReferences,
+  NOTATION_SYMBOLS,
+  LIBRARY_MASTERS,
+  searchGlossary,
+} from "@/lib/reference";
+import ThaatChart from "@/components/content/ThaatChart";
+import NotationSymbolChart from "@/components/content/NotationSymbolChart";
+import RagaLibrary from "@/components/RagaLibrary";
+import TalaLibrary from "@/components/TalaLibrary";
+import OrnamentReference from "@/components/content/OrnamentReference";
+import GayakiComparisonTable from "@/components/content/GayakiComparisonTable";
+import GharanaComparisonTable from "@/components/content/GharanaComparisonTable";
+import InstrumentsIndex from "@/components/content/InstrumentsIndex";
 
 export default function MusicGuide() {
   const [tab, setTab] = useState("concepts");
+  const [librarySection, setLibrarySection] = useState("ragas");
+  const [glossaryQuery, setGlossaryQuery] = useState("");
+
+  const glossaryResults = searchGlossary(glossaryQuery);
 
   return (
     <div>
       <div className="page-header">
         <h1 className="page-title">Music Guide</h1>
         <p className="page-desc">
-          Reference songs, ragas, taals — and when to use thaat, alankar, laya in your riyaz.
+          Reference, library, glossary — thaat, raga, tala, and when to use them in riyaz.
         </p>
       </div>
 
@@ -51,9 +71,7 @@ export default function MusicGuide() {
                 </p>
               )}
               {c.examples && (
-                <p style={{ fontSize: "0.82rem" }}>
-                  Examples: {c.examples.join(" · ")}
-                </p>
+                <p style={{ fontSize: "0.82rem" }}>Examples: {c.examples.join(" · ")}</p>
               )}
               {c.thaats && (
                 <div style={{ marginTop: "0.5rem" }}>
@@ -68,18 +86,93 @@ export default function MusicGuide() {
                 </div>
               )}
               {c.practiceOrder && (
-                <p style={{ fontSize: "0.82rem", marginTop: "0.35rem" }}>
-                  Practice order: {c.practiceOrder}
-                </p>
+                <p style={{ fontSize: "0.82rem", marginTop: "0.35rem" }}>Practice order: {c.practiceOrder}</p>
+              )}
+              {c.tip && (
+                <p style={{ fontSize: "0.82rem", marginTop: "0.35rem", color: "var(--gold)" }}>💡 {c.tip}</p>
               )}
               {c.practice && (
-                <p style={{ fontSize: "0.82rem", marginTop: "0.35rem", color: "var(--gold)" }}>
-                  💡 {c.practice}
-                </p>
+                <p style={{ fontSize: "0.82rem", marginTop: "0.35rem", color: "var(--gold)" }}>💡 {c.practice}</p>
               )}
             </div>
           ))}
+          <div style={{ marginTop: "1.5rem" }}>
+            <p className="section-label">Notation symbols (Bhatkhande)</p>
+            <NotationSymbolChart symbols={NOTATION_SYMBOLS} />
+          </div>
         </div>
+      )}
+
+      {tab === "library" && (
+        <>
+          <div className="guide-library-tabs">
+            {["ragas", "talas", "ornaments", "gayaki", "gharanas", "instruments", "masters"].map((s) => (
+              <button
+                key={s}
+                type="button"
+                className={`section-tab ${librarySection === s ? "active" : ""}`}
+                onClick={() => setLibrarySection(s)}
+              >
+                {s.charAt(0).toUpperCase() + s.slice(1)}
+              </button>
+            ))}
+          </div>
+          {librarySection === "ragas" && (
+            <div className="card">
+              <p className="section-label">Raga Library (Part V · Ch 29–58)</p>
+              <RagaLibrary />
+              <div style={{ marginTop: "1.5rem" }}>
+                <p className="section-label">Thaat reference</p>
+                <ThaatChart />
+              </div>
+            </div>
+          )}
+          {librarySection === "talas" && (
+            <div className="card">
+              <p className="section-label">Tala Library (Part VI · Ch 59–70)</p>
+              <TalaLibrary />
+            </div>
+          )}
+          {librarySection === "ornaments" && (
+            <div className="card">
+              <p className="section-label">Ornamentation (Part VII · Ch 71–79)</p>
+              <OrnamentReference />
+            </div>
+          )}
+          {librarySection === "gayaki" && (
+            <div className="card">
+              <p className="section-label">Gayaki forms (Part VIII · Ch 80–87)</p>
+              <GayakiComparisonTable />
+            </div>
+          )}
+          {librarySection === "gharanas" && (
+            <div className="card">
+              <p className="section-label">Gharanas (Part XI · Ch 101–108)</p>
+              <GharanaComparisonTable />
+            </div>
+          )}
+          {librarySection === "instruments" && (
+            <div className="card">
+              <p className="section-label">Instruments (Part X · Ch 93–100)</p>
+              <InstrumentsIndex />
+            </div>
+          )}
+          {librarySection === "masters" && (
+            <div className="card">
+              <p className="section-label">Great Masters (Part XII · Ch 109–118)</p>
+              {LIBRARY_MASTERS.map((m) => (
+                <div key={m.name} className="ref-item">
+                  <div className="ref-title">{m.name}</div>
+                  <div className="ref-meta">
+                    <span className="tag tag-muted">{m.gharana}</span>
+                    <span style={{ fontSize: "0.78rem", color: "var(--text-muted)" }}>{m.era}</span>
+                  </div>
+                  <div className="ref-note">{m.note}</div>
+                </div>
+              ))}
+            </div>
+          )}
+        </>
       )}
 
       {tab === "ragas" && (
@@ -125,6 +218,40 @@ export default function MusicGuide() {
               ))}
             </div>
           ))}
+        </div>
+      )}
+
+      {tab === "glossary" && (
+        <div className="card">
+          <div className="search-input-wrap">
+            <span className="search-input-icon" aria-hidden="true">⌕</span>
+            <input
+              className="input search-input"
+              placeholder="Search glossary — raga, tala, swara…"
+              value={glossaryQuery}
+              onChange={(e) => setGlossaryQuery(e.target.value)}
+              aria-label="Search glossary"
+            />
+          </div>
+          {glossaryResults.map((t) => (
+            <div key={t.term} className="ref-item">
+              <div className="ref-title">
+                {t.term}
+                {t.devanagari && (
+                  <span className="devanagari" style={{ color: "var(--text-muted)", fontWeight: 400, marginLeft: "0.35rem" }}>
+                    {t.devanagari}
+                  </span>
+                )}
+              </div>
+              <div className="ref-note">{t.definition}</div>
+            </div>
+          ))}
+          {glossaryResults.length === 0 && (
+            <div className="empty-state">
+              <div className="empty-state-icon">📖</div>
+              <p>No matching terms. Try &ldquo;raga&rdquo;, &ldquo;meend&rdquo;, or &ldquo;teentaal&rdquo;.</p>
+            </div>
+          )}
         </div>
       )}
     </div>

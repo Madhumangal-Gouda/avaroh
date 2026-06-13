@@ -1,0 +1,147 @@
+{
+  "id": "ch-029",
+  "partId": "part-05",
+  "number": 29,
+  "type": "raga",
+  "title": "Raga Yaman",
+  "duration": "35 min",
+  "icon": "🌅",
+  "tags": [
+    "raga",
+    "yaman",
+    "kalyan"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Yaman** — Thaat **Kalyan** · Sampoorna–Sampoorna\n\nRaga Yaman (Yaman Kalyan) is traditionally the first full raga taught in Hindustani vocal training. Its evening dignity and clear tivra Ma make it the gold standard for learning Kalyan thaat.\n\n**Thaat chapter:** Part IV Ch 20 (Kalyan)\n\n{{illustration:raga-card:Yaman}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** Tivra Ma (M') only\n\n**Aroha:**\n~~N R G M' P D N Ṡ~~\n\n**Avaroha:**\n~~Ṡ N D P M' G R S~~\n\n**Pakad:**\n~~N R G M' D~~\n\n**Vadi:** Ga · **Samvadi:** Ni"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Evening, 6–9 PM\n**Season:** All seasons\n**Rasa / mood:** Shringara — beauty, longing, peace\n\n**Chalan (movement rules):**\nRe and Ga are approached from Ni below (kan swar). Tivra Ma is the emotional centre — never touch shuddha Ma. Movement is lyrical and unhurried; meend on N–R and M'–G is characteristic."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~N . R G M' — slow alap opening~~\n• ~~M' P D N Ṡ — ascent to upper Sa~~\n• ~~Ṡ N D M' G — vilambit descent phrase~~\n\n**Sargam line:**\n~~N R G M' P D N Ṡ | Ṡ N D P M' G R S | N R G M' D N Ṡ~~"
+    },
+    {
+      "id": "bandish",
+      "title": "Bandish",
+      "content": "**Taal:** Teentaal\n\n**Sthayi:**\n~~N R G M' P — M' G R S~~\n\n**Antara:**\n~~Ṡ N D P — M' G R N R S~~\n\n> Study slowly with tanpura before adding tabla. Landing on Sam is part of the bandish discipline."
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Slow sapaat taans on M' P D N first. Add gamak on Ga only after intonation is stable.\n\n**Raga-specific alankars:**\n• ~~N R G | R G M' | G M' P — pakad cells~~\n• ~~M' P D N | N D P M' — evening arc~~\n\n**Studio:** Set tanpura Sa — Evening Kalyan ang — hold tivra Ma against Sa–Pa drone; Ni is samvadi."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Singing shuddha Ma — destroys the raga instantly\n• Rushing vilambit alap\n• Skipping Ni in approach to Re/Ga\n\n**Practice routine:**\n• 20 min: thaat sargam Kalyan (Part IV Ch 20) then Yaman pakad\n• 10 min: vilambit bandish in Teentaal\n• 5 min: listen + mimic one recording"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Yaman — vilambit khayal** — Pandit Jasraj · Reference for evening alap and tivra Ma\n• **Raga Yaman** — Ustad Rashid Khan · Modern Kirana–Rampur clarity\n• **Raga Yaman** — Kumar Gandharva · Unique rhythmic phrasing\n• **Raga Yaman** — Ustad Vilayat Khan · Sitar — note approach from Ni\n• **Raga Yaman** — Pandit Bhimsen Joshi · Powerful Ga-centric vadi\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Yaman belongs to thaat:",
+      "options": [
+        "Kalyan",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Yaman vadi is:",
+      "options": [
+        "Ga",
+        "Ni",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Yaman pakad includes:",
+      "options": [
+        "N R G M' D",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Yaman's defining swara is:",
+      "options": [
+        "Komal Re",
+        "Tivra Ma",
+        "Komal Ga",
+        "Komal Ni"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Yaman",
+    "thaat": "Kalyan",
+    "time": "Evening, 6–9 PM",
+    "mood": "Shringara — beauty, longing, peace",
+    "season": "All seasons",
+    "aroha": "N R G M' P D N Ṡ",
+    "avaroha": "Ṡ N D P M' G R S",
+    "pakad": "N R G M' D",
+    "vadi": "Ga",
+    "samvadi": "Ni"
+  },
+  "listening": [
+    {
+      "title": "Raga Yaman — vilambit khayal",
+      "artist": "Pandit Jasraj",
+      "notes": "Reference for evening alap and tivra Ma"
+    },
+    {
+      "title": "Raga Yaman",
+      "artist": "Ustad Rashid Khan",
+      "notes": "Modern Kirana–Rampur clarity"
+    },
+    {
+      "title": "Raga Yaman",
+      "artist": "Kumar Gandharva",
+      "notes": "Unique rhythmic phrasing"
+    },
+    {
+      "title": "Raga Yaman",
+      "artist": "Ustad Vilayat Khan",
+      "notes": "Sitar — note approach from Ni"
+    },
+    {
+      "title": "Raga Yaman",
+      "artist": "Pandit Bhimsen Joshi",
+      "notes": "Powerful Ga-centric vadi"
+    }
+  ]
+}

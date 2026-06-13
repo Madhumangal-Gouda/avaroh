@@ -1,0 +1,64 @@
+{
+  "id": "ch-093",
+  "partId": "part-10",
+  "number": 93,
+  "type": "reference",
+  "title": "Tanpura",
+  "duration": "22 min",
+  "icon": "🎵",
+  "tags": [
+    "instrument",
+    "tanpura"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Tanpura** — drone instrument anchoring Sa and Pa for vocal/instrumental riyaz."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Tuning:** Pa–Sa–Sa–Sā (5-string) or Ma/Sa variants.\n\n**Jivari:** Buzzing bridge resonance — the soul of the drone.\n\n> **Studio:** Tanpura tab — set your Sa pitch and practice."
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "content": "**Exercises:**\n• Calibrate Sa in Studio before every session\n• Listen to jawari quality — steady not wavering"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Tanpura provides:",
+      "options": [
+        "Shruti drone",
+        "Tabla rhythm",
+        "Lyrics",
+        "Harmony chords"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

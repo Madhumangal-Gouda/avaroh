@@ -1,0 +1,132 @@
+{
+  "id": "ch-047",
+  "partId": "part-05",
+  "number": 47,
+  "type": "raga",
+  "title": "Raga Hamsadhwani",
+  "duration": "28 min",
+  "icon": "🦢",
+  "tags": [
+    "raga",
+    "hamsadhwani",
+    "kalyan"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Hamsadhwani** — Thaat **Kalyan** · Audav–Audav\n\nHamsadhwani is auspicious — often opens concerts. Carnatic-origin raga adopted in Hindustani. Pentatonic, all shuddha.\n\n**Thaat chapter:** Part IV Ch 20 (Kalyan)\n\n{{illustration:raga-card:Hamsadhwani}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** All shuddha (Ma and Dha omitted)\n\n**Aroha:**\n~~S R G P N Ṡ~~\n\n**Avaroha:**\n~~Ṡ N P G R S~~\n\n**Pakad:**\n~~G P N — P G R S~~\n\n**Vadi:** Ga · **Samvadi:** Ni"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Any time / concerts\n**Season:** All seasons\n**Rasa / mood:** Shanta, Veera — auspicious brightness\n\n**Chalan (movement rules):**\nBright, auspicious. G P N leap. No Ma or Dha. Often sung at concert start."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~G P N Ṡ — bright ascent~~\n• ~~N P G R S — descent~~\n• ~~R G P N — pakad~~\n\n**Sargam line:**\n~~S R G P N Ṡ | Ṡ N P G R S~~"
+    },
+    {
+      "id": "bandish",
+      "title": "Bandish",
+      "content": "**Taal:** Teentaal\n\n**Sthayi:**\n~~G P N Ṡ — N P G R S~~\n\n**Antara:**\n~~Ṡ N P G — R S~~\n\n> Study slowly with tanpura before adding tabla. Landing on Sam is part of the bandish discipline."
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Bright sapaat taans — auspicious energy.\n\n**Raga-specific alankars:**\n• ~~R G P | G P N | P N Ṡ — Hamsadhwani cells~~\n\n**Studio:** Set tanpura Sa — Shuddha pentatonic — G P N; auspicious brightness."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Using Ma or Dha\n• Heavy treatment\n• Confusing with Bhoopali (different omitted notes)\n\n**Practice routine:**\n• 10 min: pentatonic sargam\n• 5 min: G P N leap\n• Use as riyaz warm-up raga"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Hamsadhwani** — Pandit Jasraj · Auspicious opening\n• **Raga Hamsadhwani** — M.S. Subbulakshmi · Carnatic–Hindustani bridge\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Hamsadhwani belongs to thaat:",
+      "options": [
+        "Kalyan",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Hamsadhwani vadi is:",
+      "options": [
+        "Ga",
+        "Ni",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Hamsadhwani pakad includes:",
+      "options": [
+        "G P N",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Hamsadhwani omits:",
+      "options": [
+        "Re and Ga",
+        "Ma and Dha",
+        "Pa and Ni",
+        "Sa and Ni"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Hamsadhwani",
+    "thaat": "Kalyan",
+    "time": "Any time / concerts",
+    "mood": "Shanta, Veera — auspicious brightness",
+    "season": "All seasons",
+    "aroha": "S R G P N Ṡ",
+    "avaroha": "Ṡ N P G R S",
+    "pakad": "G P N — P G R S",
+    "vadi": "Ga",
+    "samvadi": "Ni"
+  },
+  "listening": [
+    {
+      "title": "Raga Hamsadhwani",
+      "artist": "Pandit Jasraj",
+      "notes": "Auspicious opening"
+    },
+    {
+      "title": "Raga Hamsadhwani",
+      "artist": "M.S. Subbulakshmi",
+      "notes": "Carnatic–Hindustani bridge"
+    }
+  ]
+}

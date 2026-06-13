@@ -1,0 +1,55 @@
+{
+  "id": "ch-137",
+  "partId": "part-06",
+  "number": 137,
+  "legacyLessonId": 20,
+  "type": "lesson",
+  "title": "Teentaal — The 16-Beat Cycle",
+  "duration": "30 min",
+  "icon": "🥁",
+  "tags": [
+    "legacy",
+    "tala"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Teentaal** (तीन ताल) is the most common and important Tala in Hindustani Classical music. Every serious student must internalize it completely.\n\n**Structure: 16 beats in 4 vibhags (groups) of 4**\n\nBeat:   1  2  3  4  |  5  6  7  8  |  9  10  11  12  |  13  14  15  16\nTali:   ✋          |  ✋           |  👋             |  ✋\n\n• Vibhag 1 (beats 1–4): Tali (clap) — starts at Sam (beat 1)\n• Vibhag 2 (beats 5–8): Tali (clap) at beat 5\n• Vibhag 3 (beats 9–12): KHALI (wave) at beat 9 — empty/lighter\n• Vibhag 4 (beats 13–16): Tali (clap) at beat 13\n\n**Tabla Bols (syllables):**\n\nVibhag 1: **Dha Dhin Dhin Dha**\nVibhag 2: **Dha Dhin Dhin Dha**\nVibhag 3: **Dha Tin Tin Ta** (notice: lighter, \"khali\" sound)\nVibhag 4: **Ta Dhin Dhin Dha**\n\n**Practice method:**\n1. Clap the pattern (clap/wave pattern above) counting 1–16\n2. Add the bols with your mouth while clapping\n3. Count in Vilambit (very slow) first\n4. Only then add singing on top\n\n**The 16 beats feel like:** ONE(sam) 2 3 4 | FIVE 6 7 8 | nine(khali) 10 11 12 | THIRTEEN 14 15 16 | back to ONE"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Teentaal has how many beats?",
+      "options": [
+        "8",
+        "12",
+        "16",
+        "14"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "In Teentaal, the Khali (empty) vibhag starts at beat:",
+      "options": [
+        "5",
+        "8",
+        "9",
+        "13"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "The tabla bols for the Khali vibhag of Teentaal are:",
+      "options": [
+        "Dha Dhin Dhin Dha",
+        "Dha Tin Tin Ta",
+        "Ta Dhin Dhin Dha",
+        "Ka Te Dha Ge"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

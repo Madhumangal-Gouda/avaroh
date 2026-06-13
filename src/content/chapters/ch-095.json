@@ -1,0 +1,64 @@
+{
+  "id": "ch-095",
+  "partId": "part-10",
+  "number": 95,
+  "type": "reference",
+  "title": "Harmonium",
+  "duration": "22 min",
+  "icon": "🎹",
+  "tags": [
+    "instrument",
+    "harmonium"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Harmonium** — reed keyboard used for sargam reference and accompaniment."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "{{illustration:harmonium}}\n\n**For vocalists:** Learn sargam on harmonium for pitch clarity — not a substitute for ear training."
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "content": "**Exercises:**\n• Match harmonium Sa to tanpura Sa"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Harmonium helps with:",
+      "options": [
+        "Sargam pitch reference",
+        "Tabla solos",
+        "Drone replacement only",
+        "Film mixing"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

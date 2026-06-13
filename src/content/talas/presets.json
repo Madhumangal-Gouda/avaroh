@@ -1,0 +1,1249 @@
+{
+  "version": 1,
+  "note": "Clap/wave patterns follow Bhatkhande tradition. BPM is matra rate, not Western bar tempo.",
+  "presets": [
+    {
+      "id": "teentaal",
+      "name": "Teentaal",
+      "chapterId": "ch-059",
+      "matras": 16,
+      "vibhagSizes": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "clapGuide": "Clap: 1, 5, 13 · Wave (khali): 9",
+      "bolLines": [
+        "Dha Dhin Dhin Dha",
+        "Dha Dhin Dhin Dha",
+        "Dha Tin Tin Ta",
+        "Ta Dhin Dhin Dha"
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "type": "clap",
+          "vibhag": 1,
+          "bol": "Dha",
+          "label": "Sam"
+        },
+        {
+          "beat": 2,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 3,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 4,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Dha"
+        },
+        {
+          "beat": 5,
+          "type": "clap",
+          "vibhag": 2,
+          "bol": "Dha",
+          "label": "Tali"
+        },
+        {
+          "beat": 6,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 7,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 8,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Dha"
+        },
+        {
+          "beat": 9,
+          "type": "khali",
+          "vibhag": 3,
+          "bol": "Dha",
+          "label": "Khali"
+        },
+        {
+          "beat": 10,
+          "type": "count",
+          "vibhag": 3,
+          "bol": "Tin"
+        },
+        {
+          "beat": 11,
+          "type": "count",
+          "vibhag": 3,
+          "bol": "Tin"
+        },
+        {
+          "beat": 12,
+          "type": "count",
+          "vibhag": 3,
+          "bol": "Ta"
+        },
+        {
+          "beat": 13,
+          "type": "clap",
+          "vibhag": 4,
+          "bol": "Ta",
+          "label": "Tali"
+        },
+        {
+          "beat": 14,
+          "type": "count",
+          "vibhag": 4,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 15,
+          "type": "count",
+          "vibhag": 4,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 16,
+          "type": "count",
+          "vibhag": 4,
+          "bol": "Dha"
+        }
+      ],
+      "usage": "Default tala for khayal drut, tarana, and most bandish practice. Every student must internalize it.",
+      "genre": "Khayal (drut), tarana, instrumental",
+      "hasAudio": true,
+      "defaultBpm": {
+        "vilambit": 45,
+        "madhya": 70,
+        "drut": 100
+      }
+    },
+    {
+      "id": "ektaal",
+      "name": "Ektaal",
+      "chapterId": "ch-060",
+      "matras": 12,
+      "vibhagSizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "clapGuide": "Clap: 1, 3, 9, 11 · Wave: 5, 7",
+      "bolLines": [
+        "Tin Tin",
+        "Na Dhin",
+        "Dhin Na",
+        "Tin Tin",
+        "Na Dhin",
+        "Dhin Na"
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "type": "clap",
+          "vibhag": 1,
+          "bol": "Tin",
+          "label": "Sam"
+        },
+        {
+          "beat": 2,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Tin"
+        },
+        {
+          "beat": 3,
+          "type": "clap",
+          "vibhag": 2,
+          "bol": "Na",
+          "label": "Tali"
+        },
+        {
+          "beat": 4,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 5,
+          "type": "khali",
+          "vibhag": 3,
+          "bol": "Dhin",
+          "label": "Khali"
+        },
+        {
+          "beat": 6,
+          "type": "count",
+          "vibhag": 3,
+          "bol": "Na"
+        },
+        {
+          "beat": 7,
+          "type": "khali",
+          "vibhag": 4,
+          "bol": "Tin",
+          "label": "Khali"
+        },
+        {
+          "beat": 8,
+          "type": "count",
+          "vibhag": 4,
+          "bol": "Tin"
+        },
+        {
+          "beat": 9,
+          "type": "clap",
+          "vibhag": 5,
+          "bol": "Na",
+          "label": "Tali"
+        },
+        {
+          "beat": 10,
+          "type": "count",
+          "vibhag": 5,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 11,
+          "type": "clap",
+          "vibhag": 6,
+          "bol": "Dhin",
+          "label": "Tali"
+        },
+        {
+          "beat": 12,
+          "type": "count",
+          "vibhag": 6,
+          "bol": "Na"
+        }
+      ],
+      "usage": "Primary tala for vilambit khayal — slow compositions with space for alap ang in bandish.",
+      "genre": "Vilambit khayal",
+      "hasAudio": true,
+      "defaultBpm": {
+        "vilambit": 35,
+        "madhya": 55,
+        "drut": 80
+      }
+    },
+    {
+      "id": "jhaptal",
+      "name": "Jhaptal",
+      "chapterId": "ch-061",
+      "matras": 10,
+      "vibhagSizes": [
+        2,
+        3,
+        2,
+        3
+      ],
+      "clapGuide": "Clap: 1, 6 · Wave: 8",
+      "bolLines": [
+        "Dhi Na",
+        "Dhi Dhi Na",
+        "Ti Na",
+        "Dhi Dhi Na"
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "type": "clap",
+          "vibhag": 1,
+          "bol": "Dhi",
+          "label": "Sam"
+        },
+        {
+          "beat": 2,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Na"
+        },
+        {
+          "beat": 3,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Dhi"
+        },
+        {
+          "beat": 4,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Dhi"
+        },
+        {
+          "beat": 5,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Na"
+        },
+        {
+          "beat": 6,
+          "type": "clap",
+          "vibhag": 3,
+          "bol": "Ti",
+          "label": "Tali"
+        },
+        {
+          "beat": 7,
+          "type": "count",
+          "vibhag": 3,
+          "bol": "Na"
+        },
+        {
+          "beat": 8,
+          "type": "khali",
+          "vibhag": 4,
+          "bol": "Dhi",
+          "label": "Khali"
+        },
+        {
+          "beat": 9,
+          "type": "count",
+          "vibhag": 4,
+          "bol": "Dhi"
+        },
+        {
+          "beat": 10,
+          "type": "count",
+          "vibhag": 4,
+          "bol": "Na"
+        }
+      ],
+      "usage": "Medium-tempo khayal and instrumental compositions — asymmetrical 2+3+2+3 feel.",
+      "genre": "Khayal (madhya), instrumental",
+      "hasAudio": true,
+      "defaultBpm": {
+        "vilambit": 50,
+        "madhya": 75,
+        "drut": 105
+      }
+    },
+    {
+      "id": "rupak",
+      "name": "Rupak",
+      "chapterId": "ch-062",
+      "matras": 7,
+      "vibhagSizes": [
+        3,
+        2,
+        2
+      ],
+      "clapGuide": "Wave on 1 (Sam is khali) · Clap: 4, 6",
+      "bolLines": [
+        "Tin Tin Na",
+        "Dhin Na",
+        "Dhin Na"
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "type": "khali",
+          "vibhag": 1,
+          "bol": "Tin",
+          "label": "Sam"
+        },
+        {
+          "beat": 2,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Tin"
+        },
+        {
+          "beat": 3,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Na"
+        },
+        {
+          "beat": 4,
+          "type": "clap",
+          "vibhag": 2,
+          "bol": "Dhin",
+          "label": "Tali"
+        },
+        {
+          "beat": 5,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Na"
+        },
+        {
+          "beat": 6,
+          "type": "clap",
+          "vibhag": 3,
+          "bol": "Dhin",
+          "label": "Tali"
+        },
+        {
+          "beat": 7,
+          "type": "count",
+          "vibhag": 3,
+          "bol": "Na"
+        }
+      ],
+      "usage": "Unique tala where Sam is khali — floating, asymmetrical 3+2+2. Bandishes and taranas.",
+      "genre": "Khayal, tarana, light classical",
+      "hasAudio": true,
+      "defaultBpm": {
+        "vilambit": 55,
+        "madhya": 80,
+        "drut": 110
+      }
+    },
+    {
+      "id": "dadra",
+      "name": "Dadra",
+      "chapterId": "ch-063",
+      "matras": 6,
+      "vibhagSizes": [
+        3,
+        3
+      ],
+      "clapGuide": "Clap: 1 (Sam) · Wave: 4 (khali)",
+      "bolLines": [
+        "Dha Dhin Na",
+        "Dha Tu Na"
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "type": "clap",
+          "vibhag": 1,
+          "bol": "Dha",
+          "label": "Sam"
+        },
+        {
+          "beat": 2,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 3,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Na"
+        },
+        {
+          "beat": 4,
+          "type": "khali",
+          "vibhag": 2,
+          "bol": "Dha",
+          "label": "Khali"
+        },
+        {
+          "beat": 5,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Tu"
+        },
+        {
+          "beat": 6,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Na"
+        }
+      ],
+      "usage": "Six-beat light classical tala — thumri, dadra, folk-tinged semi-classical.",
+      "genre": "Thumri, dadra, light classical",
+      "hasAudio": true,
+      "defaultBpm": {
+        "vilambit": 60,
+        "madhya": 85,
+        "drut": 115
+      }
+    },
+    {
+      "id": "keherwa",
+      "name": "Keherwa",
+      "chapterId": "ch-064",
+      "matras": 8,
+      "vibhagSizes": [
+        4,
+        4
+      ],
+      "clapGuide": "Clap: 1 (Sam) · Wave: 5 (khali)",
+      "bolLines": [
+        "Dha Ge Na Ti",
+        "Na Ka Dhi Na"
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "type": "clap",
+          "vibhag": 1,
+          "bol": "Dha",
+          "label": "Sam"
+        },
+        {
+          "beat": 2,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Ge"
+        },
+        {
+          "beat": 3,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Na"
+        },
+        {
+          "beat": 4,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Ti"
+        },
+        {
+          "beat": 5,
+          "type": "khali",
+          "vibhag": 2,
+          "bol": "Na",
+          "label": "Khali"
+        },
+        {
+          "beat": 6,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Ka"
+        },
+        {
+          "beat": 7,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Dhi"
+        },
+        {
+          "beat": 8,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Na"
+        }
+      ],
+      "usage": "Most common light tala — bhajans, thumri, film songs in classical style.",
+      "genre": "Bhajan, thumri, light classical",
+      "hasAudio": true,
+      "defaultBpm": {
+        "vilambit": 65,
+        "madhya": 90,
+        "drut": 120
+      }
+    },
+    {
+      "id": "dhamar",
+      "name": "Dhamar",
+      "chapterId": "ch-065",
+      "matras": 14,
+      "vibhagSizes": [
+        5,
+        2,
+        3,
+        4
+      ],
+      "clapGuide": "Clap: 1, 6, 13 · Wave: 11",
+      "bolLines": [
+        "Ka Dhi Ta Dhi Ta",
+        "Dhi Ta",
+        "Dhi Ta Dhi Ta",
+        "Dhi Ta Dhi Ta Dhi Ta"
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "type": "clap",
+          "vibhag": 1,
+          "bol": "Ka",
+          "label": "Sam"
+        },
+        {
+          "beat": 2,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Dhi"
+        },
+        {
+          "beat": 3,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Ta"
+        },
+        {
+          "beat": 4,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Dhi"
+        },
+        {
+          "beat": 5,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Ta"
+        },
+        {
+          "beat": 6,
+          "type": "clap",
+          "vibhag": 2,
+          "bol": "Dhi",
+          "label": "Tali"
+        },
+        {
+          "beat": 7,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Ta"
+        },
+        {
+          "beat": 8,
+          "type": "count",
+          "vibhag": 3,
+          "bol": "Dhi"
+        },
+        {
+          "beat": 9,
+          "type": "count",
+          "vibhag": 3,
+          "bol": "Ta"
+        },
+        {
+          "beat": 10,
+          "type": "count",
+          "vibhag": 3,
+          "bol": "Dhi"
+        },
+        {
+          "beat": 11,
+          "type": "khali",
+          "vibhag": 4,
+          "bol": "Ta",
+          "label": "Khali"
+        },
+        {
+          "beat": 12,
+          "type": "count",
+          "vibhag": 4,
+          "bol": "Dhi"
+        },
+        {
+          "beat": 13,
+          "type": "clap",
+          "vibhag": 4,
+          "bol": "Ta",
+          "label": "Tali"
+        },
+        {
+          "beat": 14,
+          "type": "count",
+          "vibhag": 4,
+          "bol": "Dhi"
+        }
+      ],
+      "usage": "Dhrupad and dhamar compositions — Holi festival association, majestic 14-beat cycle.",
+      "genre": "Dhrupad, dhamar",
+      "hasAudio": false,
+      "defaultBpm": {
+        "vilambit": 50,
+        "madhya": 70,
+        "drut": 95
+      }
+    },
+    {
+      "id": "tilwada",
+      "name": "Tilwada",
+      "chapterId": "ch-066",
+      "matras": 16,
+      "vibhagSizes": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "clapGuide": "Clap: 1, 5, 13 · Wave: 9 (same as Teentaal)",
+      "bolLines": [
+        "Dha Dhin Dhin Dha",
+        "Dha Dhin Dhin Dha",
+        "Dha Tin Tin Ta",
+        "Ta Dhin Dhin Dha"
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "type": "clap",
+          "vibhag": 1,
+          "bol": "Dha",
+          "label": "Sam"
+        },
+        {
+          "beat": 2,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 3,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 4,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Dha"
+        },
+        {
+          "beat": 5,
+          "type": "clap",
+          "vibhag": 2,
+          "bol": "Dha",
+          "label": "Tali"
+        },
+        {
+          "beat": 6,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 7,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 8,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Dha"
+        },
+        {
+          "beat": 9,
+          "type": "khali",
+          "vibhag": 3,
+          "bol": "Dha",
+          "label": "Khali"
+        },
+        {
+          "beat": 10,
+          "type": "count",
+          "vibhag": 3,
+          "bol": "Tin"
+        },
+        {
+          "beat": 11,
+          "type": "count",
+          "vibhag": 3,
+          "bol": "Tin"
+        },
+        {
+          "beat": 12,
+          "type": "count",
+          "vibhag": 3,
+          "bol": "Ta"
+        },
+        {
+          "beat": 13,
+          "type": "clap",
+          "vibhag": 4,
+          "bol": "Ta",
+          "label": "Tali"
+        },
+        {
+          "beat": 14,
+          "type": "count",
+          "vibhag": 4,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 15,
+          "type": "count",
+          "vibhag": 4,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 16,
+          "type": "count",
+          "vibhag": 4,
+          "bol": "Dha"
+        }
+      ],
+      "usage": "Very slow khayal tala — even slower than Ektaal for vilambit bandish.",
+      "genre": "Vilambit khayal",
+      "hasAudio": false,
+      "defaultBpm": {
+        "vilambit": 30,
+        "madhya": 45,
+        "drut": 65
+      }
+    },
+    {
+      "id": "deepchandi",
+      "name": "Deepchandi",
+      "chapterId": "ch-067",
+      "matras": 14,
+      "vibhagSizes": [
+        3,
+        4,
+        3,
+        4
+      ],
+      "clapGuide": "Clap: 1, 8 · Wave: 4, 11",
+      "bolLines": [
+        "Dha Dhin Ta",
+        "Dha Dhin Dhin Ta",
+        "Dha Dhin Ta",
+        "Dha Dhin Dhin Ta"
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "type": "clap",
+          "vibhag": 1,
+          "bol": "Dha",
+          "label": "Sam"
+        },
+        {
+          "beat": 2,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 3,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Ta"
+        },
+        {
+          "beat": 4,
+          "type": "khali",
+          "vibhag": 2,
+          "bol": "Dha",
+          "label": "Khali"
+        },
+        {
+          "beat": 5,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 6,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 7,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Ta"
+        },
+        {
+          "beat": 8,
+          "type": "clap",
+          "vibhag": 3,
+          "bol": "Dha",
+          "label": "Tali"
+        },
+        {
+          "beat": 9,
+          "type": "count",
+          "vibhag": 3,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 10,
+          "type": "count",
+          "vibhag": 3,
+          "bol": "Ta"
+        },
+        {
+          "beat": 11,
+          "type": "khali",
+          "vibhag": 4,
+          "bol": "Dha",
+          "label": "Khali"
+        },
+        {
+          "beat": 12,
+          "type": "count",
+          "vibhag": 4,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 13,
+          "type": "count",
+          "vibhag": 4,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 14,
+          "type": "count",
+          "vibhag": 4,
+          "bol": "Ta"
+        }
+      ],
+      "usage": "Semi-classical and thumri — 14-beat variant related to dhamar family, softer feel.",
+      "genre": "Thumri, semi-classical",
+      "hasAudio": false,
+      "defaultBpm": {
+        "vilambit": 50,
+        "madhya": 72,
+        "drut": 98
+      }
+    },
+    {
+      "id": "chautal",
+      "name": "Chautal",
+      "chapterId": "ch-068",
+      "matras": 12,
+      "vibhagSizes": [
+        4,
+        4,
+        4
+      ],
+      "clapGuide": "Clap: 1, 5, 11 · Wave: 9",
+      "bolLines": [
+        "Dha Dha Dhin Dha",
+        "Dha Dha Dhin Dha",
+        "Dha Tin Tin Ta",
+        "Dha Dha Dhin Dha"
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "type": "clap",
+          "vibhag": 1,
+          "bol": "Dha",
+          "label": "Sam"
+        },
+        {
+          "beat": 2,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Dha"
+        },
+        {
+          "beat": 3,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 4,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Dha"
+        },
+        {
+          "beat": 5,
+          "type": "clap",
+          "vibhag": 2,
+          "bol": "Dha",
+          "label": "Tali"
+        },
+        {
+          "beat": 6,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Dha"
+        },
+        {
+          "beat": 7,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 8,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Dha"
+        },
+        {
+          "beat": 9,
+          "type": "khali",
+          "vibhag": 3,
+          "bol": "Dha",
+          "label": "Khali"
+        },
+        {
+          "beat": 10,
+          "type": "count",
+          "vibhag": 3,
+          "bol": "Tin"
+        },
+        {
+          "beat": 11,
+          "type": "clap",
+          "vibhag": 3,
+          "bol": "Tin",
+          "label": "Tali"
+        },
+        {
+          "beat": 12,
+          "type": "count",
+          "vibhag": 3,
+          "bol": "Ta"
+        }
+      ],
+      "usage": "Dhrupad and pakhawaj repertoire — majestic 12-beat cycle.",
+      "genre": "Dhrupad, pakhawaj",
+      "hasAudio": false,
+      "defaultBpm": {
+        "vilambit": 45,
+        "madhya": 65,
+        "drut": 90
+      }
+    },
+    {
+      "id": "jhoomra",
+      "name": "Jhoomra",
+      "chapterId": "ch-069",
+      "matras": 14,
+      "vibhagSizes": [
+        3,
+        4,
+        3,
+        4
+      ],
+      "clapGuide": "Clap: 1, 8 · Wave: 4, 11",
+      "bolLines": [
+        "Dha Dhin Ta",
+        "Dha Dhin Dhin Ta",
+        "Dha Dhin Ta",
+        "Dha Dhin Dhin Ta"
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "type": "clap",
+          "vibhag": 1,
+          "bol": "Dha",
+          "label": "Sam"
+        },
+        {
+          "beat": 2,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 3,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Ta"
+        },
+        {
+          "beat": 4,
+          "type": "khali",
+          "vibhag": 2,
+          "bol": "Dha",
+          "label": "Khali"
+        },
+        {
+          "beat": 5,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 6,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 7,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Ta"
+        },
+        {
+          "beat": 8,
+          "type": "clap",
+          "vibhag": 3,
+          "bol": "Dha",
+          "label": "Tali"
+        },
+        {
+          "beat": 9,
+          "type": "count",
+          "vibhag": 3,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 10,
+          "type": "count",
+          "vibhag": 3,
+          "bol": "Ta"
+        },
+        {
+          "beat": 11,
+          "type": "khali",
+          "vibhag": 4,
+          "bol": "Dha",
+          "label": "Khali"
+        },
+        {
+          "beat": 12,
+          "type": "count",
+          "vibhag": 4,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 13,
+          "type": "count",
+          "vibhag": 4,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 14,
+          "type": "count",
+          "vibhag": 4,
+          "bol": "Ta"
+        }
+      ],
+      "usage": "Slow khayal and dhrupad-related compositions — 14 beats with Jhoomra ang.",
+      "genre": "Vilambit khayal, dhrupad-related",
+      "hasAudio": false,
+      "defaultBpm": {
+        "vilambit": 38,
+        "madhya": 58,
+        "drut": 82
+      }
+    },
+    {
+      "id": "ada-chautal",
+      "name": "Ada Chautal",
+      "chapterId": "ch-070",
+      "matras": 14,
+      "vibhagSizes": [
+        3,
+        4,
+        3,
+        4
+      ],
+      "clapGuide": "Clap: 1, 8 · Wave: 4, 11",
+      "bolLines": [
+        "Dha Dhin Ta",
+        "Dha Dhin Dhin Ta",
+        "Dha Dhin Ta",
+        "Dha Dhin Dhin Ta"
+      ],
+      "beats": [
+        {
+          "beat": 1,
+          "type": "clap",
+          "vibhag": 1,
+          "bol": "Dha",
+          "label": "Sam"
+        },
+        {
+          "beat": 2,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 3,
+          "type": "count",
+          "vibhag": 1,
+          "bol": "Ta"
+        },
+        {
+          "beat": 4,
+          "type": "khali",
+          "vibhag": 2,
+          "bol": "Dha",
+          "label": "Khali"
+        },
+        {
+          "beat": 5,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 6,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 7,
+          "type": "count",
+          "vibhag": 2,
+          "bol": "Ta"
+        },
+        {
+          "beat": 8,
+          "type": "clap",
+          "vibhag": 3,
+          "bol": "Dha",
+          "label": "Tali"
+        },
+        {
+          "beat": 9,
+          "type": "count",
+          "vibhag": 3,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 10,
+          "type": "count",
+          "vibhag": 3,
+          "bol": "Ta"
+        },
+        {
+          "beat": 11,
+          "type": "khali",
+          "vibhag": 4,
+          "bol": "Dha",
+          "label": "Khali"
+        },
+        {
+          "beat": 12,
+          "type": "count",
+          "vibhag": 4,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 13,
+          "type": "count",
+          "vibhag": 4,
+          "bol": "Dhin"
+        },
+        {
+          "beat": 14,
+          "type": "count",
+          "vibhag": 4,
+          "bol": "Ta"
+        }
+      ],
+      "usage": "Variant of Chautal family — 14 matras for advanced dhrupad and rare bandish.",
+      "genre": "Dhrupad (advanced)",
+      "hasAudio": false,
+      "defaultBpm": {
+        "vilambit": 40,
+        "madhya": 60,
+        "drut": 85
+      }
+    }
+  ]
+}

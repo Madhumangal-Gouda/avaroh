@@ -1,0 +1,64 @@
+{
+  "id": "ch-120",
+  "partId": "part-13",
+  "number": 120,
+  "type": "assessment",
+  "title": "Weekly Schedules",
+  "duration": "22 min",
+  "icon": "📋",
+  "tags": [
+    "assessment",
+    "schedule"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Weekly structure** — balance shruti, tala, raga, and review."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Beginner week:** Mon–Fri 20 min · Sat review · Sun shravan.\n\n**Intermediate:** Add second short PM session.\n\n> See Riyaz tab schedule templates."
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "content": "**Exercises:**\n• Write your weekly schedule on paper\n• Follow SCHEDULE_TEMPLATES in app"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Weekly schedule should include:",
+      "options": [
+        "Rest and review days",
+        "Only speed",
+        "No shruti",
+        "Skip tala"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

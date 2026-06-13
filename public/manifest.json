@@ -1,7 +1,15 @@
 {
-  "name": "Sangeet Guru",
-  "short_name": "SangeetGuru",
-  "description": "Hindustani vocal learning — local, offline-first",
+  "name": "SwarSargam",
+  "short_name": "SwarSargam",
+  "description": "Learn swar and sargam at home — local, offline-first",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0c0a09",

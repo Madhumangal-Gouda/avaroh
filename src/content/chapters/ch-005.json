@@ -1,0 +1,42 @@
+{
+  "id": "ch-005",
+  "partId": "part-01",
+  "number": 5,
+  "type": "lesson",
+  "title": "Swar — The Twelve Notes",
+  "duration": "25 min",
+  "icon": "🎼",
+  "tags": ["swara", "saptak"],
+  "sections": [
+    {
+      "id": "shuddha",
+      "title": "Seven Shuddha Swaras",
+      "content": "The foundation of all Indian Classical music are the **7 Shuddha (pure) swaras**:\n\n**Sa Re Ga Ma Pa Dha Ni** — and back to Sa (higher octave)\n\nFull names:\n• **Sa** — Shadja (षड्ज) — \"born of six\"\n• **Re** — Rishabha (ऋषभ)\n• **Ga** — Gandhara (गान्धार)\n• **Ma** — Madhyama (मध्यम)\n• **Pa** — Panchama (पञ्चम)\n• **Dha** — Dhaivata (धैवत)\n• **Ni** — Nishada (निषाद)\n\n**Critical rules:**\n• **Sa and Pa are ACHAL (fixed)** — never komal or tivra\n• Re, Ga, Ma, Dha, Ni are **Vikrit** — can be altered\n\n**Three Saptaks (octaves):**\n• **Mandra** — lower register (dot below)\n• **Madhya** — middle register\n• **Taar** — upper register (dot above)"
+    },
+    {
+      "id": "vikrit",
+      "title": "Komal & Tivra — All 12 Notes",
+      "content": "**Komal (flat) — 4 swaras:** Komal Re, Ga, Dha, Ni\n\n**Tivra (sharp) — 1 swara:** Tivra Ma only\n\n**Total: 12 swaras** — same count as Western semitones, but **not** equal temperament.\n\n{{illustration:swara-keyboard}}\n\n**Indian notation shorthand:**\n• UPPER CASE = Shuddha: S R G M P D N\n• lower case = Komal: r g d n\n• M̄ or M' = Tivra Ma\n\n**Singing tip:** Komal Ga sounds tender; shuddha Ga sounds bright. Train the *color*, not just the pitch."
+    },
+    {
+      "id": "instruments",
+      "title": "Instruments & Notation",
+      "content": "{{illustration:harmonium}}\n\nHarmonium helps you **hear** swara relationships during early sargam — it is a practice aid, not a concert instrument for khayal.\n\n{{illustration:staff-notation}}\n\n**Daily practice:** Sing sargam in madhya saptak slowly, then expand to mandra and taar."
+    },
+    {
+      "id": "compare",
+      "title": "Western Comparison",
+      "content": "| Indian | Western (approx) | Type |\n|--------|------------------|------|\n| Sa | Tonic (C if Sa=C) | Fixed |\n| Re | 2nd | Shuddha/Komal |\n| Ga | 3rd | Shuddha/Komal |\n| Ma | 4th | Shuddha/Tivra |\n| Pa | 5th | Fixed |\n| Dha | 6th | Shuddha/Komal |\n| Ni | 7th | Shuddha/Komal |\n\n> **Important:** The table is approximate. Indian intervals are shruti-based — do not force piano tuning."
+    }
+  ],
+  "quiz": [
+    { "q": "Which swaras are 'Achal' (fixed)?", "options": ["Sa and Ma", "Re and Ni", "Sa and Pa", "Ga and Dha"], "correct": 2 },
+    { "q": "How many shuddha swaras are there?", "options": ["5", "7", "12", "22"], "correct": 1 },
+    { "q": "How many komal swaras are there?", "options": ["2", "3", "4", "5"], "correct": 2 },
+    { "q": "The only tivra swara is:", "options": ["Tivra Re", "Tivra Ga", "Tivra Ma", "Tivra Dha"], "correct": 2 },
+    { "q": "'Taar Saptak' refers to:", "options": ["Lower register", "Middle register", "Upper register", "A type of Raga"], "correct": 2 },
+    { "q": "Lower case letters (r, g, d, n) in notation mean:", "options": ["Tivra swaras", "Komal swaras", "Shuddha swaras", "Achal swaras"], "correct": 1 }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

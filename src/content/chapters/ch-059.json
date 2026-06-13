@@ -1,0 +1,99 @@
+{
+  "id": "ch-059",
+  "partId": "part-06",
+  "number": 59,
+  "type": "tala",
+  "title": "Tala Teentaal",
+  "duration": "25 min",
+  "icon": "🥁",
+  "tags": [
+    "tala",
+    "teentaal"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Tala Teentaal** (ताल Teentaal) — **16 matras**\n\nDefault tala for khayal drut, tarana, and most bandish practice. Every student must internalize it.\n\n**Genre:** Khayal (drut), tarana, instrumental\n**Laya:** Vilambit to drut — most common at madhya and drut\n\n> Part II Ch 9 introduced tala concepts. This chapter goes deep on one cycle."
+    },
+    {
+      "id": "structure",
+      "title": "Structure & Vibhags",
+      "content": "**Matras:** 16\n**Vibhags:** Vibhag 1: 4 matras · Vibhag 2: 4 matras · Vibhag 3: 4 matras · Vibhag 4: 4 matras\n\n**Hand gestures:** Clap: 1, 5, 13 · Wave (khali): 9\n\n**Sam** is beat 1 — the point of resolution. Singer and tabla must arrive together at Sam.\n\n{{illustration:tala-beats:teentaal}}"
+    },
+    {
+      "id": "bols",
+      "title": "Tabla Bols",
+      "content": "**Bols by vibhag:**\n• ~~Dha Dhin Dhin Dha~~\n• ~~Dha Dhin Dhin Dha~~\n• ~~Dha Tin Tin Ta~~\n• ~~Ta Dhin Dhin Dha~~\n\n**Practice:** Speak bols aloud while keeping tala with hands — one avartan at vilambit speed first."
+    },
+    {
+      "id": "counting",
+      "title": "Clapping & Counting",
+      "content": "**Clap: 1, 5, 13 · Wave (khali): 9**\n\n**Counting drill:**\n1. Count 1–16 repeatedly without clapping\n2. Add clap/wave on tali/khali beats only\n3. Add bols with mouth\n4. Only then sing on top\n\n**Common mistake:** Losing Sam after improvisation — always return to beat 1 with confidence."
+    },
+    {
+      "id": "player",
+      "title": "Tala Player",
+      "content": "**Interactive practice** — use the player below. Start at vilambit BPM, then madhya when stable.\n\n{{widget:tala-player:teentaal}}"
+    },
+    {
+      "id": "riyaz",
+      "title": "Daily Riyaz",
+      "content": "**Suggested routine:**\n• Clap 1–16 until automatic — no singing yet\n• Speak bols while clapping for one avartan\n• Hum Sa on Sam only for 5 cycles\n• Sing S R G M landing on Sam in Teentaal\n\n**Riyaz tab:** Part VI talas appear in your daily plan after Ch 59. Clap 5 min before sargam."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Teentaal has how many matras?",
+      "options": [
+        "16",
+        "8",
+        "16",
+        "12"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Teentaal khali vibhag starts at beat:",
+      "options": [
+        "5",
+        "8",
+        "9",
+        "13"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Sam is:",
+      "options": [
+        "Beat 1 — point of resolution",
+        "The last beat",
+        "Khali only",
+        "Optional"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Khali is marked by:",
+      "options": [
+        "Clap",
+        "Wave of hand",
+        "Foot stamp",
+        "Silence only"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before singing with tala you should:",
+      "options": [
+        "Skip counting",
+        "Internalize clap pattern first",
+        "Start at drut",
+        "Ignore Sam"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

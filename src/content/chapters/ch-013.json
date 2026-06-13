@@ -1,0 +1,36 @@
+{
+  "id": "ch-013",
+  "partId": "part-03",
+  "number": 13,
+  "type": "lesson",
+  "title": "Daily Riyaz — Discipline & Schedule",
+  "duration": "22 min",
+  "icon": "🏋️",
+  "tags": ["riyaz", "discipline"],
+  "sections": [
+    {
+      "id": "discipline",
+      "title": "Why Daily Riyaz",
+      "content": "**Riyaz** (रियाज़) is not optional extras — it is the path itself. Masters say: *Guru milne se pehle riyaz shuru karo* — begin practice before you find a teacher.\n\n**Discipline means:**\n• Same time each day when possible (traditionally dawn)\n• Same spot — minimal distractions, phone away\n• Same tanpura pitch (your Sa) — builds pitch memory\n• Stop before strain — quality over duration\n\n**What riyaz is NOT:** singing along to film songs, random scales without tanpura, or marathon sessions once a week.\n\n> **Your app plan:** Open the **Riyaz** tab — your steps are built from your profile (minutes, level, goal)."
+    },
+    {
+      "id": "schedule",
+      "title": "Sample Schedules",
+      "content": "**15 minutes (busy day):** Shruti (4) → Sargam (5) → Alankar (6)\n\n**20 minutes (default):** Shruti (4) → Sargam (6) → Alankar (6) → Shravan (4)\n\n**30 minutes:** Shruti (5) → Sargam (8) → Alankar (8) → Record review (4) → Shravan (5)\n\n**Beginner (months 1–6):** Morning · 15–20 min · shruti before everything else.\n\n**Intermediate (6–24 mo):** 30–45 min · one raga focus per month · weekly recording check.\n\n**Advanced (2+ yrs):** 60–90 min · vilambit + drut · regular feedback from guru or peer.\n\nSee also **Setting Up Your Practice Space** (supplementary lesson) for tanpura setup and room tips."
+    },
+    {
+      "id": "golden-rules",
+      "title": "Golden Rules",
+      "content": "**Golden rules every gharana agrees on:**\n• **Slow is correct.** Speed is earned after months of clarity.\n• **One hour daily beats five on weekends.**\n• **Never rush past shruti shuddhi** — first 20% of every session on Sa matching.\n• **Listen as much as you sing** — shravan is half of learning.\n• **Rest when hoarse** — no exceptions.\n\n**Common mistakes:**\n• Skipping tanpura to \"save time\"\n• Starting with taar saptak before mandra is stable\n• Comparing your month 1 to someone's year 10 on YouTube\n\n> **Try it:** Mark today complete on the Riyaz tab after your session — streak builds habit."
+    }
+  ],
+  "quiz": [
+    { "q": "Riyaz means:", "options": ["A raga name", "Daily disciplined practice", "Evening concert", "Tabla solo"], "correct": 1 },
+    { "q": "The first priority in every session should be:", "options": ["Fast taan", "Shruti matching with tanpura", "Film song warm-up", "Taar saptak only"], "correct": 1 },
+    { "q": "For habit building, which is better?", "options": ["5 hours on Sunday", "20 min every day", "Random practice", "Only when inspired"], "correct": 1 },
+    { "q": "When your voice is hoarse you should:", "options": ["Sing softly", "Rest completely", "Practice louder", "Drink ice water"], "correct": 1 },
+    { "q": "Your app Riyaz tab plan is based on:", "options": ["Random daily quiz", "Your profile minutes and level", "Only Part V ragas", "Teacher assignment only"], "correct": 1 }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

@@ -1,0 +1,127 @@
+{
+  "id": "ch-038",
+  "partId": "part-05",
+  "number": 38,
+  "type": "raga",
+  "title": "Raga Lalit",
+  "duration": "28 min",
+  "icon": "🌇",
+  "tags": [
+    "raga",
+    "lalit",
+    "poorvi"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Lalit** — Thaat **Poorvi** · Sampoorna–Sampoorna\n\nLalit is sung at the brahma muhurta — the sandhi between night and day. Often performed without Pa, creating unique tension.\n\n**Thaat chapter:** Part IV Ch 23 (Poorvi)\n\n{{illustration:raga-card:Lalit}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** Komal Re, tivra Ma, komal Dha; no Pa in performance\n\n**Aroha:**\n~~S r G M' d N Ṡ~~\n\n**Avaroha:**\n~~Ṡ N d M' G r S~~\n\n**Pakad:**\n~~r G M' — d N r S~~\n\n**Vadi:** Ma · **Samvadi:** Sa"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Dawn, 4–6 AM\n**Season:** All seasons\n**Rasa / mood:** Shanta — twilight mystery\n\n**Chalan (movement rules):**\nSandhi raga — neither fully night nor day. r G M' and d N r S define the colour. Extremely slow alap."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~r G M' — twilight opening~~\n• ~~d N r S — resolve without Pa~~\n• ~~M' d N Ṡ — sparse ascent~~\n\n**Sargam line:**\n~~S r G M' d N Ṡ | Ṡ N d M' G r S — no Pa~~"
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Rare in early training — master alap first.\n\n**Raga-specific alankars:**\n• ~~r G M' | M' d N | d N r S — no Pa cells~~\n\n**Studio:** Set tanpura Sa — Poorvi ang at dawn — no Pa; r, M', d colours."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Using Pa prominently\n• Singing at wrong time of day\n• Rushing sandhi alap\n\n**Practice routine:**\n• 15 min: dawn riyaz only\n• Poorvi thaat prep (Part IV Ch 23)\n• Meditative listening before singing"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Lalit** — Ustad Amir Khan · Sandhi alap\n• **Raga Lalit** — Pandit Kumar Gandharva · Dawn intensity\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Lalit belongs to thaat:",
+      "options": [
+        "Poorvi",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Lalit vadi is:",
+      "options": [
+        "Ma",
+        "Sa",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Lalit pakad includes:",
+      "options": [
+        "r G M'",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Lalit is often sung without:",
+      "options": [
+        "Sa",
+        "Pa",
+        "Ni",
+        "Ma"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Lalit",
+    "thaat": "Poorvi",
+    "time": "Dawn, 4–6 AM",
+    "mood": "Shanta — twilight mystery",
+    "season": "All seasons",
+    "aroha": "S r G M' d N Ṡ",
+    "avaroha": "Ṡ N d M' G r S",
+    "pakad": "r G M' — d N r S",
+    "vadi": "Ma",
+    "samvadi": "Sa"
+  },
+  "listening": [
+    {
+      "title": "Raga Lalit",
+      "artist": "Ustad Amir Khan",
+      "notes": "Sandhi alap"
+    },
+    {
+      "title": "Raga Lalit",
+      "artist": "Pandit Kumar Gandharva",
+      "notes": "Dawn intensity"
+    }
+  ]
+}

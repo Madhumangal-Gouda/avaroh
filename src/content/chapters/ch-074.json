@@ -1,0 +1,64 @@
+{
+  "id": "ch-074",
+  "partId": "part-07",
+  "number": 74,
+  "type": "lesson",
+  "title": "Kan Swar",
+  "duration": "22 min",
+  "icon": "·",
+  "tags": [
+    "ornament",
+    "kan"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Kan swar** (कण स्वर) is a grace note — a flick into the main swara from adjacent note."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Technique:** Yaman approaches Re and Ga from Ni below using kan. Very short, not a full meend."
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "content": "**Exercises:**\n• N→R kan in Yaman pakad\n• D→P kan in fast sargam\n\n{{widget:ornament-drill:kan}}"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Kan swar is:",
+      "options": [
+        "Grace note approach",
+        "Full octave jump",
+        "Tala sam",
+        "Meend only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

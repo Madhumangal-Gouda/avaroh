@@ -1,0 +1,55 @@
+{
+  "id": "ch-135",
+  "partId": "part-13",
+  "number": 135,
+  "legacyLessonId": 35,
+  "type": "lesson",
+  "title": "Home Performance — Putting It Together",
+  "duration": "20 min",
+  "icon": "🎭",
+  "tags": [
+    "assessment",
+    "legacy"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Your first home performance** — treat it seriously even if audience is only you and tanpura.\n\n**15-minute home concert structure:**\n1. **Alap** (3 min) — Raga you know best, no rhythm\n2. **Bandish** (5 min) — Sthayi + Antara in Teentaal\n3. **Improvisation** (4 min) — One slow taan, return to bandish\n4. **Recording** (3 min) — Record and listen same day\n\n**Before performing:** Warm up 5 min sargam. Never perform cold.\n\n**Mental approach:** You are not testing yourself — you are offering music. This is the Indian classical mindset.\n\n**Use the Recordings tab** to archive monthly performances and hear your growth."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Home concert should start with:",
+      "options": [
+        "Fast taan",
+        "Alap without rhythm",
+        "Tabla solo",
+        "Random song"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before performing you should:",
+      "options": [
+        "Sing cold",
+        "Warm up 5 min sargam",
+        "Eat ice cream",
+        "Skip tanpura"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Recording your performances helps:",
+      "options": [
+        "Nothing",
+        "Track growth over months",
+        "Replace lessons",
+        "Upload to cloud"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

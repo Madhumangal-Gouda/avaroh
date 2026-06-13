@@ -1,0 +1,64 @@
+{
+  "id": "ch-121",
+  "partId": "part-13",
+  "number": 121,
+  "type": "assessment",
+  "title": "Monthly Goals",
+  "duration": "22 min",
+  "icon": "🎯",
+  "tags": [
+    "assessment",
+    "goals"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Monthly goals** — one raga, one tala, one ornament per month for beginners."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Example:** Month 1 Yaman + Teentaal + Meend.\n\n{{widget:monthly-goals}}"
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "content": "**Exercises:**\n• Set one measurable goal this month\n• Review last day of month\n\n{{widget:monthly-goals}}"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Good monthly goals are:",
+      "options": [
+        "Specific and measurable",
+        "Vague wishes",
+        "50 ragas at once",
+        "No practice"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

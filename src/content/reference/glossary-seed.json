@@ -1,0 +1,1037 @@
+[
+  {
+    "term": "Aamad",
+    "devanagari": "आमद",
+    "definition": "Introductory passage in tarana or instrumental gat bringing the main theme."
+  },
+  {
+    "term": "Abhoga",
+    "devanagari": "अभोग",
+    "definition": "Concluding section of a dhrupad composition after the antara."
+  },
+  {
+    "term": "Achal Swara",
+    "devanagari": "अचल स्वर",
+    "definition": "Immovable or fixed note; Sa is always achal in Hindustani theory."
+  },
+  {
+    "term": "Adi",
+    "devanagari": "आदि",
+    "definition": "First or original; adi laya means the basic tempo of a composition."
+  },
+  {
+    "term": "Agra Gharana",
+    "devanagari": "आगरा घराना",
+    "definition": "Vocal gharana known for bold taans, nomtom alap, and dhrupad influence."
+  },
+  {
+    "term": "Alankar",
+    "devanagari": "अलंकार",
+    "definition": "Melodic exercise pattern for pitch and agility."
+  },
+  {
+    "term": "Alap",
+    "devanagari": "आलाप",
+    "definition": "Slow, rhythm-free improvisation introducing a raga."
+  },
+  {
+    "term": "Alpatva",
+    "devanagari": "अल्पत्व",
+    "definition": "Theory term for notes used sparingly in a raga."
+  },
+  {
+    "term": "Amsha",
+    "devanagari": "अंश",
+    "definition": "Component or division; stressed portion of a tala or composition."
+  },
+  {
+    "term": "Andolan",
+    "devanagari": "आंदोलन",
+    "definition": "Slow oscillation on a note without crossing adjacent swaras."
+  },
+  {
+    "term": "Ang",
+    "devanagari": "अंग",
+    "definition": "Limb or section; part of a composition such as sthayi or antara."
+  },
+  {
+    "term": "Antara",
+    "devanagari": "अंतरा",
+    "definition": "Second, higher section of a bandish contrasting with the sthayi."
+  },
+  {
+    "term": "Anuvadi",
+    "devanagari": "अनुवादी",
+    "definition": "Concordant or supporting note that blends harmoniously with the vadi."
+  },
+  {
+    "term": "Aroha",
+    "devanagari": "आरोह",
+    "definition": "Ascending scale of a raga."
+  },
+  {
+    "term": "Asawari",
+    "devanagari": "आसावरी",
+    "definition": "Morning raga of Thaat Asawari with komal Dha and Ni; mood of devotion."
+  },
+  {
+    "term": "Ati Drut",
+    "devanagari": "अति द्रुत",
+    "definition": "Very fast tempo, faster than drut laya."
+  },
+  {
+    "term": "Ati Vilambit",
+    "devanagari": "अति विलंबित",
+    "definition": "Extremely slow tempo used in bada khayal and dhrupad."
+  },
+  {
+    "term": "Audav",
+    "devanagari": "औडव",
+    "definition": "Pentatonic jati; raga using exactly five swaras in aroha and avaroha."
+  },
+  {
+    "term": "Avaroha",
+    "devanagari": "अवरोह",
+    "definition": "Descending scale of a raga."
+  },
+  {
+    "term": "Avartan",
+    "devanagari": "अवर्तन",
+    "definition": "One complete cycle of a tala from sam to sam."
+  },
+  {
+    "term": "Bada Khayal",
+    "devanagari": "बड़ा ख़्याल",
+    "definition": "Slow, expansive khayal composition in vilambit or ati vilambit laya."
+  },
+  {
+    "term": "Badhat",
+    "devanagari": "बढ़त",
+    "definition": "Gradual stepwise elaboration of a raga in alap or vilambit khayal."
+  },
+  {
+    "term": "Bageshri",
+    "devanagari": "बागेश्री",
+    "definition": "Night raga evoking viraha (longing); omits Pa in aroha and avaroha."
+  },
+  {
+    "term": "Bahutva",
+    "devanagari": "बहुत्व",
+    "definition": "Theory term for notes used frequently or with emphasis in a raga."
+  },
+  {
+    "term": "Bandish",
+    "devanagari": "बंदिश",
+    "definition": "Fixed composition in a raga with sthayi and antara."
+  },
+  {
+    "term": "Bansuri",
+    "devanagari": "बांसुरी",
+    "definition": "Bamboo transverse flute central to Hindustani melody."
+  },
+  {
+    "term": "Basant",
+    "devanagari": "बसंत",
+    "definition": "Spring raga associated with festival of Holi; bright, festive mood."
+  },
+  {
+    "term": "Bhairav",
+    "devanagari": "भैरव",
+    "definition": "Serious morning raga with komal Re and Dha; andolan on komal Re and Dha."
+  },
+  {
+    "term": "Bhairavi",
+    "devanagari": "भैरवी",
+    "definition": "All komal swaras; performed at conclusion of concerts."
+  },
+  {
+    "term": "Bhajan",
+    "devanagari": "भजन",
+    "definition": "Devotional song, often simpler than art-music khayal."
+  },
+  {
+    "term": "Bhava",
+    "devanagari": "भाव",
+    "definition": "Emotional expression and mood conveyed through performance."
+  },
+  {
+    "term": "Bhendi Bazaar Gharana",
+    "devanagari": "भेंडी बाज़ार घराना",
+    "definition": "Mumbai-based vocal gharana blending khayal with thumri elements."
+  },
+  {
+    "term": "Bhimpalasi",
+    "devanagari": "भीमपलासी",
+    "definition": "Afternoon raga using komal Ga and Ni; omitting Re and Dha in aroha."
+  },
+  {
+    "term": "Bhupali",
+    "devanagari": "भूपाली",
+    "definition": "Pentatonic evening raga (Shuddha Re, Ga, Dha, Ni); also called Raga Bhup."
+  },
+  {
+    "term": "Bol",
+    "devanagari": "बोल",
+    "definition": "Syllable of text in a composition or tabla stroke name."
+  },
+  {
+    "term": "Bol Bant",
+    "devanagari": "बोल बाँट",
+    "definition": "Rhythmic splitting and redistribution of bandish text across beats."
+  },
+  {
+    "term": "Bol Taan",
+    "devanagari": "बोल तान",
+    "definition": "Fast melodic run sung to the syllables of the bandish text."
+  },
+  {
+    "term": "Chakradar",
+    "devanagari": "चक्रदार",
+    "definition": "Tabla composition whose three repeats form a self-contained cycle."
+  },
+  {
+    "term": "Chalan",
+    "devanagari": "चालन",
+    "definition": "Characteristic melodic movement and behaviour defining a raga."
+  },
+  {
+    "term": "Chaturgun",
+    "devanagari": "चतुर्गुन",
+    "definition": "Quadruple tempo; four matras per beat in layakari."
+  },
+  {
+    "term": "Chautaal",
+    "devanagari": "चौताल",
+    "definition": "Twelve-beat tala (12 matras) common in dhrupad and pakhawaj."
+  },
+  {
+    "term": "Chhand",
+    "devanagari": "छन्द",
+    "definition": "Meter or rhythmic pattern underlying composition or poetry."
+  },
+  {
+    "term": "Chikari",
+    "devanagari": "चिकारी",
+    "definition": "High drone strings on sitar and sarod used for rhythmic emphasis."
+  },
+  {
+    "term": "Chota Khayal",
+    "devanagari": "छोटा ख़्याल",
+    "definition": "Shorter, faster khayal in madhya or drut laya following bada khayal."
+  },
+  {
+    "term": "Dadra",
+    "devanagari": "दादरा",
+    "definition": "Light classical form in six-beat dadra tala; romantic or playful mood."
+  },
+  {
+    "term": "Darbari Kanada",
+    "devanagari": "दरबारी कानड़ा",
+    "definition": "Deep night raga of Kanada ang; grave, meditative with andolan on komal Ga."
+  },
+  {
+    "term": "Deepchandi",
+    "devanagari": "दीपचंदी",
+    "definition": "Fourteen-beat tala (3+4+3+4) used in light classical and folk settings."
+  },
+  {
+    "term": "Desh",
+    "devanagari": "देश",
+    "definition": "Monsoon raga evoking rain and longing; uses Shuddha Ni."
+  },
+  {
+    "term": "Dhaivat",
+    "devanagari": "धैवत",
+    "definition": "Sixth swara (Dha); shuddha or komal depending on raga."
+  },
+  {
+    "term": "Dhamar",
+    "devanagari": "धमार",
+    "definition": "Vocal form in fourteen-beat dhamar tala associated with Holi and Krishna."
+  },
+  {
+    "term": "Dhrupad",
+    "devanagari": "ध्रुपद",
+    "definition": "Oldest surviving Hindustani vocal form; austere, meditative, with alap and bandish."
+  },
+  {
+    "term": "Digun",
+    "devanagari": "दुगुन",
+    "definition": "Alternate spelling of dugun; rhythmic pattern at twice the base speed."
+  },
+  {
+    "term": "Dilruba",
+    "devanagari": "दिलरुबा",
+    "definition": "Bow instrument with sitar-like frets and sarangi-like sound."
+  },
+  {
+    "term": "Dirgha",
+    "devanagari": "दीर्घ",
+    "definition": "Long-duration note held with sustained breath and meend."
+  },
+  {
+    "term": "Drut",
+    "devanagari": "द्रुत",
+    "definition": "Fast tempo in threefold laya classification."
+  },
+  {
+    "term": "Dugun",
+    "devanagari": "दुगुन",
+    "definition": "Double tempo; two matras per beat in layakari."
+  },
+  {
+    "term": "Ektaal",
+    "devanagari": "एकताल",
+    "definition": "Twelve-beat tala (2+2+2+2+2+2) used in khayal and instrumental music."
+  },
+  {
+    "term": "Esraj",
+    "devanagari": "एसराज",
+    "definition": "Bow instrument between sarangi and sitar in timbre."
+  },
+  {
+    "term": "Farmaishi",
+    "devanagari": "फ़रमाइश",
+    "definition": "Audience request for a specific raga or composition in concert."
+  },
+  {
+    "term": "Farukhabad Gharana",
+    "devanagari": "फ़रुखाबाद घराना",
+    "definition": "Tabla gharana known for balanced kayda-rela repertoire and clarity."
+  },
+  {
+    "term": "Gamak",
+    "devanagari": "गमक",
+    "definition": "Oscillating ornament between adjacent notes."
+  },
+  {
+    "term": "Ganda Bandhan",
+    "devanagari": "गंडा बंधन",
+    "definition": "Traditional thread-tying ceremony marking formal guru-shishya initiation."
+  },
+  {
+    "term": "Gandhar",
+    "devanagari": "गन्धार",
+    "definition": "Third swara (Ga); shuddha or komal depending on raga."
+  },
+  {
+    "term": "Gat",
+    "devanagari": "गत",
+    "definition": "Fixed instrumental composition in madhya or drut laya with tabla accompaniment."
+  },
+  {
+    "term": "Gayaki",
+    "devanagari": "गायकी",
+    "definition": "Style or manner of singing; vocal technique and aesthetic."
+  },
+  {
+    "term": "Gayan",
+    "devanagari": "गायन",
+    "definition": "Act of singing; vocal music as opposed to vadan (instrumental)."
+  },
+  {
+    "term": "Gharana",
+    "devanagari": "घराना",
+    "definition": "School or lineage of musical style."
+  },
+  {
+    "term": "Ghungroo",
+    "devanagari": "घुँघरू",
+    "definition": "Ankle bells worn in Kathak and used in rhythmic footwork."
+  },
+  {
+    "term": "Guru-Shishya",
+    "devanagari": "गुरु-शिष्य",
+    "definition": "Teacher-student oral tradition."
+  },
+  {
+    "term": "Gwalior Gharana",
+    "devanagari": "ग्वालियर घराना",
+    "definition": "Foundational khayal gharana emphasizing clear taan and bandish structure."
+  },
+  {
+    "term": "Hamsadhwani",
+    "devanagari": "हंसध्वनि",
+    "definition": "Pentatonic evening raga (Sa Re Ga Pa Ni); bright, auspicious mood."
+  },
+  {
+    "term": "Harmonium",
+    "devanagari": "हारमोनियम",
+    "definition": "Reed keyboard used for accompaniment and riyaz; pump-operated bellows."
+  },
+  {
+    "term": "Hatka",
+    "devanagari": "हटका",
+    "definition": "Sudden break or jerk in a taan for dramatic effect."
+  },
+  {
+    "term": "Hori",
+    "devanagari": "होरी",
+    "definition": "Seasonal light classical form sung during Holi festival."
+  },
+  {
+    "term": "Indore Gharana",
+    "devanagari": "इंदौर घराना",
+    "definition": "Vocal gharana known for bol-banav and expressive badhat."
+  },
+  {
+    "term": "Jaipur Gharana",
+    "devanagari": "जयपुर घराना",
+    "definition": "Jaipur-Atrauli gharana famed for complex layakari and rare ragas."
+  },
+  {
+    "term": "Jati",
+    "devanagari": "जाति",
+    "definition": "Number of notes in a raga: audav (5), shadav (6), or sampurna (7)."
+  },
+  {
+    "term": "Jaunpuri",
+    "devanagari": "जौनपुरी",
+    "definition": "Morning raga of Asawari thaat; gentle, devotional mood."
+  },
+  {
+    "term": "Jhala",
+    "devanagari": "झाला",
+    "definition": "Fast concluding section of instrumental alap with rhythmic strumming."
+  },
+  {
+    "term": "Jhaptaal",
+    "devanagari": "झप्ताल",
+    "definition": "Ten-beat tala (2+3+2+3) used in dhrupad and khayal."
+  },
+  {
+    "term": "Jhumra Tala",
+    "devanagari": "झुमरा ताल",
+    "definition": "Fourteen-beat tala (3+4+3+4) used in dhrupad."
+  },
+  {
+    "term": "Jog",
+    "devanagari": "जोग",
+    "definition": "Night raga blending Bhairav and Kafi ang; komal Gandhar with Shuddha Ni."
+  },
+  {
+    "term": "Kafi",
+    "devanagari": "काफ़ी",
+    "definition": "Thaat and raga with komal Ga and Ni; folk-influenced, romantic mood."
+  },
+  {
+    "term": "Kajri",
+    "devanagari": "कजरी",
+    "definition": "Monsoon folk-derived light form expressing separation and longing."
+  },
+  {
+    "term": "Kan",
+    "devanagari": "कण",
+    "definition": "Grace note; fleeting touch of a neighbouring swara before the main note."
+  },
+  {
+    "term": "Kan-Swar",
+    "devanagari": "कण-स्वर",
+    "definition": "Same as kan; micro-accent swara preceding the sustained note."
+  },
+  {
+    "term": "Kayda",
+    "devanagari": "कायदा",
+    "definition": "Main thematic tabla composition serving as foundation of solo."
+  },
+  {
+    "term": "Kedar",
+    "devanagari": "केदार",
+    "definition": "Night raga with teevra Ma; serious, devotional character."
+  },
+  {
+    "term": "Keherwa",
+    "devanagari": "कहरवा",
+    "definition": "Eight-beat tala (4+4) most common in light music and bhajans."
+  },
+  {
+    "term": "Khali",
+    "devanagari": "खाली",
+    "definition": "Open or empty beat in tala, marked by a wave of the hand."
+  },
+  {
+    "term": "Khamaj",
+    "devanagari": "खमाज",
+    "definition": "Thaat and raga with komal Ni; light, sensuous evening mood."
+  },
+  {
+    "term": "Khatka",
+    "devanagari": "खटका",
+    "definition": "Ornament with quick double-touch on a note."
+  },
+  {
+    "term": "Khayal",
+    "devanagari": "ख़्याल",
+    "definition": "Main Hindustani vocal form with improvisation."
+  },
+  {
+    "term": "Khayalnuma",
+    "devanagari": "ख़्यालनुमा",
+    "definition": "Instrumental performance styled after khayal gayaki."
+  },
+  {
+    "term": "Kirana Gharana",
+    "devanagari": "किराना घराना",
+    "definition": "Gharana emphasizing slow alap, swara-centric intonation, and sustained meend."
+  },
+  {
+    "term": "Komal",
+    "devanagari": "कोमल",
+    "definition": "Flat or soft variant of a swara (Re, Ga, Dha, Ni)."
+  },
+  {
+    "term": "Komal Gandhar",
+    "devanagari": "कोमल गन्धार",
+    "definition": "Flat third (komal Ga); defining swara in ragas like Malkauns and Bhairavi."
+  },
+  {
+    "term": "Komal Nishad",
+    "devanagari": "कोमल निषाद",
+    "definition": "Flat seventh (komal Ni); used in ragas such as Bhairavi and Marwa."
+  },
+  {
+    "term": "Komal Re",
+    "devanagari": "कोमल ऋषभ",
+    "definition": "Flat second (komal Re); central to Bhairav and Todi ragas."
+  },
+  {
+    "term": "Lalit",
+    "devanagari": "ललित",
+    "definition": "Dawn raga with both komal Re and komal Dha; no Pa."
+  },
+  {
+    "term": "Laya",
+    "devanagari": "लय",
+    "definition": "Tempo — vilambit, madhya, drut."
+  },
+  {
+    "term": "Layakari",
+    "devanagari": "लयकारी",
+    "definition": "Rhythmic play dividing beats into multiples or fractions."
+  },
+  {
+    "term": "Lucknow Gharana",
+    "devanagari": "लखनऊ घराना",
+    "definition": "Kathak and tabla gharana; also vocal tradition for thumri."
+  },
+  {
+    "term": "Madhya Laya",
+    "devanagari": "मध्य लय",
+    "definition": "Medium tempo between vilambit and drut."
+  },
+  {
+    "term": "Madhya Saptak",
+    "devanagari": "मध्य सप्तक",
+    "definition": "Middle octave; default register for most vocal performance."
+  },
+  {
+    "term": "Madhyam",
+    "devanagari": "मध्यम",
+    "definition": "Fourth swara (Ma); shuddha or teevra depending on raga."
+  },
+  {
+    "term": "Malhar",
+    "devanagari": "मल्हार",
+    "definition": "Family of monsoon ragas (Miyan, Ram, Gaud, etc.) invoking rain."
+  },
+  {
+    "term": "Malkauns",
+    "devanagari": "मालकौंस",
+    "definition": "Serious night pentatonic raga (Sa komal Ga Ma komal Dha Ni)."
+  },
+  {
+    "term": "Mandra Saptak",
+    "devanagari": "मन्द्र सप्तक",
+    "definition": "Lower octave below madhya saptak."
+  },
+  {
+    "term": "Manodharma",
+    "devanagari": "मनोधर्म",
+    "definition": "Creative improvisation according to raga rules and performer imagination."
+  },
+  {
+    "term": "Marwa",
+    "devanagari": "मारवा",
+    "definition": "Sunset raga with komal Re and komal Dha; tense, introspective mood."
+  },
+  {
+    "term": "Masitkhani Gat",
+    "devanagari": "मसीतखानी गत",
+    "definition": "Slow, lyrical instrumental gat attributed to Masit Khan."
+  },
+  {
+    "term": "Matra",
+    "devanagari": "मात्रा",
+    "definition": "Single beat unit or count within a tala cycle."
+  },
+  {
+    "term": "Matta Tala",
+    "devanagari": "मत्ता ताल",
+    "definition": "Nine-beat tala (4+4+1) used in dhrupad compositions."
+  },
+  {
+    "term": "Meend",
+    "devanagari": "मींड",
+    "definition": "Glide between two notes."
+  },
+  {
+    "term": "Merukhand",
+    "devanagari": "मेरुखण्ड",
+    "definition": "Systematic permutation practice of swara patterns for voice training."
+  },
+  {
+    "term": "Mishra",
+    "devanagari": "मिश्र",
+    "definition": "Mixed; mishra raga combines ang of multiple ragas."
+  },
+  {
+    "term": "Mukhda",
+    "devanagari": "मुखड़ा",
+    "definition": "Opening phrase of a composition returning to sam."
+  },
+  {
+    "term": "Multani",
+    "devanagari": "मुल्तानी",
+    "definition": "Afternoon raga of Todi thaat; serious with komal Re and teevra Ma."
+  },
+  {
+    "term": "Murchhana",
+    "devanagari": "मूर्छना",
+    "definition": "Transposition treating a note other than Sa as tonal centre."
+  },
+  {
+    "term": "Murki",
+    "devanagari": "मुर्की",
+    "definition": "Quick turn ornament around a note using kan swaras."
+  },
+  {
+    "term": "Naad",
+    "devanagari": "नाद",
+    "definition": "Musical sound; ahata = struck, audible."
+  },
+  {
+    "term": "Nishad",
+    "devanagari": "निषाद",
+    "definition": "Seventh swara (Ni); shuddha or komal depending on raga."
+  },
+  {
+    "term": "Nomtom",
+    "devanagari": "नोमटोम",
+    "definition": "Dhrupad-style abstract syllables (om, tom, nom) used in alap."
+  },
+  {
+    "term": "Nyasa",
+    "devanagari": "न्यास",
+    "definition": "Resting note where phrases resolve; often samvadi or vadi."
+  },
+  {
+    "term": "Pakad",
+    "devanagari": "पकड़",
+    "definition": "Signature phrase identifying a raga."
+  },
+  {
+    "term": "Pakhawaj",
+    "devanagari": "पखावज",
+    "definition": "Barrel drum used in dhrupad; bass and treble heads played with hands."
+  },
+  {
+    "term": "Palta",
+    "devanagari": "पलटा",
+    "definition": "Sargam exercise pattern; ascending-descending swara combinations."
+  },
+  {
+    "term": "Pancham",
+    "devanagari": "पञ्चम",
+    "definition": "Fifth swara (Pa); achal in some theoretical contexts with Sa."
+  },
+  {
+    "term": "Paran",
+    "devanagari": "परन",
+    "definition": "Pakhawaj composition played on tabla in dhrupad accompaniment."
+  },
+  {
+    "term": "Patiala Gharana",
+    "devanagari": "पटियाला घराना",
+    "definition": "Punjabi vocal gharana known for taan-heavy, robust singing."
+  },
+  {
+    "term": "Peshkar",
+    "devanagari": "पेशकार",
+    "definition": "Opening tabla solo exploring tala with gradual development."
+  },
+  {
+    "term": "Pilu",
+    "devanagari": "पिलू",
+    "definition": "Light evening raga mixing shuddha and komal Ni; playful mood."
+  },
+  {
+    "term": "Poorvanga",
+    "devanagari": "पूर्वांग",
+    "definition": "Lower tetrachord Sa Re Ga Ma; first half of the octave."
+  },
+  {
+    "term": "Poorvi",
+    "devanagari": "पूर्वी",
+    "definition": "Sunset raga with komal Re, komal Dha, and teevra Ma."
+  },
+  {
+    "term": "Prahar",
+    "devanagari": "प्रहर",
+    "definition": "Three-hour time period; ragas traditionally assigned to specific prahars."
+  },
+  {
+    "term": "Puriya",
+    "devanagari": "पुरिया",
+    "definition": "Sunset raga with komal Re and teevra Ma; omitting Pa."
+  },
+  {
+    "term": "Purvi",
+    "devanagari": "पूर्वी",
+    "definition": "Thaat and raga family; twilight mood with komal Re and Dha."
+  },
+  {
+    "term": "Qawwali",
+    "devanagari": "क़व्वाली",
+    "definition": "Sufi devotional form with rhythmic chorus and improvisation."
+  },
+  {
+    "term": "Raagang",
+    "devanagari": "रागांग",
+    "definition": "Melodic family or shared characteristic phrases linking related ragas."
+  },
+  {
+    "term": "Raga",
+    "devanagari": "राग",
+    "definition": "Melodic framework with rules and emotion."
+  },
+  {
+    "term": "Ragini",
+    "devanagari": "रागिनी",
+    "definition": "Female personification of a raga in medieval classification systems."
+  },
+  {
+    "term": "Rampur-Sahaswan Gharana",
+    "devanagari": "रामपुर-सहसवान घराना",
+    "definition": "Vocal gharana preserving ustadi dhrupad and khayal repertoire."
+  },
+  {
+    "term": "Rasa",
+    "devanagari": "रस",
+    "definition": "Emotional essence evoked by music."
+  },
+  {
+    "term": "Rela",
+    "devanagari": "रेला",
+    "definition": "Fast flowing tabla composition with rapid finger work."
+  },
+  {
+    "term": "Rishabh",
+    "devanagari": "ऋषभ",
+    "definition": "Second swara (Re); shuddha or komal depending on raga."
+  },
+  {
+    "term": "Riyaz",
+    "devanagari": "रियाज़",
+    "definition": "Daily disciplined practice."
+  },
+  {
+    "term": "Rupak Tala",
+    "devanagari": "रूपक ताल",
+    "definition": "Seven-beat tala (3+2+2) with khali on first matra."
+  },
+  {
+    "term": "Sam",
+    "devanagari": "सम",
+    "definition": "First beat of a tala cycle; point of resolution."
+  },
+  {
+    "term": "Sampurna",
+    "devanagari": "सम्पूर्ण",
+    "definition": "Heptatonic jati; raga using all seven swaras in scale."
+  },
+  {
+    "term": "Samvadi",
+    "devanagari": "संवादी",
+    "definition": "Second most important note (minister) in a raga."
+  },
+  {
+    "term": "Sanchaari",
+    "devanagari": "संचारी",
+    "definition": "Middle section of dhrupad bandish between sthayi and antara."
+  },
+  {
+    "term": "Sangat",
+    "devanagari": "संगत",
+    "definition": "Accompaniment; saath-sangat means performing together with tabla or drone."
+  },
+  {
+    "term": "Santoor",
+    "devanagari": "संतूर",
+    "definition": "Hammered dulcimer with trapezoidal shape; Kashmiri origin."
+  },
+  {
+    "term": "Saptak",
+    "devanagari": "सप्तक",
+    "definition": "Octave — mandra, madhya, taar."
+  },
+  {
+    "term": "Sarangi",
+    "devanagari": "सारंगी",
+    "definition": "Bow instrument with sympathetic strings; follows vocal line closely."
+  },
+  {
+    "term": "Sargam",
+    "devanagari": "सरगम",
+    "definition": "Solfege using swara names Sa Re Ga Ma Pa Dha Ni."
+  },
+  {
+    "term": "Sarod",
+    "devanagari": "सारोद",
+    "definition": "Fretless plucked lute with metal fingerboard; bright, percussive tone."
+  },
+  {
+    "term": "Shadaj",
+    "devanagari": "षड्ज",
+    "definition": "First swara (Sa); tonal centre and reference pitch."
+  },
+  {
+    "term": "Shadav",
+    "devanagari": "षाडव",
+    "definition": "Hexatonic jati; raga using exactly six swaras."
+  },
+  {
+    "term": "Sham Chaurasi Gharana",
+    "devanagari": "शाम चौरासी घराना",
+    "definition": "Dhrupad gharana linked to Miyan Tansen tradition at Shyam Chaurasi."
+  },
+  {
+    "term": "Shehnai",
+    "devanagari": "शहनाई",
+    "definition": "Reed wind instrument with oboe-like tone; auspicious occasions."
+  },
+  {
+    "term": "Shravan",
+    "devanagari": "श्रवण",
+    "definition": "Deep listening; first stage of learning."
+  },
+  {
+    "term": "Shree",
+    "devanagari": "श्री",
+    "definition": "Evening raga of serious, majestic mood; komal Re and komal Dha."
+  },
+  {
+    "term": "Shringar Rasa",
+    "devanagari": "शृंगार रस",
+    "definition": "Romantic and sensuous sentiment; central to thumri and light classical forms."
+  },
+  {
+    "term": "Shruti",
+    "devanagari": "श्रुति",
+    "definition": "Microtone; 22 per octave in Indian theory."
+  },
+  {
+    "term": "Shruti Box",
+    "devanagari": "श्रुति बॉक्स",
+    "definition": "Pump-operated drone box replacing tanpura in practice settings."
+  },
+  {
+    "term": "Shuddha",
+    "devanagari": "शुद्ध",
+    "definition": "Natural or unaltered variant of a swara."
+  },
+  {
+    "term": "Shuddha Swar",
+    "devanagari": "शुद्ध स्वर",
+    "definition": "Unmodified notes in a thaat: Sa, Re, Ga, Ma, Pa, Dha, Ni (natural forms)."
+  },
+  {
+    "term": "Sitar",
+    "devanagari": "सितार",
+    "definition": "Plucked lute with gourd resonator, movable frets, and sympathetic strings."
+  },
+  {
+    "term": "Sthayi",
+    "devanagari": "स्थायी",
+    "definition": "First, lower section of a bandish repeated throughout performance."
+  },
+  {
+    "term": "Sufiana",
+    "devanagari": "सूफ़ियाना",
+    "definition": "Sufi-influenced musical repertoire and performance style."
+  },
+  {
+    "term": "Sur",
+    "devanagari": "सुर",
+    "definition": "Pitch or tune; accurate sur means correct intonation."
+  },
+  {
+    "term": "Surmandal",
+    "devanagari": "सुरमंडल",
+    "definition": "Small harp-like swarmandal providing drone and arpeggios."
+  },
+  {
+    "term": "Swar",
+    "devanagari": "स्वर",
+    "definition": "Musical note — 12 in an octave."
+  },
+  {
+    "term": "Swarasthan",
+    "devanagari": "स्वरस्थान",
+    "definition": "Precise pitch position of a swara on the shruti continuum."
+  },
+  {
+    "term": "Taalim",
+    "devanagari": "तालीम",
+    "definition": "Systematic training received from guru; instruction."
+  },
+  {
+    "term": "Taan",
+    "devanagari": "तान",
+    "definition": "Fast melodic passage in improvisation."
+  },
+  {
+    "term": "Taar Saptak",
+    "devanagari": "तार सप्तक",
+    "definition": "Upper octave above madhya saptak."
+  },
+  {
+    "term": "Tabla",
+    "devanagari": "तबला",
+    "definition": "Pair of hand drums (dayan and bayan) for Hindustani rhythm."
+  },
+  {
+    "term": "Tala",
+    "devanagari": "ताल",
+    "definition": "Rhythmic cycle of fixed beats."
+  },
+  {
+    "term": "Tali",
+    "devanagari": "ताली",
+    "definition": "Clap marking stressed beat (sam or other) in tala notation."
+  },
+  {
+    "term": "Tanpura",
+    "devanagari": "तानपूरा",
+    "definition": "Drone instrument sustaining Sa and Pa."
+  },
+  {
+    "term": "Tappa",
+    "devanagari": "तप्पा",
+    "definition": "Ornate vocal form with rapid taans from Punjabi folk origin."
+  },
+  {
+    "term": "Tarana",
+    "devanagari": "तराना",
+    "definition": "Vocal form with rhythmic syllables (odani, tanana) in drut laya."
+  },
+  {
+    "term": "Teentaal",
+    "devanagari": "तीनताल",
+    "definition": "Sixteen-beat tala (4+4+4+4); most common in khayal."
+  },
+  {
+    "term": "Teevra",
+    "devanagari": "तीव्र",
+    "definition": "Sharp fourth (teevra Ma); one shruti higher than shuddha Ma."
+  },
+  {
+    "term": "Thaat",
+    "devanagari": "ठाट",
+    "definition": "Parent scale classifying ragas (10 in Bhatkhande system)."
+  },
+  {
+    "term": "Thumri",
+    "devanagari": "ठुमरी",
+    "definition": "Light classical form emphasizing lyric, shringar rasa, and improvisation."
+  },
+  {
+    "term": "Tigun",
+    "devanagari": "तिगुन",
+    "definition": "Triple tempo; three matras per beat in layakari."
+  },
+  {
+    "term": "Tihai",
+    "devanagari": "तिहाई",
+    "definition": "Phrase repeated three times to land on sam; climactic rhythmic device."
+  },
+  {
+    "term": "Tilang",
+    "devanagari": "तिलांग",
+    "definition": "Evening raga with Shuddha Ni and teevra Ma; light, serene mood."
+  },
+  {
+    "term": "Tirobhav",
+    "devanagari": "तिरोभाव",
+    "definition": "Temporary obscuring of the raga identity by emphasizing foreign swaras."
+  },
+  {
+    "term": "Todi",
+    "devanagari": "तोड़ी",
+    "definition": "Serious morning raga with komal Re, komal Ga, and komal Dha."
+  },
+  {
+    "term": "Tukda",
+    "devanagari": "टुकड़ा",
+    "definition": "Short tabla composition leading into tihai."
+  },
+  {
+    "term": "Uthan",
+    "devanagari": "उठान",
+    "definition": "Upward launch in alap or gat; ascending opening gesture."
+  },
+  {
+    "term": "Uttarang",
+    "devanagari": "उत्तरांग",
+    "definition": "Upper tetrachord Pa Dha Ni Sa; second half of the octave."
+  },
+  {
+    "term": "Vadan",
+    "devanagari": "वादन",
+    "definition": "Instrumental performance; playing as opposed to gayan (singing)."
+  },
+  {
+    "term": "Vadi",
+    "devanagari": "वादी",
+    "definition": "Most important note (king) in a raga."
+  },
+  {
+    "term": "Varjit Swar",
+    "devanagari": "वर्जित स्वर",
+    "definition": "Swara omitted in aroha or avaroha of a raga."
+  },
+  {
+    "term": "Vibhag",
+    "devanagari": "विभाग",
+    "definition": "Division of a tala marked by clap, wave, or finger count."
+  },
+  {
+    "term": "Vikrit Swar",
+    "devanagari": "विकृत स्वर",
+    "definition": "Altered swara: komal or teevra forms differing from shuddha."
+  },
+  {
+    "term": "Vilambit",
+    "devanagari": "विलंबित",
+    "definition": "Slow tempo; first movement of khayal or gat performance."
+  },
+  {
+    "term": "Vistar",
+    "devanagari": "विस्तार",
+    "definition": "Elaboration and expansion of raga in alap or khayal."
+  },
+  {
+    "term": "Vivadi",
+    "devanagari": "विवादी",
+    "definition": "Dissonant or contentious note avoided or used sparingly in a raga."
+  },
+  {
+    "term": "Yaman",
+    "devanagari": "यमन",
+    "definition": "Evening raga with teevra Ma; also called Yaman Kalyan."
+  },
+  {
+    "term": "Yaman Kalyan",
+    "devanagari": "यमन कल्याण",
+    "definition": "Popular evening raga using teevra Ma without komal swaras."
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "id": "ch-147",
+  "partId": "part-05",
+  "number": 147,
+  "legacyLessonId": 30,
+  "type": "lesson",
+  "title": "Raga Darbari Kanada — Midnight Majesty",
+  "duration": "28 min",
+  "icon": "🌑",
+  "tags": [
+    "legacy",
+    "raga"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Raga Darbari Kanada** is one of the most majestic night ragas — deep, slow, meditative.\n\n**Time:** Late night (9 PM–midnight)\n**Notes:** Komal Ga, Komal Dha, Komal Ni (deep andolan on Ga and Dha)\n**Gharana association:** Often linked with Agra and Gwalior vocal styles\n\n**Character:** Each note unfolds slowly. Silence between phrases is as important as sound. Darbari cannot be rushed.\n\n**For home practice:** Practice at 50% of your normal volume. Darbari is about resonance, not loudness.\n\n**Listen:** Ustad Amir Khan — Darbari Kanada (the definition of vilambit gayaki)."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Darbari Kanada is prescribed for:",
+      "options": [
+        "Dawn",
+        "Afternoon",
+        "Late night",
+        "Noon"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Darbari singing should be:",
+      "options": [
+        "Loud and fast",
+        "Slow with resonance",
+        "Without meend",
+        "Only instrumental"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Which ornament is essential on komal Ga and Dha in Darbari?",
+      "options": [
+        "Khatka",
+        "Andolan",
+        "Only staccato",
+        "No ornament"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

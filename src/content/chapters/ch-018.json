@@ -1,0 +1,36 @@
+{
+  "id": "ch-018",
+  "partId": "part-03",
+  "number": 18,
+  "type": "lesson",
+  "title": "Breathing for Riyaz",
+  "duration": "18 min",
+  "icon": "💨",
+  "tags": ["breath", "voice", "riyaz"],
+  "sections": [
+    {
+      "id": "diaphragm",
+      "title": "Diaphragmatic Breathing",
+      "content": "All riyaz rests on **breath**, not throat force.\n\n**Diaphragmatic breathing:**\n• Hand on belly — belly **expands** on inhale\n• Chest stays relatively quiet\n• Exhale longer than inhale at first (4 in / 6 out)\n\n**Why it matters for singing:**\n• Steady air stream = steady pitch\n• Sustained Sa and one-breath sargam need capacity\n• Prevents vocal strain from \"pushing\"\n\n**Part II link:** Voice Production (Ch 12) covered breath + resonance. This chapter is the **daily drill**.\n\n> **Riyaz tab:** Use the pre-riyaz checklist before your plan steps."
+    },
+    {
+      "id": "patterns",
+      "title": "Riyaz Breathing Patterns",
+      "content": "**Beginner (4–6):** Inhale 4 counts · exhale 6 · 5 cycles · before tanpura.\n\n**Riyaz standard (4–2–8):** Inhale 4 · hold 2 (no throat clamp) · exhale 8 · 4 cycles.\n\n**Box (4–4–4–4):** For advanced breath control — equal phases.\n\n**While singing:**\n• Never gulp air between swaras — plan breath marks in alankars\n• One-breath sargam: S R G M P D N S N D P M G R S — build slowly\n• If you run out of air, **shorten the phrase**, don't squeeze the throat\n\n**Avoid:** Raising shoulders, clenching abdomen on exhale, breathing through mouth only in dry air without warm-up."
+    },
+    {
+      "id": "exercise",
+      "title": "Breathing Exercise",
+      "content": "Follow the animated circle — inhale as it expands, exhale as it contracts.\n\n{{widget:breathing-exercise}}\n\n**Daily order:** Breathing (this) → warm-up (Ch 16) → shruti/sargam (Riyaz tab) → alankar/palte."
+    }
+  ],
+  "quiz": [
+    { "q": "Correct singing breath primarily uses the:", "options": ["Chest only", "Diaphragm", "Throat", "Shoulders"], "correct": 1 },
+    { "q": "Beginner pattern 4–6 means:", "options": ["4 min riyaz", "4 counts in, 6 counts out", "4 ragas", "4 talas"], "correct": 1 },
+    { "q": "When you run out of breath during sargam:", "options": ["Squeeze throat", "Shorten phrase / slow down", "Skip breathing", "Sing louder"], "correct": 1 },
+    { "q": "Pre-riyaz checklist lives on:", "options": ["Riyaz tab", "Guide only", "Profile theme", "Quiz screen"], "correct": 0 },
+    { "q": "Longer exhale in warm-up helps:", "options": ["Tabla speed", "Calm and steady airflow", "Memorize lyrics", "Skip warm-up"], "correct": 1 }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

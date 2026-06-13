@@ -1,0 +1,87 @@
+{
+  "id": "ch-023",
+  "partId": "part-04",
+  "number": 23,
+  "type": "lesson",
+  "title": "Thaat Poorvi",
+  "duration": "22 min",
+  "icon": "🌇",
+  "tags": [
+    "thaat",
+    "poorvi"
+  ],
+  "sections": [
+    {
+      "id": "scale",
+      "title": "Scale & Vikrit Swaras",
+      "content": "**Thaat Poorvi** (ठाट Poorvi) — Bhatkhande parent scale #5 of 10.\n\n**Aroha / Avaroha (thaat sargam):**\n~~S r G M' P d N | N d P M' G r S~~\n\n**Vikrit summary:** Komal Re, tivra Ma, komal Dha\n\n**Character:** Serious, twilight mystery. Combines komal and tivra tension.\n\n**Time association:** Sunset / sandhi (3 – 6 PM)\n\n{{illustration:thaat-chart}}\n\n> **Guide:** Full comparison in Library → Thaat chart."
+    },
+    {
+      "id": "ragas",
+      "title": "Key Ragas",
+      "content": "**Vadi / samvadi hint:** Pa or Ga in Poorvi-family ragas\n\n**Ragas from this thaat** (study in Part V):\n• **Puriya** — see Part V Raga Library\n• **Shree** — see Part V Raga Library\n• **Paraj** — see Part V Raga Library\n• **Basant** — see Part V Raga Library\n• **Lalit (related)** — see Part V Raga Library\n\n**Practice tip:** Learn thaat sargam for 2 weeks before any raga from this family. The thaat is not a raga — no pakad, no emotional rules."
+    },
+    {
+      "id": "riyaz",
+      "title": "Thaat Riyaz",
+      "content": "**Daily exercises (tanpura on, madhya saptak):**\n• S r G M' P d N Ṡ — separate colour of r, M', and d\n• r G M' | M' P d N — Poorvi thaat arc\n• Avoid Pa-centric habits from Bilawal — stay in thaat colours\n\n**Studio tip:** Set tanpura to your Sa — thaat practice uses the same drone; colour comes from vikrit swaras, not a new tonic.\n\n**Filter alankars:** Part III Ch 14 → difficulty 2+ when this thaat uses komal/tivra notes.\n\n**Common mistake:** Singing thaat sargam with raga pakad — keep it straight sargam first."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Thaat Poorvi notation:",
+      "options": [
+        "S r G M' P d N",
+        "S r g M P d n",
+        "S R G M P D N only",
+        "S r G M' P D N"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Poorvi thaat includes:",
+      "options": [
+        "Tivra Ma and komal Re",
+        "All shuddha",
+        "Komal Ga only",
+        "No Ma"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "A thaat is best practiced as:",
+      "options": [
+        "Fast taan",
+        "Slow sargam with tanpura",
+        "Without drone",
+        "Tabla solo"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Thaat sargam differs from raga because:",
+      "options": [
+        "It has no pakad rules",
+        "It uses different talas only",
+        "It has no swaras",
+        "It is always komal"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Part V contains:",
+      "options": [
+        "Individual raga chapters from this thaat",
+        "Only tabla lessons",
+        "Carnatic lessons",
+        "Film songs only"
+      ],
+      "correct": 0
+    }
+  ],
+  "ragaMeta": {
+    "thaat": "Poorvi",
+    "scale": "S r G M' P d N"
+  },
+  "listening": []
+}

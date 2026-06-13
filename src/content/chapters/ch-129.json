@@ -1,0 +1,55 @@
+{
+  "id": "ch-129",
+  "partId": "part-05",
+  "number": 129,
+  "legacyLessonId": 29,
+  "type": "lesson",
+  "title": "Raga Kafi — Folk Heart",
+  "duration": "24 min",
+  "icon": "🌾",
+  "tags": [
+    "raga",
+    "legacy"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Raga Kafi** carries the warmth of folk and festival — Holi, spring, gentle joy.\n\n**Thaat:** Kafi\n**Notes:** Komal Ga and Komal Ni (shuddha Ma, Pa, Re, Dha)\n**Time:** Night (also used in semi-classical)\n\n**Aroha:** S R G M P D N S\n**Avaroha:** S n D P M G R S\n\n**Pakad:** n D P — M G R S\n\n**Famous association:** Thumri and dadra often use Kafi ang. The komal Ga gives a tender, human quality.\n\n**Singing tip:** Do not make Kafi sound heavy like Bhairav. It should feel approachable, like speaking to a friend."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Kafi uses which komal swaras?",
+      "options": [
+        "Re and Dha",
+        "Ga and Ni",
+        "Re and Ga",
+        "Dha and Ni"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Kafi is associated with which mood?",
+      "options": [
+        "Fury",
+        "Gentle folk joy",
+        "Midnight terror",
+        "Strict meditation only"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Kafi belongs to which thaat?",
+      "options": [
+        "Bilawal",
+        "Kafi",
+        "Kalyan",
+        "Bhairav"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

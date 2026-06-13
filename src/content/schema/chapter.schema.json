@@ -1,0 +1,102 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://sangeetguru.app/schema/chapter.json",
+  "title": "SangeetGuru Chapter",
+  "type": "object",
+  "required": ["id", "partId", "type", "title", "sections", "quiz"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^ch-[0-9]{3}$",
+      "description": "Unique chapter id, e.g. ch-001"
+    },
+    "partId": {
+      "type": "string",
+      "pattern": "^part-[0-9]{2}$",
+      "description": "Parent part id, e.g. part-01"
+    },
+    "number": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Chapter number within the book (1–125)"
+    },
+    "legacyLessonId": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Original lessons.js id for migration"
+    },
+    "type": {
+      "type": "string",
+      "enum": ["lesson", "raga", "thaat", "tala", "exercise", "reference", "assessment"]
+    },
+    "title": { "type": "string", "minLength": 1 },
+    "duration": { "type": "string" },
+    "icon": { "type": "string" },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "content"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "title": { "type": "string", "minLength": 1 },
+          "content": { "type": "string" }
+        }
+      }
+    },
+    "quiz": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["q", "options", "correct"],
+        "additionalProperties": false,
+        "properties": {
+          "q": { "type": "string", "minLength": 1 },
+          "options": {
+            "type": "array",
+            "minItems": 2,
+            "items": { "type": "string" }
+          },
+          "correct": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Zero-based index of the correct option"
+          }
+        }
+      }
+    },
+    "ragaMeta": {
+      "type": ["object", "null"],
+      "additionalProperties": true,
+      "properties": {
+        "name": { "type": "string" },
+        "thaat": { "type": "string" },
+        "time": { "type": "string" },
+        "mood": { "type": "string" },
+        "aroha": { "type": "string" },
+        "avaroha": { "type": "string" },
+        "pakad": { "type": "string" }
+      }
+    },
+    "listening": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["title"],
+        "additionalProperties": false,
+        "properties": {
+          "title": { "type": "string" },
+          "artist": { "type": "string" },
+          "notes": { "type": "string" }
+        }
+      }
+    }
+  }
+}

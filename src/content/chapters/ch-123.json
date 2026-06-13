@@ -1,0 +1,64 @@
+{
+  "id": "ch-123",
+  "partId": "part-13",
+  "number": 123,
+  "type": "assessment",
+  "title": "Worksheets",
+  "duration": "22 min",
+  "icon": "📄",
+  "tags": [
+    "assessment",
+    "worksheet"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Worksheets** — swara writing, tala counting, raga analysis on paper."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Types:** Swara dictation · Tala clap chart · Raga card fill-in (aroh/avaroh/pakad).\n\n{{widget:worksheet-raga}}"
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "content": "**Exercises:**\n• Fill one raga analysis worksheet per week\n• Clap Teentaal chart on paper\n\n{{widget:worksheet-raga}}"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Worksheets build:",
+      "options": [
+        "Active recall",
+        "Only passive listening",
+        "Nothing",
+        "Tabla skill only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

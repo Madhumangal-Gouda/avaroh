@@ -1,0 +1,360 @@
+/** Tala metadata for Part VI chapters 59–70 */
+
+function beatsFromPattern(matras, claps, khalis, bols, vibhagSizes) {
+  const beats = [];
+  let vibhag = 1;
+  let pos = 0;
+  for (let i = 1; i <= matras; i++) {
+    pos++;
+    if (pos > vibhagSizes[vibhag - 1]) {
+      vibhag++;
+      pos = 1;
+    }
+    let type = "count";
+    if (claps.includes(i)) type = "clap";
+    if (khalis.includes(i)) type = "khali";
+    const label = i === 1 ? "Sam" : type === "khali" ? "Khali" : type === "clap" && i !== 1 ? "Tali" : undefined;
+    beats.push({ beat: i, type, vibhag, bol: bols[i - 1], label });
+  }
+  return beats;
+}
+
+export const TALAS = [
+  {
+    num: 59,
+    id: "teentaal",
+    name: "Teentaal",
+    icon: "🥁",
+    matras: 16,
+    vibhagSizes: [4, 4, 4, 4],
+    clapGuide: "Clap: 1, 5, 13 · Wave (khali): 9",
+    bolLines: ["Dha Dhin Dhin Dha", "Dha Dhin Dhin Dha", "Dha Tin Tin Ta", "Ta Dhin Dhin Dha"],
+    usage: "Default tala for khayal drut, tarana, and most bandish practice. Every student must internalize it.",
+    genre: "Khayal (drut), tarana, instrumental",
+    laya: "Vilambit to drut — most common at madhya and drut",
+    practice: [
+      "Clap 1–16 until automatic — no singing yet",
+      "Speak bols while clapping for one avartan",
+      "Hum Sa on Sam only for 5 cycles",
+      "Sing S R G M landing on Sam in Teentaal",
+    ],
+    hasAudio: true,
+    defaultBpm: { vilambit: 45, madhya: 70, drut: 100 },
+    beats: beatsFromPattern(
+      16,
+      [1, 5, 13],
+      [9],
+      ["Dha", "Dhin", "Dhin", "Dha", "Dha", "Dhin", "Dhin", "Dha", "Dha", "Tin", "Tin", "Ta", "Ta", "Dhin", "Dhin", "Dha"],
+      [4, 4, 4, 4]
+    ),
+    quizExtra: { q: "Teentaal khali vibhag starts at beat:", options: ["5", "8", "9", "13"], correct: 2 },
+  },
+  {
+    num: 60,
+    id: "ektaal",
+    name: "Ektaal",
+    icon: "🎭",
+    matras: 12,
+    vibhagSizes: [2, 2, 2, 2, 2, 2],
+    clapGuide: "Clap: 1, 3, 9, 11 · Wave: 5, 7",
+    bolLines: ["Tin Tin", "Na Dhin", "Dhin Na", "Tin Tin", "Na Dhin", "Dhin Na"],
+    usage: "Primary tala for vilambit khayal — slow compositions with space for alap ang in bandish.",
+    genre: "Vilambit khayal",
+    laya: "Vilambit (very slow) — one cycle may take 30–60 seconds",
+    practice: [
+      "Count 12 beats with clap/wave pattern slowly",
+      "One vilambit bandish phrase per avartan",
+      "Never rush — Ektaal teaches patience",
+    ],
+    hasAudio: true,
+    defaultBpm: { vilambit: 35, madhya: 55, drut: 80 },
+    beats: beatsFromPattern(
+      12,
+      [1, 3, 9, 11],
+      [5, 7],
+      ["Tin", "Tin", "Na", "Dhin", "Dhin", "Na", "Tin", "Tin", "Na", "Dhin", "Dhin", "Na"],
+      [2, 2, 2, 2, 2, 2]
+    ),
+    quizExtra: { q: "Ektaal is primarily used for:", options: ["Fast tarana", "Vilambit khayal", "Dadra only", "Carnatic"], correct: 1 },
+  },
+  {
+    num: 61,
+    id: "jhaptal",
+    name: "Jhaptal",
+    icon: "🔟",
+    matras: 10,
+    vibhagSizes: [2, 3, 2, 3],
+    clapGuide: "Clap: 1, 6 · Wave: 8",
+    bolLines: ["Dhi Na", "Dhi Dhi Na", "Ti Na", "Dhi Dhi Na"],
+    usage: "Medium-tempo khayal and instrumental compositions — asymmetrical 2+3+2+3 feel.",
+    genre: "Khayal (madhya), instrumental",
+    laya: "Madhya laya most common",
+    practice: [
+      "Feel the 2+3 grouping — don't flatten to equal beats",
+      "Clap pattern before bols",
+      "Sing bandish antara often set in Jhaptal",
+    ],
+    hasAudio: true,
+    defaultBpm: { vilambit: 50, madhya: 75, drut: 105 },
+    beats: beatsFromPattern(
+      10,
+      [1, 6],
+      [8],
+      ["Dhi", "Na", "Dhi", "Dhi", "Na", "Ti", "Na", "Dhi", "Dhi", "Na"],
+      [2, 3, 2, 3]
+    ),
+    quizExtra: { q: "Jhaptal has how many matras?", options: ["8", "10", "12", "14"], correct: 1 },
+  },
+  {
+    num: 62,
+    id: "rupak",
+    name: "Rupak",
+    icon: "7️⃣",
+    matras: 7,
+    vibhagSizes: [3, 2, 2],
+    clapGuide: "Wave on 1 (Sam is khali) · Clap: 4, 6",
+    bolLines: ["Tin Tin Na", "Dhin Na", "Dhin Na"],
+    usage: "Unique tala where Sam is khali — floating, asymmetrical 3+2+2. Bandishes and taranas.",
+    genre: "Khayal, tarana, light classical",
+    laya: "Madhya to drut",
+    practice: [
+      "Accept Sam as wave — unusual at first",
+      "Count 1-2-3 4-5 6-7 until natural",
+      "Practice tarana-style syllables on Rupak",
+    ],
+    hasAudio: true,
+    defaultBpm: { vilambit: 55, madhya: 80, drut: 110 },
+    beats: beatsFromPattern(
+      7,
+      [4, 6],
+      [1],
+      ["Tin", "Tin", "Na", "Dhin", "Na", "Dhin", "Na"],
+      [3, 2, 2]
+    ),
+    quizExtra: { q: "Rupak is unique because:", options: ["Sam is khali", "No khali exists", "16 beats", "Only for dhrupad"], correct: 0 },
+  },
+  {
+    num: 63,
+    id: "dadra",
+    name: "Dadra",
+    icon: "💃",
+    matras: 6,
+    vibhagSizes: [3, 3],
+    clapGuide: "Clap: 1 (Sam) · Wave: 4 (khali)",
+    bolLines: ["Dha Dhin Na", "Dha Tu Na"],
+    usage: "Six-beat light classical tala — thumri, dadra, folk-tinged semi-classical.",
+    genre: "Thumri, dadra, light classical",
+    laya: "Madhya — lyrical, not rushed",
+    practice: [
+      "Clap 1, wave 4 — only two gestures per cycle",
+      "Sing thumri-style long notes across 6 beats",
+      "Pair with Khamaj/Kafi ang ragas",
+    ],
+    hasAudio: true,
+    defaultBpm: { vilambit: 60, madhya: 85, drut: 115 },
+    beats: beatsFromPattern(
+      6,
+      [1],
+      [4],
+      ["Dha", "Dhin", "Na", "Dha", "Tu", "Na"],
+      [3, 3]
+    ),
+    quizExtra: { q: "Dadra has how many beats?", options: ["6", "7", "8", "12"], correct: 0 },
+  },
+  {
+    num: 64,
+    id: "keherwa",
+    name: "Keherwa",
+    icon: "🪘",
+    matras: 8,
+    vibhagSizes: [4, 4],
+    clapGuide: "Clap: 1 (Sam) · Wave: 5 (khali)",
+    bolLines: ["Dha Ge Na Ti", "Na Ka Dhi Na"],
+    usage: "Most common light tala — bhajans, thumri, film songs in classical style.",
+    genre: "Bhajan, thumri, light classical",
+    laya: "Madhya — approachable for beginners",
+    practice: [
+      "2 min daily Keherwa clap before sargam",
+      "Hum Sa landing on Sam every 8 beats",
+      "Simple S R G M phrase in Keherwa",
+    ],
+    hasAudio: true,
+    defaultBpm: { vilambit: 65, madhya: 90, drut: 120 },
+    beats: beatsFromPattern(
+      8,
+      [1],
+      [5],
+      ["Dha", "Ge", "Na", "Ti", "Na", "Ka", "Dhi", "Na"],
+      [4, 4]
+    ),
+    quizExtra: { q: "Keherwa khali is on beat:", options: ["1", "4", "5", "8"], correct: 2 },
+  },
+  {
+    num: 65,
+    id: "dhamar",
+    name: "Dhamar",
+    icon: "👑",
+    matras: 14,
+    vibhagSizes: [5, 2, 3, 4],
+    clapGuide: "Clap: 1, 6, 13 · Wave: 11",
+    bolLines: ["Ka Dhi Ta Dhi Ta", "Dhi Ta", "Dhi Ta Dhi Ta", "Dhi Ta Dhi Ta Dhi Ta"],
+    usage: "Dhrupad and dhamar compositions — Holi festival association, majestic 14-beat cycle.",
+    genre: "Dhrupad, dhamar",
+    laya: "Madhya — swinging dhamar ang",
+    practice: [
+      "Learn 5+2+3+4 grouping before singing",
+      "Dhrupad-style sustained notes on Sam",
+      "Advanced — after Teentaal and Ektaal secure",
+    ],
+    hasAudio: false,
+    defaultBpm: { vilambit: 50, madhya: 70, drut: 95 },
+    beats: beatsFromPattern(
+      14,
+      [1, 6, 13],
+      [11],
+      ["Ka", "Dhi", "Ta", "Dhi", "Ta", "Dhi", "Ta", "Dhi", "Ta", "Dhi", "Ta", "Dhi", "Ta", "Dhi"],
+      [5, 2, 3, 4]
+    ),
+    quizExtra: { q: "Dhamar is associated with:", options: ["Dhrupad / Holi", "Film songs only", "Carnatic", "Tarana only"], correct: 0 },
+  },
+  {
+    num: 66,
+    id: "tilwada",
+    name: "Tilwada",
+    icon: "🐢",
+    matras: 16,
+    vibhagSizes: [4, 4, 4, 4],
+    clapGuide: "Clap: 1, 5, 13 · Wave: 9 (same as Teentaal)",
+    bolLines: ["Dha Dhin Dhin Dha", "Dha Dhin Dhin Dha", "Dha Tin Tin Ta", "Ta Dhin Dhin Dha"],
+    usage: "Very slow khayal tala — even slower than Ektaal for vilambit bandish.",
+    genre: "Vilambit khayal",
+    laya: "Vilambit only — extremely slow",
+    practice: [
+      "Same clap pattern as Teentaal but slower BPM",
+      "One word of bandish may span full avartan",
+      "For advanced students after Ektaal",
+    ],
+    hasAudio: false,
+    defaultBpm: { vilambit: 30, madhya: 45, drut: 65 },
+    beats: beatsFromPattern(
+      16,
+      [1, 5, 13],
+      [9],
+      ["Dha", "Dhin", "Dhin", "Dha", "Dha", "Dhin", "Dhin", "Dha", "Dha", "Tin", "Tin", "Ta", "Ta", "Dhin", "Dhin", "Dha"],
+      [4, 4, 4, 4]
+    ),
+    quizExtra: { q: "Tilwada has how many matras?", options: ["12", "14", "16", "10"], correct: 2 },
+  },
+  {
+    num: 67,
+    id: "deepchandi",
+    name: "Deepchandi",
+    icon: "🌊",
+    matras: 14,
+    vibhagSizes: [3, 4, 3, 4],
+    clapGuide: "Clap: 1, 8 · Wave: 4, 11",
+    bolLines: ["Dha Dhin Ta", "Dha Dhin Dhin Ta", "Dha Dhin Ta", "Dha Dhin Dhin Ta"],
+    usage: "Semi-classical and thumri — 14-beat variant related to dhamar family, softer feel.",
+    genre: "Thumri, semi-classical",
+    laya: "Madhya",
+    practice: [
+      "Feel 3+4+3+4 asymmetry",
+      "Used for barahmasa and seasonal thumri",
+      "After Keherwa and Dadra",
+    ],
+    hasAudio: false,
+    defaultBpm: { vilambit: 50, madhya: 72, drut: 98 },
+    beats: beatsFromPattern(
+      14,
+      [1, 8],
+      [4, 11],
+      ["Dha", "Dhin", "Ta", "Dha", "Dhin", "Dhin", "Ta", "Dha", "Dhin", "Ta", "Dha", "Dhin", "Dhin", "Ta"],
+      [3, 4, 3, 4]
+    ),
+    quizExtra: { q: "Deepchandi has how many matras?", options: ["12", "14", "16", "8"], correct: 1 },
+  },
+  {
+    num: 68,
+    id: "chautal",
+    name: "Chautal",
+    icon: "🏛️",
+    matras: 12,
+    vibhagSizes: [4, 4, 4],
+    clapGuide: "Clap: 1, 5, 11 · Wave: 9",
+    bolLines: ["Dha Dha Dhin Dha", "Dha Dha Dhin Dha", "Dha Tin Tin Ta", "Dha Dha Dhin Dha"],
+    usage: "Dhrupad and pakhawaj repertoire — majestic 12-beat cycle.",
+    genre: "Dhrupad, pakhawaj",
+    laya: "Madhya to vilambit",
+    practice: [
+      "Heavy, resonant clap on Sam",
+      "Dhrupad alap before rhythmic entry",
+      "Advanced repertoire tala",
+    ],
+    hasAudio: false,
+    defaultBpm: { vilambit: 45, madhya: 65, drut: 90 },
+    beats: beatsFromPattern(
+      12,
+      [1, 5, 11],
+      [9],
+      ["Dha", "Dha", "Dhin", "Dha", "Dha", "Dha", "Dhin", "Dha", "Dha", "Tin", "Tin", "Ta"],
+      [4, 4, 4]
+    ),
+    quizExtra: { q: "Chautal is used in:", options: ["Dhrupad", "Film pop only", "Carnatic", "None"], correct: 0 },
+  },
+  {
+    num: 69,
+    id: "jhoomra",
+    name: "Jhoomra",
+    icon: "🌀",
+    matras: 14,
+    vibhagSizes: [3, 4, 3, 4],
+    clapGuide: "Clap: 1, 8 · Wave: 4, 11",
+    bolLines: ["Dha Dhin Ta", "Dha Dhin Dhin Ta", "Dha Dhin Ta", "Dha Dhin Dhin Ta"],
+    usage: "Slow khayal and dhrupad-related compositions — 14 beats with Jhoomra ang.",
+    genre: "Vilambit khayal, dhrupad-related",
+    laya: "Vilambit to madhya",
+    practice: [
+      "Similar structure to Deepchandi — compare clap patterns",
+      "Very slow vilambit practice",
+      "Advanced after Ektaal and Tilwada",
+    ],
+    hasAudio: false,
+    defaultBpm: { vilambit: 38, madhya: 58, drut: 82 },
+    beats: beatsFromPattern(
+      14,
+      [1, 8],
+      [4, 11],
+      ["Dha", "Dhin", "Ta", "Dha", "Dhin", "Dhin", "Ta", "Dha", "Dhin", "Ta", "Dha", "Dhin", "Dhin", "Ta"],
+      [3, 4, 3, 4]
+    ),
+    quizExtra: { q: "Jhoomra has the same matras as:", options: ["Teentaal", "Deepchandi (14)", "Dadra", "Rupak"], correct: 1 },
+  },
+  {
+    num: 70,
+    id: "ada-chautal",
+    name: "Ada Chautal",
+    icon: "📐",
+    matras: 14,
+    vibhagSizes: [3, 4, 3, 4],
+    clapGuide: "Clap: 1, 8 · Wave: 4, 11",
+    bolLines: ["Dha Dhin Ta", "Dha Dhin Dhin Ta", "Dha Dhin Ta", "Dha Dhin Dhin Ta"],
+    usage: "Variant of Chautal family — 14 matras for advanced dhrupad and rare bandish.",
+    genre: "Dhrupad (advanced)",
+    laya: "Vilambit to madhya",
+    practice: [
+      "Master Chautal (12) before Ada Chautal",
+      "Compare with Jhoomra and Deepchandi structures",
+      "Repertoire reference tala",
+    ],
+    hasAudio: false,
+    defaultBpm: { vilambit: 40, madhya: 60, drut: 85 },
+    beats: beatsFromPattern(
+      14,
+      [1, 8],
+      [4, 11],
+      ["Dha", "Dhin", "Ta", "Dha", "Dhin", "Dhin", "Ta", "Dha", "Dhin", "Ta", "Dha", "Dhin", "Dhin", "Ta"],
+      [3, 4, 3, 4]
+    ),
+    quizExtra: { q: "Ada Chautal is a variant of:", options: ["Keherwa", "Chautal family", "Dadra", "Rupak"], correct: 1 },
+  },
+];

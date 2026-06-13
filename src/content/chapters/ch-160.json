@@ -1,0 +1,55 @@
+{
+  "id": "ch-160",
+  "partId": "part-02",
+  "number": 160,
+  "legacyLessonId": 10,
+  "type": "lesson",
+  "title": "Saptak Practice & Range Building",
+  "duration": "30 min",
+  "icon": "📈",
+  "tags": [
+    "legacy",
+    "supplementary"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "Building range is patient work — coax the voice open over years.\n\n**Mandra** — chest resonance, grounding\n**Madhya** — primary register, 80% of practice\n**Taar** — upper octave, never force\n\n**Exercise:** S R G M P D N Ṡ slowly; hold taar Sa without strain.\n\n> See **Part II Ch 6** for the full saptak chapter."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Chest resonance is strongest in:",
+      "options": [
+        "Taar",
+        "Madhya",
+        "Mandra",
+        "All equally"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Upper notes should be:",
+      "options": [
+        "Forced",
+        "Approached gradually",
+        "Shouted",
+        "Skipped"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Most beginner practice is in:",
+      "options": [
+        "Mandra",
+        "Madhya",
+        "Taar",
+        "All equally"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

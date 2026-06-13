@@ -1,0 +1,127 @@
+{
+  "id": "ch-054",
+  "partId": "part-05",
+  "number": 54,
+  "type": "raga",
+  "title": "Raga Ahir Bhairav",
+  "duration": "28 min",
+  "icon": "🌾",
+  "tags": [
+    "raga",
+    "ahir-bhairav",
+    "bhairav"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Ahir Bhairav** — Thaat **Bhairav** · Sampoorna–Sampoorna\n\nAhir Bhairav blends Bhairav with komal Ni — pastoral, gentler than pure Bhairav. Popular in light classical.\n\n**Thaat chapter:** Part IV Ch 22 (Bhairav)\n\n{{illustration:raga-card:Ahir Bhairav}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** Komal Re, Dha + komal Ni (mixed)\n\n**Aroha:**\n~~S r G M P d n Ṡ~~\n\n**Avaroha:**\n~~Ṡ n d P M G r S~~\n\n**Pakad:**\n~~G r S — M P d n S~~\n\n**Vadi:** Ma · **Samvadi:** Sa"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Morning\n**Season:** All seasons\n**Rasa / mood:** Karuna, Shanta — pastoral peace\n\n**Chalan (movement rules):**\nBhairav andolan on r and d plus komal Ni colour. Gentler than Bhairav."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~G r S — pastoral opening~~\n• ~~M P d n — gentle ascent~~\n• ~~n d P M G r S — descent~~\n\n**Sargam line:**\n~~S r G M P d n Ṡ | Ṡ n d P M G r S~~"
+    },
+    {
+      "id": "bandish",
+      "title": "Bandish",
+      "content": "**Taal:** Keherwa\n\n**Sthayi:**\n~~G r S — M P d n S~~\n\n**Antara:**\n~~M P d n — d P M G r S~~\n\n> Study slowly with tanpura before adding tabla. Landing on Sam is part of the bandish discipline."
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Gentle morning taans — lighter than Bhairav.\n\n**Raga-specific alankars:**\n• ~~G r S | M P d | P d n — Ahir Bhairav cells~~\n\n**Studio:** Set tanpura Sa — Bhairav + komal Ni — gentler morning colour."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Pure Bhairav heaviness\n• Ignoring komal Ni\n• Skipping andolan on r, d\n\n**Practice routine:**\n• Compare Bhairav vs Ahir Bhairav\n• 10 min: M P d n drill\n• Morning light riyaz"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Ahir Bhairav** — Pandit Jasraj · Pastoral morning\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Ahir Bhairav belongs to thaat:",
+      "options": [
+        "Bhairav",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Ahir Bhairav vadi is:",
+      "options": [
+        "Ma",
+        "Sa",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Ahir Bhairav pakad includes:",
+      "options": [
+        "G r S",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Ahir Bhairav adds to Bhairav ang:",
+      "options": [
+        "Tivra Ma",
+        "Komal Ni",
+        "Komal Ga",
+        "Shuddha Re"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Ahir Bhairav",
+    "thaat": "Bhairav",
+    "time": "Morning",
+    "mood": "Karuna, Shanta — pastoral peace",
+    "season": "All seasons",
+    "aroha": "S r G M P d n Ṡ",
+    "avaroha": "Ṡ n d P M G r S",
+    "pakad": "G r S — M P d n S",
+    "vadi": "Ma",
+    "samvadi": "Sa"
+  },
+  "listening": [
+    {
+      "title": "Raga Ahir Bhairav",
+      "artist": "Pandit Jasraj",
+      "notes": "Pastoral morning"
+    }
+  ]
+}

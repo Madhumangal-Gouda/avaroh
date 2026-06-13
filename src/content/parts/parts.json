@@ -1,0 +1,132 @@
+[
+  {
+    "id": "part-01",
+    "number": 1,
+    "name": "Introduction",
+    "subtitle": "Listening & Foundations",
+    "color": "#E8621A",
+    "icon": "👂",
+    "desc": "What ICM is, shruti, swara, and the emotional soul of music.",
+    "chapterRange": [1, 5]
+  },
+  {
+    "id": "part-02",
+    "number": 2,
+    "name": "Foundations",
+    "subtitle": "Saptak, Thaat, Raga & Tala",
+    "color": "#C8922A",
+    "icon": "🎵",
+    "desc": "Core theory — notes, scales, ragas, talas, notation, and voice.",
+    "chapterRange": [6, 12]
+  },
+  {
+    "id": "part-03",
+    "number": 3,
+    "name": "Riyaz",
+    "subtitle": "Daily Practice",
+    "color": "#2D6A4F",
+    "icon": "🏋️",
+    "desc": "Structured daily practice, alankars, palte, ear training, breath.",
+    "chapterRange": [13, 18]
+  },
+  {
+    "id": "part-04",
+    "number": 4,
+    "name": "Thaats",
+    "subtitle": "Ten Parent Scales",
+    "color": "#1565A8",
+    "icon": "🎹",
+    "desc": "Bilawal, Kalyan, Khamaj, Bhairav, and the other thaats.",
+    "chapterRange": [19, 28]
+  },
+  {
+    "id": "part-05",
+    "number": 5,
+    "name": "Ragas",
+    "subtitle": "Melodic Repertoire",
+    "color": "#7B1FA2",
+    "icon": "🌿",
+    "desc": "Yaman, Bhairav, Bhairavi, and 27 more ragas in depth.",
+    "chapterRange": [29, 58]
+  },
+  {
+    "id": "part-06",
+    "number": 6,
+    "name": "Talas",
+    "subtitle": "Rhythm & Time",
+    "color": "#00838F",
+    "icon": "🥁",
+    "desc": "Teentaal, Ektaal, Jhaptal, and the rhythmic cycles.",
+    "chapterRange": [59, 70]
+  },
+  {
+    "id": "part-07",
+    "number": 7,
+    "name": "Ornamentation",
+    "subtitle": "Gayaki Ang",
+    "color": "#AD1457",
+    "icon": "✨",
+    "desc": "Meend, gamak, murki, kan swar, and vocal ornaments.",
+    "chapterRange": [71, 79]
+  },
+  {
+    "id": "part-08",
+    "number": 8,
+    "name": "Gayaki",
+    "subtitle": "Forms of Singing",
+    "color": "#4527A0",
+    "icon": "🎤",
+    "desc": "Khayal, tarana, thumri, dadra, bhajan, and more.",
+    "chapterRange": [80, 87]
+  },
+  {
+    "id": "part-09",
+    "number": 9,
+    "name": "Improvisation",
+    "subtitle": "Alaap to Taan",
+    "color": "#EF6C00",
+    "icon": "⚡",
+    "desc": "Alaap, bol alaap, sargam, bol taan, and sapaat taan.",
+    "chapterRange": [88, 92]
+  },
+  {
+    "id": "part-10",
+    "number": 10,
+    "name": "Instruments",
+    "subtitle": "Accompaniment & Reference",
+    "color": "#558B2F",
+    "icon": "🎻",
+    "desc": "Tanpura, tabla, harmonium, sitar, and other instruments.",
+    "chapterRange": [93, 100]
+  },
+  {
+    "id": "part-11",
+    "number": 11,
+    "name": "Gharanas",
+    "subtitle": "Schools & Lineages",
+    "color": "#6D4C41",
+    "icon": "🏛️",
+    "desc": "Gwalior, Kirana, Jaipur, Agra, Patiala, and other gharanas.",
+    "chapterRange": [101, 108]
+  },
+  {
+    "id": "part-12",
+    "number": 12,
+    "name": "Great Masters",
+    "subtitle": "Legendary Artists",
+    "color": "#37474F",
+    "icon": "🌟",
+    "desc": "Tansen, Bhimsen Joshi, Kumar Gandharva, and the masters.",
+    "chapterRange": [109, 118]
+  },
+  {
+    "id": "part-13",
+    "number": 13,
+    "name": "Assessment",
+    "subtitle": "Practice & Exams",
+    "color": "#283593",
+    "icon": "📋",
+    "desc": "365-day riyaz planner, goals, exams, and performance prep.",
+    "chapterRange": [119, 125]
+  }
+]

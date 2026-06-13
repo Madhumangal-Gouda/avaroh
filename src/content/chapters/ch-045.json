@@ -1,0 +1,122 @@
+{
+  "id": "ch-045",
+  "partId": "part-05",
+  "number": 45,
+  "type": "raga",
+  "title": "Raga Hindol",
+  "duration": "28 min",
+  "icon": "🎠",
+  "tags": [
+    "raga",
+    "hindol",
+    "kalyan"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Hindol** — Thaat **Kalyan** · Audav–Audav\n\nHindol means 'swing' — associated with Krishna on the swing. Pentatonic Kalyan raga omitting Ga and Ni.\n\n**Thaat chapter:** Part IV Ch 20 (Kalyan)\n\n{{illustration:raga-card:Hindol}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** Tivra Ma; omits Ga and Ni\n\n**Aroha:**\n~~S R M' P D Ṡ~~\n\n**Avaroha:**\n~~Ṡ D P M' R S~~\n\n**Pakad:**\n~~M' P D — P M' R S~~\n\n**Vadi:** Ma · **Samvadi:** Sa"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Morning\n**Season:** Spring\n**Rasa / mood:** Shringara — swinging joy\n\n**Chalan (movement rules):**\nSwinging M' P D motif. Light, joyful morning raga. No Ga or Ni."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~M' P D — swing cell~~\n• ~~P M' R S — descent~~\n• ~~R M' P D Ṡ — ascent~~\n\n**Sargam line:**\n~~S R M' P D Ṡ | Ṡ D P M' R S~~"
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Playful morning taans on M' P D.\n\n**Raga-specific alankars:**\n• ~~M' P D | P D Ṡ | D P M' R S~~\n\n**Studio:** Set tanpura Sa — Kalyan pentatonic — M' P D swing; no Ga/Ni."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Using Ga or Ni\n• Heavy treatment\n• Confusing with Bhoopali\n\n**Practice routine:**\n• 10 min: M' P D swing drill\n• Compare with Yaman (7 notes vs 5)\n• Spring morning riyaz"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Hindol** — Pandit Jasraj · Swinging M' P D\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Hindol belongs to thaat:",
+      "options": [
+        "Kalyan",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Hindol vadi is:",
+      "options": [
+        "Ma",
+        "Sa",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Hindol pakad includes:",
+      "options": [
+        "M' P D",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Hindol omits:",
+      "options": [
+        "Re and Dha",
+        "Ga and Ni",
+        "Ma and Pa",
+        "Sa and Pa"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Hindol",
+    "thaat": "Kalyan",
+    "time": "Morning",
+    "mood": "Shringara — swinging joy",
+    "season": "Spring",
+    "aroha": "S R M' P D Ṡ",
+    "avaroha": "Ṡ D P M' R S",
+    "pakad": "M' P D — P M' R S",
+    "vadi": "Ma",
+    "samvadi": "Sa"
+  },
+  "listening": [
+    {
+      "title": "Raga Hindol",
+      "artist": "Pandit Jasraj",
+      "notes": "Swinging M' P D"
+    }
+  ]
+}

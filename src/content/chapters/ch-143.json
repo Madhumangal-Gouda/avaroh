@@ -1,0 +1,55 @@
+{
+  "id": "ch-143",
+  "partId": "part-01",
+  "number": 143,
+  "legacyLessonId": 26,
+  "type": "lesson",
+  "title": "Active Shravan — How to Listen",
+  "duration": "12 min",
+  "icon": "🎧",
+  "tags": [
+    "legacy",
+    "shravan"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Shravan** is not passive background music. It is disciplined, attentive listening — the first skill of every classical musician.\n\n**How to listen actively:**\n1. Use good headphones or quiet room\n2. Listen to ONE raga for 15 minutes without switching\n3. Try to identify Sa — the drone reference\n4. Notice meend (glides) — where does the singer slide between notes?\n5. Notice which notes feel emotional vs neutral\n\n**Exercise today:**\nListen to Pandit Bhimsen Joshi — Raga Yaman (any 10 min clip). Count how many times you hear the pakad N R G M D.\n\n**Keep a listening log** in your Recordings notes — date, artist, raga, one thing you learned."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Shravan means:",
+      "options": [
+        "Singing scales",
+        "Active deep listening",
+        "Playing tabla",
+        "Writing notation"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "When listening, you should try to identify:",
+      "options": [
+        "The tabla player",
+        "Sa and key phrases",
+        "The audience",
+        "Only the lyrics"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Best practice for shravan is:",
+      "options": [
+        "Switch ragas every minute",
+        "One raga, full attention",
+        "Only while doing chores",
+        "Only live concerts"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

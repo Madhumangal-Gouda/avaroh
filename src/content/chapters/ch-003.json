@@ -1,0 +1,36 @@
+{
+  "id": "ch-003",
+  "partId": "part-01",
+  "number": 3,
+  "type": "lesson",
+  "title": "Sound — Naad",
+  "duration": "15 min",
+  "icon": "🔊",
+  "tags": ["physics", "naad"],
+  "sections": [
+    {
+      "id": "naad",
+      "title": "What is Naad?",
+      "content": "**Naad** (नाद) means sound — the raw material of music.\n\nIndian philosophy distinguishes:\n• **Ahata Naad** — struck sound (plucked string, voice, struck tabla)\n• **Anahata Naad** — unstruck, inner sound (meditative concept)\n\nFor riyaz we work with **ahata naad** — audible, produced sound.\n\n**Musical vs non-musical sound:**\n• **Musical (Naad)** — steady pitch, pleasant tone, usable in raga\n• **Noise (Nirnaad / Ashabda)** — random, harsh, no fixed pitch"
+    },
+    {
+      "id": "physics",
+      "title": "Pitch, Frequency & Tone",
+      "content": "**Frequency** — how many vibrations per second (Hz). Higher frequency = higher pitch.\n\n**Amplitude** — how loud (volume). Not the same as pitch.\n\n**Resonance** — how the body and room amplify certain frequencies. Good singers use chest, head, and mask resonance.\n\n{{illustration:sound-wave}}\n\n**In your riyaz:** When you hum Sa with the tanpura, you match **frequency** (pitch) and **tone quality** (shruti shuddhi). A wavering pitch is not yet musical naad."
+    },
+    {
+      "id": "practice",
+      "title": "Try It — Pitch Lab",
+      "content": "> **Try it:** Open **Studio → Pitch Lab**. Hum Sa steadily. Watch the swara name stabilize. This is training your ear to recognize musical naad.\n\n**Exercise (5 min):**\n1. Start tanpura on your Sa\n2. Hum Sa for 30 seconds — no vibrato, no sliding\n3. Switch to Pa — same steadiness\n4. Rest 10 seconds between notes\n\n**Common mistake:** Confusing loudness with pitch. Sing softly but in tune — masters practice at low volume for hours."
+    }
+  ],
+  "quiz": [
+    { "q": "'Naad' means:", "options": ["Silence", "Sound", "Rhythm", "Emotion"], "correct": 1 },
+    { "q": "Ahata naad is:", "options": ["Inner meditation only", "Audible, produced sound", "A type of raga", "Tabla bol"], "correct": 1 },
+    { "q": "Higher musical pitch means:", "options": ["Louder volume", "Higher frequency", "Longer duration", "More rhythm"], "correct": 1 },
+    { "q": "Musical naad has:", "options": ["Random pitch", "Steady pitch and tone", "No resonance", "Only percussion"], "correct": 1 },
+    { "q": "Pitch Lab in this app helps you train:", "options": ["Tabla speed", "Pitch matching", "Lyrics memory", "Dance steps"], "correct": 1 }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

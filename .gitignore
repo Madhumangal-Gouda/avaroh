@@ -6,6 +6,8 @@ out
 sangeet-guru-release.keystore
 android/keystore.properties
 android/local.properties
+publish Script/builds/**/*.apk
+*.apk
 *.pem
 .env*.local
 npm-debug.log*

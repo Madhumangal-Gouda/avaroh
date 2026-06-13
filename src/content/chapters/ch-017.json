@@ -1,0 +1,36 @@
+{
+  "id": "ch-017",
+  "partId": "part-03",
+  "number": 17,
+  "type": "lesson",
+  "title": "Ear Training — Shruti & Swara",
+  "duration": "24 min",
+  "icon": "👂",
+  "tags": ["ear", "shruti", "riyaz"],
+  "sections": [
+    {
+      "id": "shruti",
+      "title": "Shruti Discrimination",
+      "content": "**Shravan** (listening) is the first stage of learning — before you sing, you must **hear**.\n\n**Shruti discrimination** means telling notes apart by pitch, not by name memory:\n• Is this Re or Ga?\n• Is my Sa matching the tanpura or drifting sharp?\n\n**Train daily:** 5 minutes of listening-only before singing. Close eyes. Tanpura on.\n\n**Levels in this module:**\n1. **Sa–Pa** — five shuddha swaras; largest intervals first\n2. **Full saptak** — add Dha, Ni, taar Sa\n3. **Raga hints** — pakad, time, mood clues (reading the tradition's ear)\n\n> **Try it:** Studio → Pitch Lab after ear rounds — confirm what you heard with the mic."
+    },
+    {
+      "id": "swara",
+      "title": "Swara Recognition",
+      "content": "**How to listen:**\n• **Sa** — home base; should feel resolved with tanpura\n• **Pa** — perfect fifth; strong, stable\n• **Ma** — between Pa and Ga; common confusion with Ga at first\n• **Re / Ga** — smaller interval; needs more reps\n\n**Interval tips:**\n• Sa→Pa is widest in level 1 — learn this anchor first\n• Sa→Ma vs Sa→Ga — hum both slowly with meend\n• Do not name notes until you **hear** the change\n\n**Common mistake:** Guessing from visual notation without listening. This module plays **audio only** for swara levels — no cheating."
+    },
+    {
+      "id": "practice",
+      "title": "Ear Training Practice",
+      "content": "Scores save on this device. Aim for 80%+ on Level 1 before moving to Level 2.\n\n{{widget:ear-training}}\n\n**Daily:** 10 questions after warm-up (Ch 16) or as Riyaz step 5 shravan substitute."
+    }
+  ],
+  "quiz": [
+    { "q": "Shruti discrimination means:", "options": ["Reading notation fast", "Hearing pitch differences", "Clapping tala", "Memorizing lyrics"], "correct": 1 },
+    { "q": "Ear training Level 1 uses swaras:", "options": ["Sa through Pa (5 notes)", "Only komal swaras", "All 22 shrutis", "Tabla bols"], "correct": 0 },
+    { "q": "Before singing, listening practice should:", "options": ["Be skipped", "Come first (shravan)", "Replace tanpura", "Use only recordings"], "correct": 1 },
+    { "q": "Sa and Pa together are useful because:", "options": ["They are the same note", "Pa is a strong fifth anchor from Sa", "They are komal", "They skip Ma"], "correct": 1 },
+    { "q": "Ear training scores in this app are stored:", "options": ["On Google servers", "Locally on your device", "In lesson JSON", "Only during session"], "correct": 1 }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

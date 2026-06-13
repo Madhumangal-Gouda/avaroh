@@ -1,0 +1,55 @@
+{
+  "id": "ch-153",
+  "partId": "part-11",
+  "number": 153,
+  "legacyLessonId": 2,
+  "type": "lesson",
+  "title": "The Guru-Shishya Tradition",
+  "duration": "10 min",
+  "icon": "🙏",
+  "tags": [
+    "legacy",
+    "gharana"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "The **Guru-Shishya Parampara** (गुरु-शिष्य परम्परा) is the sacred teacher-student lineage at the heart of Indian Classical Music.\n\nKnowledge is passed directly, person to person, through years of close association. This is why great musicians speak of their gharana (घराना) — their school and lineage — with deep pride.\n\n**Famous Gharanas (schools):**\n• **Kirana Gharana** — Known for slow, meditative alap, sustained notes, emotional depth. Founded by Ustad Abdul Karim Khan. Famous exponents: Pandit Bhimsen Joshi, Gangubai Hangal.\n• **Jaipur-Atrauli Gharana** — Complex taans, strong rhythmic sense. Alladiya Khan's lineage. Kesarbai Kerkar is iconic.\n• **Agra Gharana** — Powerful voice, strong nom-tom alap. Faiyaz Khan is legendary.\n• **Gwalior Gharana** — The oldest. Clear, balanced style. Pure classical. Miyan Tansen's lineage.\n\n**What this means for you as a student:**\nYou must listen deeply. Before you sing, you must hear — hundreds of hours. Your ears must be trained before your voice can follow. This is called **Shravan** (श्रवण).\n\n**Recommended listening today:**\n• Pandit Bhimsen Joshi — Raga Puriya Dhanashri\n• Ustad Rashid Khan — Raga Yaman\n• Kishori Amonkar — Raga Bhairavi"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What does 'Gharana' mean?",
+      "options": [
+        "A type of Raga",
+        "A school/lineage of music",
+        "A rhythmic pattern",
+        "A type of composition"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Which is the oldest Gharana?",
+      "options": [
+        "Kirana",
+        "Jaipur",
+        "Agra",
+        "Gwalior"
+      ],
+      "correct": 3
+    },
+    {
+      "q": "'Shravan' in music means:",
+      "options": [
+        "Singing",
+        "Playing tabla",
+        "Deep listening",
+        "Composing"
+      ],
+      "correct": 2
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

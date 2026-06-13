@@ -1,0 +1,66 @@
+[
+  {
+    "category": "raga",
+    "raga": "Yaman",
+    "thaat": "Kalyan",
+    "taal": "Teentaal / Ektaal",
+    "items": [
+      { "title": "Classical Khayal in Yaman", "artist": "Pandit Jasraj / Ustad Rashid Khan", "type": "Khayal", "note": "The gold standard for learning evening raga Yaman — vilambit then drut." },
+      { "title": "Om Jai Jagdish Hare (devotional)", "artist": "Various", "type": "Bhajan", "note": "Popular bhajan often sung in Yaman ang — good beginner listening." }
+    ]
+  },
+  {
+    "category": "raga",
+    "raga": "Bhairav",
+    "thaat": "Bhairav",
+    "taal": "Teentaal / Ektaal",
+    "items": [
+      { "title": "Raga Bhairav — Vocal", "artist": "Pandit Bhimsen Joshi", "type": "Khayal", "note": "Dawn raga — listen for andolan on komal Re and Dha." }
+    ]
+  },
+  {
+    "category": "raga",
+    "raga": "Bhairavi",
+    "thaat": "Bhairavi",
+    "taal": "Teentaal / Keherwa",
+    "items": [
+      { "title": "Concert closing Bhairavi", "artist": "Any major vocalist", "type": "Khayal / Thumri", "note": "Traditionally ends concerts — warm, farewell mood." }
+    ]
+  },
+  {
+    "category": "raga",
+    "raga": "Desh",
+    "thaat": "Khamaj",
+    "taal": "Keherwa / Teentaal",
+    "items": [
+      { "title": "Vande Mataram", "artist": "Classical / patriotic", "type": "Composition", "note": "National song set in Raga Desh — monsoon, longing rasa." }
+    ]
+  },
+  {
+    "category": "raga",
+    "raga": "Bhoopali",
+    "thaat": "Bilawal (pentatonic)",
+    "taal": "Teentaal",
+    "items": [
+      { "title": "Raga Bhoopali", "artist": "Pandit Hariprasad Chaurasia", "type": "Alap + composition", "note": "5-note raga — perfect for pitch purity practice." }
+    ]
+  },
+  {
+    "category": "taal",
+    "raga": "Any",
+    "thaat": "—",
+    "taal": "Teentaal (16 beats)",
+    "items": [
+      { "title": "Most Khayal bandishes", "artist": "All gharanas", "type": "Khayal", "note": "Default tala for Hindustani vocal — clap 1,5,13 wave 9." }
+    ]
+  },
+  {
+    "category": "taal",
+    "raga": "Any",
+    "thaat": "—",
+    "taal": "Keherwa (8 beats)",
+    "items": [
+      { "title": "Bhajans & film semi-classical", "artist": "Various", "type": "Bhajan", "note": "Most popular bhajans — Dha Ge Na Ti | Na Ka Dhi Na." }
+    ]
+  }
+]

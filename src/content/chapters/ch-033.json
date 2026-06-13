@@ -1,0 +1,137 @@
+{
+  "id": "ch-033",
+  "partId": "part-05",
+  "number": 33,
+  "type": "raga",
+  "title": "Raga Desh",
+  "duration": "28 min",
+  "icon": "🌧️",
+  "tags": [
+    "raga",
+    "desh",
+    "khamaj"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Desh** — Thaat **Khamaj** · Audav–Sampoorna\n\nDesh is India's monsoon raga — Vande Mataram is set in Desh ang. Light, playful movement; the M P N leap is unmistakable.\n\n**Thaat chapter:** Part IV Ch 21 (Khamaj)\n\n{{illustration:raga-card:Desh}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** Komal Ni in descent (both Ni used)\n\n**Aroha:**\n~~S R M P N Ṡ~~\n\n**Avaroha:**\n~~Ṡ N D P M G R S~~\n\n**Pakad:**\n~~R M P — N D P — M G R S~~\n\n**Vadi:** Re · **Samvadi:** Pa"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Late night, 9 PM–midnight\n**Season:** Monsoon (Varsha)\n**Rasa / mood:** Shringara — joy, reunion\n\n**Chalan (movement rules):**\nSkip Ga in ascent. Both shuddha and komal Ni appear — komal Ni in descent. Dance-like, not heavy."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~R M P N Ṡ — characteristic leap~~\n• ~~N D P M G R S — folk descent~~\n• ~~R M P — pakad cell~~\n\n**Sargam line:**\n~~S R M P N Ṡ | Ṡ N D P M G R S~~"
+    },
+    {
+      "id": "bandish",
+      "title": "Bandish",
+      "content": "**Taal:** Keherwa\n\n**Sthayi:**\n~~R M P N — D P M G R S~~\n\n**Antara:**\n~~Ṡ N D P — M G R S~~\n\n> Study slowly with tanpura before adding tabla. Landing on Sam is part of the bandish discipline."
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Light drut taans on R M P N — monsoon joy, not weight.\n\n**Raga-specific alankars:**\n• ~~R M P | M P N | N D P — pakad cells~~\n• ~~S R M P N Ṡ — ascent practice~~\n\n**Studio:** Set tanpura Sa — Khamaj ang — komal Ni pull in descent; Re vadi."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Singing Desh slowly like Bhairav\n• Missing M P N leap\n• Using only komal Ni\n\n**Practice routine:**\n• 10 min: Khamaj thaat (Part IV Ch 21)\n• 10 min: M P N leap drill\n• Listen to monsoon bandishes"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Desh** — Pandit Bhimsen Joshi · Monsoon khayal\n• **Vande Mataram** — Classical arr. · National song in Desh ang\n• **Raga Desh** — Girija Devi · Thumri lightness\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Desh belongs to thaat:",
+      "options": [
+        "Khamaj",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Desh vadi is:",
+      "options": [
+        "Re",
+        "Pa",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Desh pakad includes:",
+      "options": [
+        "R M P",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Desh is associated with:",
+      "options": [
+        "Winter",
+        "Monsoon",
+        "Dawn only",
+        "Midnight terror"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Desh",
+    "thaat": "Khamaj",
+    "time": "Late night, 9 PM–midnight",
+    "mood": "Shringara — joy, reunion",
+    "season": "Monsoon (Varsha)",
+    "aroha": "S R M P N Ṡ",
+    "avaroha": "Ṡ N D P M G R S",
+    "pakad": "R M P — N D P — M G R S",
+    "vadi": "Re",
+    "samvadi": "Pa"
+  },
+  "listening": [
+    {
+      "title": "Raga Desh",
+      "artist": "Pandit Bhimsen Joshi",
+      "notes": "Monsoon khayal"
+    },
+    {
+      "title": "Vande Mataram",
+      "artist": "Classical arr.",
+      "notes": "National song in Desh ang"
+    },
+    {
+      "title": "Raga Desh",
+      "artist": "Girija Devi",
+      "notes": "Thumri lightness"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "ch-072",
+  "partId": "part-07",
+  "number": 72,
+  "type": "lesson",
+  "title": "Gamak",
+  "duration": "22 min",
+  "icon": "〰️",
+  "tags": [
+    "ornament",
+    "gamak"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Gamak** (गमक) is rapid oscillation around a swara — intensity and ornament density."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Technique:** Faster than andolan; used in drut taans and certain gharana styles.\n\n**Context:** Kirana and Jaipur styles use gamak prominently. Begin after meend is stable."
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "content": "**Exercises:**\n• Practice gamak on Sa only — 2 min\n• Compare gamak vs andolan on komal Re in Bhairav\n\n{{widget:ornament-drill:gamak}}"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Gamak is:",
+      "options": [
+        "Slow glide",
+        "Rapid oscillation",
+        "Grace note",
+        "Rest"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

@@ -1,0 +1,137 @@
+{
+  "id": "ch-031",
+  "partId": "part-05",
+  "number": 31,
+  "type": "raga",
+  "title": "Raga Bhairavi",
+  "duration": "28 min",
+  "icon": "🌙",
+  "tags": [
+    "raga",
+    "bhairavi",
+    "bhairavi"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Bhairavi** — Thaat **Bhairavi** · Sampoorna–Sampoorna (flexible)\n\nBhairavi traditionally closes Hindustani concerts. Its four komal swaras create warmth without despair — thumri, dadra, and bhajan traditions draw heavily from it.\n\n**Thaat chapter:** Part IV Ch 27 (Bhairavi)\n\n{{illustration:raga-card:Bhairavi}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** Komal Re, Ga, Dha, Ni\n\n**Aroha:**\n~~S r g M P d n Ṡ~~\n\n**Avaroha:**\n~~Ṡ n d P M g r S~~\n\n**Pakad:**\n~~M g r S~~\n\n**Vadi:** Ma · **Samvadi:** Sa"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Morning (also concert finale any time)\n**Season:** All seasons\n**Rasa / mood:** Karuna — tender farewell\n\n**Chalan (movement rules):**\nFlexible raga — all komal swaras colour every phrase. Vilambit always. Ma–g–r–S is the heart. Meend between komal notes defines expression."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~M g r S — opening pakad~~\n• ~~P d n Ṡ — gentle ascent~~\n• ~~n d P M g r S — full descent~~\n\n**Sargam line:**\n~~S r g M P d n Ṡ | Ṡ n d P M g r S~~"
+    },
+    {
+      "id": "bandish",
+      "title": "Bandish",
+      "content": "**Taal:** Teentaal\n\n**Sthayi:**\n~~M g r S — P d n S~~\n\n**Antara:**\n~~g M P d — n d P M g r S~~\n\n> Study slowly with tanpura before adding tabla. Landing on Sam is part of the bandish discipline."
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Light, singing taans — never aggressive. Return to Ma vadi often.\n\n**Raga-specific alankars:**\n• ~~M g r S | g M P | P d n — descending cells~~\n• ~~S r g M P d n Ṡ — vilambit only~~\n\n**Studio:** Set tanpura Sa — Four komal swaras — stay soft; Ma is vadi, resolve to Sa."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Rushing Bhairavi\n• Making it sound 'depressing' instead of compassionate\n• Ignoring komal Ga colour\n\n**Practice routine:**\n• 15 min: Bhairavi thaat (Part IV Ch 27)\n• 10 min: M g r S with meend\n• End weekly riyaz with 5 min Bhairavi alap"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Bhairavi** — Girija Devi · Thumri ang in Bhairavi\n• **Raga Bhairavi** — Pandit Jasraj · Concert closing style\n• **Raga Bhairavi** — Siddheshwari Devi · Semi-classical depth\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Bhairavi belongs to thaat:",
+      "options": [
+        "Bhairavi",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Bhairavi vadi is:",
+      "options": [
+        "Ma",
+        "Sa",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Bhairavi pakad includes:",
+      "options": [
+        "M g r S",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Bhairavi uses how many komal swaras?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Bhairavi",
+    "thaat": "Bhairavi",
+    "time": "Morning (also concert finale any time)",
+    "mood": "Karuna — tender farewell",
+    "season": "All seasons",
+    "aroha": "S r g M P d n Ṡ",
+    "avaroha": "Ṡ n d P M g r S",
+    "pakad": "M g r S",
+    "vadi": "Ma",
+    "samvadi": "Sa"
+  },
+  "listening": [
+    {
+      "title": "Raga Bhairavi",
+      "artist": "Girija Devi",
+      "notes": "Thumri ang in Bhairavi"
+    },
+    {
+      "title": "Raga Bhairavi",
+      "artist": "Pandit Jasraj",
+      "notes": "Concert closing style"
+    },
+    {
+      "title": "Raga Bhairavi",
+      "artist": "Siddheshwari Devi",
+      "notes": "Semi-classical depth"
+    }
+  ]
+}

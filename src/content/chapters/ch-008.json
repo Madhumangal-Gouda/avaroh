@@ -1,0 +1,36 @@
+{
+  "id": "ch-008",
+  "partId": "part-02",
+  "number": 8,
+  "type": "lesson",
+  "title": "Raga — Melodic Framework",
+  "duration": "26 min",
+  "icon": "🌿",
+  "tags": ["raga", "theory"],
+  "sections": [
+    {
+      "id": "definition",
+      "title": "What is a Raga?",
+      "content": "A **Raga** (राग) is not a scale — it is a **living melodic personality** with rules, emotion, and time.\n\n**Defining elements:**\n• **Aroha** (आरोह) — ascending permitted notes\n• **Avaroha** (अवरोह) — descending (often different from aroha!)\n• **Pakad** (पकड़) — signature phrase that identifies the raga\n• **Vadi** — king note (most emphasized)\n• **Samvadi** — queen note (second in importance)\n• **Anuvadi** — supporting notes\n• **Vivadi** — forbidden notes"
+    },
+    {
+      "id": "structure",
+      "title": "Jati, Time & Mood",
+      "content": "**Jati** — note count in aroha/avaroha:\n• **Audav** — 5 notes\n• **Shadav** — 6 notes\n• **Sampoorna** — all 7\n\n**Time theory:** Many ragas have prescribed times (e.g. Yaman at dusk, Bhairav at dawn). The raga's rasa matches the atmosphere of that hour.\n\n**Rasa link:** Every raga evokes emotion. See **Part I — Rasa** (ch-105). Masters say: *Pehle Rasa, phir Raga*.\n\n**Raga vs Western scale:** A scale lists notes. A raga adds ornament rules, forbidden phrases, pakad, vadi/samvadi, time, and rasa."
+    },
+    {
+      "id": "practice",
+      "title": "How to Learn a Raga",
+      "content": "1. Learn the thaat sargam slowly\n2. Memorize the **pakad** — sing it 50 times\n3. Identify **vadi/samvadi** by listening to masters\n4. Practice alap without tabla first\n5. Add teentaal bandish only when pitch is stable\n\n> **Next:** Part V dives deep into individual ragas (Yaman, Bhairav, …)."
+    }
+  ],
+  "quiz": [
+    { "q": "The 'Pakad' of a raga is:", "options": ["Ascending scale", "Signature identifying phrase", "King note", "Rhythmic cycle"], "correct": 1 },
+    { "q": "'Vadi' means:", "options": ["Forbidden note", "King/most important note", "Descending scale", "Time of day"], "correct": 1 },
+    { "q": "An Audav raga has:", "options": ["7 notes", "6 notes", "5 notes", "4 notes"], "correct": 2 },
+    { "q": "Aroha and avaroha are often:", "options": ["Identical", "Different", "Always absent", "Only for tabla"], "correct": 1 },
+    { "q": "A raga differs from a scale because it includes:", "options": ["Only pitch names", "Rules, pakad, rasa, and time", "Western harmony", "Fixed 440 Hz"], "correct": 1 }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

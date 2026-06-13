@@ -1,0 +1,132 @@
+{
+  "id": "ch-042",
+  "partId": "part-05",
+  "number": 42,
+  "type": "raga",
+  "title": "Raga Todi",
+  "duration": "28 min",
+  "icon": "🎭",
+  "tags": [
+    "raga",
+    "todi",
+    "todi"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Todi** — Thaat **Todi** · Sampoorna–Sampoorna\n\nMiyan ki Todi is the crown of morning ragas — dense microtonal shading, andolan on r and g, tivra Ma isolated from komal Ga.\n\n**Thaat chapter:** Part IV Ch 28 (Todi)\n\n{{illustration:raga-card:Todi}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** Komal Re, Ga, Dha + tivra Ma\n\n**Aroha:**\n~~S r g M' P d N Ṡ~~\n\n**Avaroha:**\n~~Ṡ N d P M' g r S~~\n\n**Pakad:**\n~~r g M' — d N r S~~\n\n**Vadi:** Dha · **Samvadi:** Ga"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Morning, 9 AM–12 PM\n**Season:** All seasons\n**Rasa / mood:** Karuna, Shanta — guru gravity\n\n**Chalan (movement rules):**\nAndolan on komal Re and Ga. Never flat komal notes. Tivra Ma must not blur into komal Ga. Most serious morning raga."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~r g M' — Todi opening~~\n• ~~d N r S — resolve phrase~~\n• ~~M' P d N — ascent zone~~\n\n**Sargam line:**\n~~S r g M' P d N Ṡ | Ṡ N d P M' g r S — vilambit only~~"
+    },
+    {
+      "id": "bandish",
+      "title": "Bandish",
+      "content": "**Taal:** Teentaal\n\n**Sthayi:**\n~~r g M' P — d N r S~~\n\n**Antara:**\n~~M' P d N — d P M' g r S~~\n\n> Study slowly with tanpura before adding tabla. Landing on Sam is part of the bandish discipline."
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Advanced — andolan must persist in taans.\n\n**Raga-specific alankars:**\n• ~~r g M' | M' P d | d N r S — Todi cells~~\n\n**Studio:** Set tanpura Sa — Todi thaat morning — andolan on r, g; Dha vadi."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Flat komal Re/Ga\n• Confusing tivra Ma with komal Ga\n• Rushing morning alap\n\n**Practice routine:**\n• 20 min: Todi thaat (Part IV Ch 28)\n• 10 min: r g M' andolan\n• Morning riyaz only"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Todi** — Ustad Amir Khan · Morning gravity\n• **Raga Miyan ki Todi** — Pandit Bhimsen Joshi · Andolan reference\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Todi belongs to thaat:",
+      "options": [
+        "Todi",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Todi vadi is:",
+      "options": [
+        "Dha",
+        "Ga",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Todi pakad includes:",
+      "options": [
+        "r g M'",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Todi combines:",
+      "options": [
+        "All shuddha",
+        "Komal r,g,d and tivra Ma",
+        "Komal Ni only",
+        "No Pa ever"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Todi",
+    "thaat": "Todi",
+    "time": "Morning, 9 AM–12 PM",
+    "mood": "Karuna, Shanta — guru gravity",
+    "season": "All seasons",
+    "aroha": "S r g M' P d N Ṡ",
+    "avaroha": "Ṡ N d P M' g r S",
+    "pakad": "r g M' — d N r S",
+    "vadi": "Dha",
+    "samvadi": "Ga"
+  },
+  "listening": [
+    {
+      "title": "Raga Todi",
+      "artist": "Ustad Amir Khan",
+      "notes": "Morning gravity"
+    },
+    {
+      "title": "Raga Miyan ki Todi",
+      "artist": "Pandit Bhimsen Joshi",
+      "notes": "Andolan reference"
+    }
+  ]
+}

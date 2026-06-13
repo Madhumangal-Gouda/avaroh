@@ -1,0 +1,132 @@
+{
+  "id": "ch-040",
+  "partId": "part-05",
+  "number": 40,
+  "type": "raga",
+  "title": "Raga Marwa",
+  "duration": "28 min",
+  "icon": "🔥",
+  "tags": [
+    "raga",
+    "marwa",
+    "marwa"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction & History",
+      "content": "**Raga Marwa** — Thaat **Marwa** · Sampoorna–Sampoorna (no Pa)\n\nMarwa's intensity comes from komal Re against tivra Ma without Pa as anchor. One of the most austere ragas.\n\n**Thaat chapter:** Part IV Ch 24 (Marwa)\n\n{{illustration:raga-card:Marwa}}"
+    },
+    {
+      "id": "scale",
+      "title": "Aaroh & Avaroh",
+      "content": "**Vikrit swaras:** Komal Re, tivra Ma\n\n**Aroha:**\n~~S r G M' D N Ṡ~~\n\n**Avaroha:**\n~~Ṡ N D M' G r S~~\n\n**Pakad:**\n~~r N D M' — G r S~~\n\n**Vadi:** Re · **Samvadi:** Ni"
+    },
+    {
+      "id": "context",
+      "title": "Time, Season & Mood",
+      "content": "**Time:** Late afternoon / sunset\n**Season:** All seasons\n**Rasa / mood:** Veera, Shanta — austere fire\n\n**Chalan (movement rules):**\nNo Pa in performance. r N D M' is the signature zone. Slow, intense meend from r to M'."
+    },
+    {
+      "id": "alap",
+      "title": "Chalan & Alap Phrases",
+      "content": "**Alap phrases to practice (vilambit, tanpura on):**\n• ~~r N D M' — fire phrase~~\n• ~~G r S — mandra resolve~~\n• ~~M' D N Ṡ — ascent without Pa~~\n\n**Sargam line:**\n~~S r G M' D N Ṡ | Ṡ N D M' G r S — no Pa~~"
+    },
+    {
+      "id": "bandish",
+      "title": "Bandish",
+      "content": "**Taal:** Teentaal\n\n**Sthayi:**\n~~r N D M' — G r S~~\n\n**Antara:**\n~~M' D N Ṡ — N D M' G r S~~\n\n> Study slowly with tanpura before adding tabla. Landing on Sam is part of the bandish discipline."
+    },
+    {
+      "id": "taans",
+      "title": "Taans & Ornament",
+      "content": "**Taans:** Intense slow taans on r N D M' — never casual.\n\n**Raga-specific alankars:**\n• ~~r G M' | M' D N | r N D M' — no Pa~~\n\n**Studio:** Set tanpura Sa — No Pa — komal Re vs tivra Ma tension; Re vadi."
+    },
+    {
+      "id": "mistakes",
+      "title": "Common Mistakes",
+      "content": "• Using Pa\n• Weak komal Re intonation\n• Light treatment — Marwa is serious\n\n**Practice routine:**\n• 15 min: Marwa thaat (Part IV Ch 24) — no Pa\n• 10 min: r N D M' drill\n• Afternoon riyaz"
+    },
+    {
+      "id": "listening",
+      "title": "Listening & Riyaz",
+      "content": "**Recommended recordings:**\n• **Raga Marwa** — Pandit Kumar Gandharva · Austere intensity\n• **Raga Marwa** — Ustad Amir Khan · Vilambit fire\n\n> Active shravan (Part I Ch 4): listen for pakad, vadi emphasis, and time-appropriate mood before imitating."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Raga Marwa belongs to thaat:",
+      "options": [
+        "Marwa",
+        "Bilawal",
+        "Kafi",
+        "Marwa"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Marwa vadi is:",
+      "options": [
+        "Re",
+        "Ni",
+        "Pa only",
+        "Sa only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Marwa pakad includes:",
+      "options": [
+        "r N D M'",
+        "S R G M P only",
+        "Only komal Re",
+        "No pakad"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Marwa is typically sung without:",
+      "options": [
+        "Sa",
+        "Pa",
+        "Ni",
+        "Re"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Before raga riyaz you should:",
+      "options": [
+        "Skip tanpura",
+        "Warm up sargam with tanpura",
+        "Only read theory",
+        "Sing fastest taan first"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": {
+    "name": "Marwa",
+    "thaat": "Marwa",
+    "time": "Late afternoon / sunset",
+    "mood": "Veera, Shanta — austere fire",
+    "season": "All seasons",
+    "aroha": "S r G M' D N Ṡ",
+    "avaroha": "Ṡ N D M' G r S",
+    "pakad": "r N D M' — G r S",
+    "vadi": "Re",
+    "samvadi": "Ni"
+  },
+  "listening": [
+    {
+      "title": "Raga Marwa",
+      "artist": "Pandit Kumar Gandharva",
+      "notes": "Austere intensity"
+    },
+    {
+      "title": "Raga Marwa",
+      "artist": "Ustad Amir Khan",
+      "notes": "Vilambit fire"
+    }
+  ]
+}

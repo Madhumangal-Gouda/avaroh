@@ -1,0 +1,36 @@
+{
+  "id": "ch-015",
+  "partId": "part-03",
+  "number": 15,
+  "type": "lesson",
+  "title": "Palte — Speed & Agility",
+  "duration": "22 min",
+  "icon": "🔄",
+  "tags": ["riyaz", "palta"],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "What Are Palte?",
+      "content": "**Palta** (पलटा, also *paltaa*) — literally \"turning back\" — are **faster sargam patterns** that pivot on each swara before moving on.\n\n**Palta vs alankar vs taan:**\n• **Alankar** — slow, linear or grouped cells; pitch training first\n• **Palta** — moderate speed; each cell returns to the starting note (… G R S)\n• **Taan** — fast improvisation in raga; comes much later\n\n**Bridge role:** Palte connect steady alankars to the agility you need for khayal. Do not skip them.\n\n> **Supplementary:** Legacy lesson **Paltaas — Scale Patterns in Speed** (ch-027) has the classic Bilawal line to copy."
+    },
+    {
+      "id": "method",
+      "title": "Practice Method",
+      "content": "**Classic Bilawal ascending palta:**\nS R G R S | R G M G R | G M P M G | M P D P M | P D N D P | D N S N D |\n\n**Rules:**\n• Always with tanpura — no exceptions\n• Start so slow that **every** note is shruti-shuddh\n• Speed is **earned** — if pitch breaks, slow down immediately\n• One thaat at a time before mixing komal/tivra thaats\n\n**Daily riyaz slot:** 5 minutes of palte **after** sargam in your 20-min plan (Riyaz tab step 3 can be palta instead of alankar once alankars are stable).\n\n**Progression:**\n1. Bilawal only · 60–72 BPM · 2 weeks\n2. Thaat-specific palte (Kalyan, Bhairav…) · 80 BPM\n3. Raga-linked palte when you know that raga's pakad"
+    },
+    {
+      "id": "player",
+      "title": "Palta Player",
+      "content": "Filter by **thaat** and level. Cells show the pivot pattern; highlighted swara follows BPM.\n\n{{widget:palta-player}}\n\n**Common mistake:** Chasing BPM before cells are clean. Masters practice palte at vilambit speed for months."
+    }
+  ],
+  "quiz": [
+    { "q": "Palte are:", "options": ["Tabla bols", "Faster pivoting sargam patterns", "Raga names", "Drone settings"], "correct": 1 },
+    { "q": "When pitch breaks during palte you should:", "options": ["Sing louder", "Slow down immediately", "Skip notes", "Change raga"], "correct": 1 },
+    { "q": "Palte should always be practiced:", "options": ["Without tanpura", "With tanpura", "Only at night", "Taar saptak only"], "correct": 1 },
+    { "q": "Palte sit between:", "options": ["Shruti and tanpura", "Alankar and taan", "Tala and laya", "Thaat and rasa"], "correct": 1 },
+    { "q": "A typical daily palta slot is about:", "options": ["30 sec", "5 min after sargam", "1 hour", "Only on weekends"], "correct": 1 }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

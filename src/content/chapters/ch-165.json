@@ -1,0 +1,55 @@
+{
+  "id": "ch-165",
+  "partId": "part-05",
+  "number": 165,
+  "legacyLessonId": 17,
+  "type": "lesson",
+  "title": "Raga Bhimpalasi — Afternoon Longing",
+  "duration": "28 min",
+  "icon": "☀️",
+  "tags": [
+    "legacy",
+    "raga"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Raga Bhimpalasi** (राग भीमपलासी) is one of the most melodically satisfying Ragas to sing. Its combination of pentatonic ascent and full descent creates a unique emotional arc.\n\n**Thaat:** Kafi\n**Time:** Afternoon, 12–3 PM\n**Rasa:** Shringara and Karuna (longing, tenderness)\n\n**Notes:** Komal Ga, Shuddha Ma, Shuddha Pa, Komal Ni (Re and Dha omitted in ascent)\n\n**Aroha (pentatonic — 5 notes):** S G̣ M P n Ṡ\n(Notice: Re and Dha are SKIPPED in ascent)\n\n**Avaroha (full — 7 notes):** Ṡ n D P M G̣ r S\n(Re and Dha appear in descent)\n\n**Pakad:** n D P — M G̣ r S\n(This descending movement is the heart of Bhimpalasi)\n\n**Vadi:** Ma\n**Samvadi:** Sa\n\n**What makes Bhimpalasi special:**\nThe asymmetry between ascent and descent is what creates the tension and release. You climb simply (5 notes), then descend richly (7 notes). It is like a long exhale after a focused inhale.\n\n**Komal Ga is the soul of this Raga.** It must be approached with tenderness and a slight andolan. Rushing past Komal Ga in Bhimpalasi is like skipping the most beautiful line of a poem.\n\n**Great recordings:** Pandit Kumar Gandharv — Bhimpalasi, Pandit Jasraj — Bhimpalasi"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "In Raga Bhimpalasi, the ascent (Aroha) uses:",
+      "options": [
+        "All 7 notes",
+        "6 notes",
+        "5 notes (Re and Dha skipped)",
+        "Only 4 notes"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Which note is called 'the soul of Bhimpalasi'?",
+      "options": [
+        "Shuddha Ma",
+        "Komal Ga",
+        "Komal Ni",
+        "Shuddha Pa"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Bhimpalasi is prescribed for which time?",
+      "options": [
+        "Dawn",
+        "Morning",
+        "Afternoon 12–3 PM",
+        "Night"
+      ],
+      "correct": 2
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

@@ -1,0 +1,87 @@
+{
+  "id": "ch-019",
+  "partId": "part-04",
+  "number": 19,
+  "type": "lesson",
+  "title": "Thaat Bilawal",
+  "duration": "22 min",
+  "icon": "☀️",
+  "tags": [
+    "thaat",
+    "bilawal"
+  ],
+  "sections": [
+    {
+      "id": "scale",
+      "title": "Scale & Vikrit Swaras",
+      "content": "**Thaat Bilawal** (ठाट Bilawal) — Bhatkhande parent scale #1 of 10.\n\n**Aroha / Avaroha (thaat sargam):**\n~~S R G M P D N | N D P M G R S~~\n\n**Vikrit summary:** All shuddha swaras — equivalent to major scale framework\n\n**Character:** Bright, open, morning clarity. The default reference thaat for beginners.\n\n**Time association:** Morning (9 AM – 12 PM zone)\n\n{{illustration:thaat-chart}}\n\n> **Guide:** Full comparison in Library → Thaat chart."
+    },
+    {
+      "id": "ragas",
+      "title": "Key Ragas",
+      "content": "**Vadi / samvadi hint:** Ga or Dha in many Bilawal-family ragas\n\n**Ragas from this thaat** (study in Part V):\n• **Alhaiya Bilawal** — see Part V Raga Library\n• **Des** — see Part V Raga Library\n• **Deshkar** — see Part V Raga Library\n• **Shankara** — see Part V Raga Library\n• **Bilawal** — see Part V Raga Library\n\n**Practice tip:** Learn thaat sargam for 2 weeks before any raga from this family. The thaat is not a raga — no pakad, no emotional rules."
+    },
+    {
+      "id": "riyaz",
+      "title": "Thaat Riyaz",
+      "content": "**Daily exercises (tanpura on, madhya saptak):**\n• S R G M P D N Ṡ | Ṡ N D P M G R S — full thaat sargam, vilambit\n• S R G | R G M | G M P — triplet cells in madhya saptak\n• S P S | P D P | D N D — jump drills on shuddha notes only\n\n**Studio tip:** Set tanpura to your Sa — thaat practice uses the same drone; colour comes from vikrit swaras, not a new tonic.\n\n**Filter alankars:** Part III Ch 14 → difficulty 2+ when this thaat uses komal/tivra notes.\n\n**Common mistake:** Singing thaat sargam with raga pakad — keep it straight sargam first."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Thaat Bilawal notation:",
+      "options": [
+        "S R G M P D N",
+        "S r g M P d n",
+        "S R G M P D N only",
+        "S r G M' P D N"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Bilawal thaat uses:",
+      "options": [
+        "Komal Re and Dha",
+        "All shuddha swaras",
+        "Tivra Ma only",
+        "Komal Ga and Ni"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "A thaat is best practiced as:",
+      "options": [
+        "Fast taan",
+        "Slow sargam with tanpura",
+        "Without drone",
+        "Tabla solo"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Thaat sargam differs from raga because:",
+      "options": [
+        "It has no pakad rules",
+        "It uses different talas only",
+        "It has no swaras",
+        "It is always komal"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Part V contains:",
+      "options": [
+        "Individual raga chapters from this thaat",
+        "Only tabla lessons",
+        "Carnatic lessons",
+        "Film songs only"
+      ],
+      "correct": 0
+    }
+  ],
+  "ragaMeta": {
+    "thaat": "Bilawal",
+    "scale": "S R G M P D N"
+  },
+  "listening": []
+}

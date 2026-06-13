@@ -37,7 +37,8 @@
 | Data storage | **No server database** — use device storage only (`localStorage`, `IndexedDB`, local files) |
 | Internet | Optional — core lessons and riyaz work **offline** |
 | Tradition focus | **Hindustani Vocal** (Khayal path) — not Carnatic, not instrumental-first |
-| Privacy | No user accounts, no analytics upload, no cloud sync (unless user exports backup manually) |
+| Privacy | No analytics upload. **Default:** no account. **Optional:** Sign in with Google for identity + Drive backup ($0) |
+| Cloud sync | **Opt-in only** after Google Sign-In — user chooses Local or Google Drive (`appDataFolder`) |
 
 ---
 

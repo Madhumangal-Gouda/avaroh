@@ -1,0 +1,36 @@
+{
+  "id": "ch-016",
+  "partId": "part-03",
+  "number": 16,
+  "type": "lesson",
+  "title": "Voice Exercises & Warm-Up",
+  "duration": "20 min",
+  "icon": "🎤",
+  "tags": ["voice", "riyaz"],
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why Warm Up?",
+      "content": "Your voice is a **muscle-and-breath instrument**. Cold singing causes strain, pitch slips, and long-term damage.\n\n**Part II recap:** Voice production (Ch 12) covered breath, resonance, and health. This chapter is **daily riyaz application** — what to do before alankars.\n\n**Warm-up goals:**\n• Activate diaphragm support\n• Set shruti with mandra → madhya Sa\n• Open the throat without shouting\n• Prepare meend before fast palte\n\n**Time budget:** ~5–7 minutes at the start of every session — non-negotiable for beginners."
+    },
+    {
+      "id": "sequence",
+      "title": "Warm-Up Sequence",
+      "content": "{{illustration:vocal-warmup}}\n\n**Exercise descriptions:**\n\n1. **Diaphragmatic breath** — 4 in / 6 out. Belly moves, chest quiet.\n2. **Mandra Sa hum** — chest resonance; grounds pitch.\n3. **Madhya Sa hum** — primary riyaz register.\n4. **Lip trill / hum** — releases jaw tension.\n5. **Slow sargam** — S R G M P only; add D N when stable.\n6. **Meend Sa–Pa** — glide, never jump.\n7. **Sustained Sa** — one breath; track seconds over weeks.\n\n> **Stop if:** throat pain, scratchiness, or tightness. Rest — do not push through."
+    },
+    {
+      "id": "guided",
+      "title": "Guided Warm-Up",
+      "content": "Use the timer below with tanpura running. Each step auto-advances when time completes.\n\n{{widget:voice-exercise-guide}}\n\n**After warm-up:** Continue to Riyaz tab step 2 (sargam) or Ch 14 alankars. **Cool-down:** 30 sec silent breath + one gentle Sa hum after long sessions."
+    }
+  ],
+  "quiz": [
+    { "q": "Warm-up should happen:", "options": ["After fast palte", "Before alankars each session", "Once a month", "Only before concerts"], "correct": 1 },
+    { "q": "First sung notes should usually be in:", "options": ["Taar saptak", "Mandra or madhya Sa", "Highest note possible", "Random scale"], "correct": 1 },
+    { "q": "Sustained Sa trains:", "options": ["Tabla speed", "Breath support and pitch stability", "Raga pakad", "Taal memory"], "correct": 1 },
+    { "q": "Meend in warm-up means:", "options": ["Jumping swaras", "Gliding between notes", "Shouting", "Whispering"], "correct": 1 },
+    { "q": "If your throat hurts during exercises:", "options": ["Push through", "Stop and rest", "Drink ice water", "Sing louder"], "correct": 1 }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

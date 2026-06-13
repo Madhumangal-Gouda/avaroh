@@ -1,0 +1,64 @@
+{
+  "id": "ch-090",
+  "partId": "part-09",
+  "number": 90,
+  "type": "lesson",
+  "title": "Sargam Improvisation",
+  "duration": "22 min",
+  "icon": "🎵",
+  "tags": [
+    "improvisation",
+    "sargam"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Sargam** improvisation — singing swara names in rhythmic patterns within bandish."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Practice:** Teentaal sargam on bandish mukhda, landing on Sam."
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "content": "**Exercises:**\n• S R G M in dugun on Teentaal\n• Return to bandish sthayi after sargam\n\n{{widget:improv-lab:sargam}}"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Sargam improv uses:",
+      "options": [
+        "Swara names rhythmically",
+        "English words",
+        "Only silence",
+        "Tabla bols only"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

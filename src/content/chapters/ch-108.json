@@ -1,0 +1,70 @@
+{
+  "id": "ch-108",
+  "partId": "part-11",
+  "number": 108,
+  "type": "reference",
+  "title": "Bhendi Bazaar Gharana",
+  "duration": "22 min",
+  "icon": "🕌",
+  "tags": [
+    "gharana",
+    "bhendi"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Bhendi Bazaar Gharana Gharana** — Mumbai tradition"
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Style:** Merukhand, unique bandish repertoire\n\n**Major artists:** Azizuddin Khan, Aman Ali Khan"
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Bhendi Bazaar khayal**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Bhendi Bazaar Gharana gharana is known for:",
+      "options": [
+        "Merukhand, unique bandish repertoire",
+        "Film only",
+        "Carnatic",
+        "No vocal"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Bhendi Bazaar khayal",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

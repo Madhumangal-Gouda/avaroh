@@ -1,0 +1,70 @@
+{
+  "id": "ch-105",
+  "partId": "part-11",
+  "number": 105,
+  "type": "reference",
+  "title": "Patiala Gharana",
+  "duration": "22 min",
+  "icon": "🎭",
+  "tags": [
+    "gharana",
+    "patiala"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Patiala Gharana Gharana** — Patiala state tradition"
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Style:** Ornate taans, thumri influence\n\n**Major artists:** Bade Ghulam Ali Khan, Ajoy Chakrabarty"
+    },
+    {
+      "id": "listening",
+      "title": "Listening",
+      "content": "• **Bade Ghulam Ali Khan**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Patiala Gharana gharana is known for:",
+      "options": [
+        "Ornate taans, thumri influence",
+        "Film only",
+        "Carnatic",
+        "No vocal"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": [
+    {
+      "title": "Bade Ghulam Ali Khan",
+      "artist": "",
+      "notes": ""
+    }
+  ]
+}

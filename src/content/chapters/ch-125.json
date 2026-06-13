@@ -1,0 +1,64 @@
+{
+  "id": "ch-125",
+  "partId": "part-13",
+  "number": 125,
+  "type": "assessment",
+  "title": "Performance Preparation",
+  "duration": "22 min",
+  "icon": "🎭",
+  "tags": [
+    "assessment",
+    "performance"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "content": "**Home baithak** — 15-minute structured performance even if audience is only you."
+    },
+    {
+      "id": "detail",
+      "title": "Technique & Context",
+      "content": "**Structure:** Alap (3 min) → Bandish sthayi/antara (5 min) → Improvisation (4 min) → Recording review (3 min).\n\n**Rubric:** Shruti · Laya · Rasa · Repertoire · Breath."
+    },
+    {
+      "id": "practice",
+      "title": "Practice",
+      "content": "**Exercises:**\n• Monthly recorded baithak\n• Self-score using rubric below 70% = review weak area"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Home performance should start with:",
+      "options": [
+        "Alap without rhythm",
+        "Fast taan cold",
+        "No tanpura",
+        "Random song"
+      ],
+      "correct": 0
+    },
+    {
+      "q": "Regular riyaz matters because:",
+      "options": [
+        "Music is memorized once",
+        "Technique builds over months",
+        "Only talent counts",
+        "Skip fundamentals"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Use tanpura when practicing:",
+      "options": [
+        "Never",
+        "For pitch reference",
+        "Only in concerts",
+        "Only for tabla"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

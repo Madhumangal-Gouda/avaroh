@@ -1,0 +1,36 @@
+{
+  "id": "ch-009",
+  "partId": "part-02",
+  "number": 9,
+  "type": "lesson",
+  "title": "Tala — Rhythmic Cycles",
+  "duration": "24 min",
+  "icon": "⏱️",
+  "tags": ["tala", "rhythm"],
+  "sections": [
+    {
+      "id": "basics",
+      "title": "Core Concepts",
+      "content": "**Tala** (ताल) is the rhythmic cycle — a fixed pattern of beats that repeats throughout a performance.\n\n**Matra** — one beat (pulse)\n**Vibhag** — group of matras (like a bar)\n**Sam** (सम) — beat 1 of the cycle; point of resolution\n**Khali** (खाली) — \"empty\" beat; wave of hand, lighter tabla stroke\n**Tali** — clap marking a vibhag start\n**Avartan** — one complete cycle of the tala"
+    },
+    {
+      "id": "diagram",
+      "title": "Structure",
+      "content": "{{illustration:tala-structure}}\n\n**Hand gestures:** Clap on tali beats, wave on khali, count fingers on internal beats.\n\n**Singer–tabla relationship:** Both must arrive at **Sam** together. Missing Sam is the cardinal error in performance."
+    },
+    {
+      "id": "practice",
+      "title": "Keeping Tala",
+      "content": "> **Try it:** Riyaz tab → Teentaal metronome. Clap on 1, 5, 13; wave on 9.\n\n**Beginner drill:** Count 1–16 repeatedly until automatic before singing on top.\n\n**Next:** Part VI covers individual talas (Teentaal, Ektaal, Jhaptal…) in depth."
+    }
+  ],
+  "quiz": [
+    { "q": "'Sam' is:", "options": ["Any beat", "The last beat", "The first beat of the cycle", "A type of raga"], "correct": 2 },
+    { "q": "'Khali' is marked by:", "options": ["Clap", "Wave of the hand", "Foot stamp", "Silence only"], "correct": 1 },
+    { "q": "A 'matra' is:", "options": ["A raga phrase", "One beat", "An octave", "A thaat"], "correct": 1 },
+    { "q": "'Avartan' means:", "options": ["One complete tala cycle", "Half cycle", "Double speed", "Free rhythm"], "correct": 0 },
+    { "q": "Teentaal has how many beats?", "options": ["8", "12", "16", "7"], "correct": 2 }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

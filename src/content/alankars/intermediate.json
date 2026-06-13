@@ -1,0 +1,1621 @@
+{
+  "version": 1,
+  "patterns": [
+    {
+      "id": "B001",
+      "thaat": "Kalyan",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Kalyan aroha",
+      "notation": "S R G M' P D N Ṡ",
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "M'",
+        "P",
+        "D",
+        "N",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "B002",
+      "thaat": "Kalyan",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Kalyan avaroha",
+      "notation": "Ṡ N D P M' G R S",
+      "swaras": [
+        "Ṡ",
+        "N",
+        "D",
+        "P",
+        "M'",
+        "G",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "B003",
+      "thaat": "Kalyan",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Kalyan round trip",
+      "notation": "S R G M' P D N Ṡ N D P M' G R S",
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "M'",
+        "P",
+        "D",
+        "N",
+        "Ṡ",
+        "N",
+        "D",
+        "P",
+        "M'",
+        "G",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "B004",
+      "thaat": "Kalyan",
+      "difficulty": 2,
+      "type": "triplet",
+      "name": "Kalyan triplet from S",
+      "notation": "S R G",
+      "swaras": [
+        "S",
+        "R",
+        "G"
+      ]
+    },
+    {
+      "id": "B005",
+      "thaat": "Kalyan",
+      "difficulty": 2,
+      "type": "triplet",
+      "name": "Kalyan triplet from G",
+      "notation": "G M' P",
+      "swaras": [
+        "G",
+        "M'",
+        "P"
+      ]
+    },
+    {
+      "id": "B006",
+      "thaat": "Kalyan",
+      "difficulty": 2,
+      "type": "skip",
+      "name": "Kalyan skip S–R",
+      "notation": "S R S R",
+      "swaras": [
+        "S",
+        "R",
+        "S",
+        "R"
+      ]
+    },
+    {
+      "id": "B007",
+      "thaat": "Kalyan",
+      "difficulty": 2,
+      "type": "jump",
+      "name": "Kalyan jump S–P",
+      "notation": "S P S P S",
+      "swaras": [
+        "S",
+        "P",
+        "S",
+        "P",
+        "S"
+      ]
+    },
+    {
+      "id": "B008",
+      "thaat": "Kalyan",
+      "difficulty": 2,
+      "type": "zigzag",
+      "name": "Kalyan zigzag",
+      "notation": "S R S G R S",
+      "swaras": [
+        "S",
+        "R",
+        "S",
+        "G",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "B009",
+      "thaat": "Kalyan",
+      "difficulty": 2,
+      "type": "quad",
+      "name": "Kalyan four-note cell",
+      "notation": "S R G M'",
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "M'"
+      ]
+    },
+    {
+      "id": "B010",
+      "thaat": "Kalyan",
+      "difficulty": 2,
+      "type": "repeat",
+      "name": "Kalyan repeat cell",
+      "notation": "S R G S R G",
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "S",
+        "R",
+        "G"
+      ]
+    },
+    {
+      "id": "B011",
+      "thaat": "Khamaj",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Khamaj aroha",
+      "notation": "S R G M P D n Ṡ",
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "M",
+        "P",
+        "D",
+        "n",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "B012",
+      "thaat": "Khamaj",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Khamaj avaroha",
+      "notation": "Ṡ n D P M G R S",
+      "swaras": [
+        "Ṡ",
+        "n",
+        "D",
+        "P",
+        "M",
+        "G",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "B013",
+      "thaat": "Khamaj",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Khamaj round trip",
+      "notation": "S R G M P D n Ṡ n D P M G R S",
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "M",
+        "P",
+        "D",
+        "n",
+        "Ṡ",
+        "n",
+        "D",
+        "P",
+        "M",
+        "G",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "B014",
+      "thaat": "Khamaj",
+      "difficulty": 2,
+      "type": "triplet",
+      "name": "Khamaj triplet from S",
+      "notation": "S R G",
+      "swaras": [
+        "S",
+        "R",
+        "G"
+      ]
+    },
+    {
+      "id": "B015",
+      "thaat": "Khamaj",
+      "difficulty": 2,
+      "type": "triplet",
+      "name": "Khamaj triplet from G",
+      "notation": "G M P",
+      "swaras": [
+        "G",
+        "M",
+        "P"
+      ]
+    },
+    {
+      "id": "B016",
+      "thaat": "Khamaj",
+      "difficulty": 2,
+      "type": "skip",
+      "name": "Khamaj skip S–R",
+      "notation": "S R S R",
+      "swaras": [
+        "S",
+        "R",
+        "S",
+        "R"
+      ]
+    },
+    {
+      "id": "B017",
+      "thaat": "Khamaj",
+      "difficulty": 2,
+      "type": "jump",
+      "name": "Khamaj jump S–P",
+      "notation": "S P S P S",
+      "swaras": [
+        "S",
+        "P",
+        "S",
+        "P",
+        "S"
+      ]
+    },
+    {
+      "id": "B018",
+      "thaat": "Khamaj",
+      "difficulty": 2,
+      "type": "zigzag",
+      "name": "Khamaj zigzag",
+      "notation": "S R S G R S",
+      "swaras": [
+        "S",
+        "R",
+        "S",
+        "G",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "B019",
+      "thaat": "Khamaj",
+      "difficulty": 2,
+      "type": "quad",
+      "name": "Khamaj four-note cell",
+      "notation": "S R G M",
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "M"
+      ]
+    },
+    {
+      "id": "B020",
+      "thaat": "Khamaj",
+      "difficulty": 2,
+      "type": "repeat",
+      "name": "Khamaj repeat cell",
+      "notation": "S R G S R G",
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "S",
+        "R",
+        "G"
+      ]
+    },
+    {
+      "id": "B021",
+      "thaat": "Bhairav",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Bhairav aroha",
+      "notation": "S r G M P d N Ṡ",
+      "swaras": [
+        "S",
+        "r",
+        "G",
+        "M",
+        "P",
+        "d",
+        "N",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "B022",
+      "thaat": "Bhairav",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Bhairav avaroha",
+      "notation": "Ṡ N d P M G r S",
+      "swaras": [
+        "Ṡ",
+        "N",
+        "d",
+        "P",
+        "M",
+        "G",
+        "r",
+        "S"
+      ]
+    },
+    {
+      "id": "B023",
+      "thaat": "Bhairav",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Bhairav round trip",
+      "notation": "S r G M P d N Ṡ N d P M G r S",
+      "swaras": [
+        "S",
+        "r",
+        "G",
+        "M",
+        "P",
+        "d",
+        "N",
+        "Ṡ",
+        "N",
+        "d",
+        "P",
+        "M",
+        "G",
+        "r",
+        "S"
+      ]
+    },
+    {
+      "id": "B024",
+      "thaat": "Bhairav",
+      "difficulty": 2,
+      "type": "triplet",
+      "name": "Bhairav triplet from S",
+      "notation": "S r G",
+      "swaras": [
+        "S",
+        "r",
+        "G"
+      ]
+    },
+    {
+      "id": "B025",
+      "thaat": "Bhairav",
+      "difficulty": 2,
+      "type": "triplet",
+      "name": "Bhairav triplet from G",
+      "notation": "G M P",
+      "swaras": [
+        "G",
+        "M",
+        "P"
+      ]
+    },
+    {
+      "id": "B026",
+      "thaat": "Bhairav",
+      "difficulty": 2,
+      "type": "skip",
+      "name": "Bhairav skip S–r",
+      "notation": "S r S r",
+      "swaras": [
+        "S",
+        "r",
+        "S",
+        "r"
+      ]
+    },
+    {
+      "id": "B027",
+      "thaat": "Bhairav",
+      "difficulty": 2,
+      "type": "jump",
+      "name": "Bhairav jump S–P",
+      "notation": "S P S P S",
+      "swaras": [
+        "S",
+        "P",
+        "S",
+        "P",
+        "S"
+      ]
+    },
+    {
+      "id": "B028",
+      "thaat": "Bhairav",
+      "difficulty": 2,
+      "type": "zigzag",
+      "name": "Bhairav zigzag",
+      "notation": "S r S G r S",
+      "swaras": [
+        "S",
+        "r",
+        "S",
+        "G",
+        "r",
+        "S"
+      ]
+    },
+    {
+      "id": "B029",
+      "thaat": "Bhairav",
+      "difficulty": 2,
+      "type": "quad",
+      "name": "Bhairav four-note cell",
+      "notation": "S r G M",
+      "swaras": [
+        "S",
+        "r",
+        "G",
+        "M"
+      ]
+    },
+    {
+      "id": "B030",
+      "thaat": "Bhairav",
+      "difficulty": 2,
+      "type": "repeat",
+      "name": "Bhairav repeat cell",
+      "notation": "S r G S r G",
+      "swaras": [
+        "S",
+        "r",
+        "G",
+        "S",
+        "r",
+        "G"
+      ]
+    },
+    {
+      "id": "B031",
+      "thaat": "Poorvi",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Poorvi aroha",
+      "notation": "S r G M' P d N Ṡ",
+      "swaras": [
+        "S",
+        "r",
+        "G",
+        "M'",
+        "P",
+        "d",
+        "N",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "B032",
+      "thaat": "Poorvi",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Poorvi avaroha",
+      "notation": "Ṡ N d P M' G r S",
+      "swaras": [
+        "Ṡ",
+        "N",
+        "d",
+        "P",
+        "M'",
+        "G",
+        "r",
+        "S"
+      ]
+    },
+    {
+      "id": "B033",
+      "thaat": "Poorvi",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Poorvi round trip",
+      "notation": "S r G M' P d N Ṡ N d P M' G r S",
+      "swaras": [
+        "S",
+        "r",
+        "G",
+        "M'",
+        "P",
+        "d",
+        "N",
+        "Ṡ",
+        "N",
+        "d",
+        "P",
+        "M'",
+        "G",
+        "r",
+        "S"
+      ]
+    },
+    {
+      "id": "B034",
+      "thaat": "Poorvi",
+      "difficulty": 2,
+      "type": "triplet",
+      "name": "Poorvi triplet from S",
+      "notation": "S r G",
+      "swaras": [
+        "S",
+        "r",
+        "G"
+      ]
+    },
+    {
+      "id": "B035",
+      "thaat": "Poorvi",
+      "difficulty": 2,
+      "type": "triplet",
+      "name": "Poorvi triplet from G",
+      "notation": "G M' P",
+      "swaras": [
+        "G",
+        "M'",
+        "P"
+      ]
+    },
+    {
+      "id": "B036",
+      "thaat": "Poorvi",
+      "difficulty": 2,
+      "type": "skip",
+      "name": "Poorvi skip S–r",
+      "notation": "S r S r",
+      "swaras": [
+        "S",
+        "r",
+        "S",
+        "r"
+      ]
+    },
+    {
+      "id": "B037",
+      "thaat": "Poorvi",
+      "difficulty": 2,
+      "type": "jump",
+      "name": "Poorvi jump S–P",
+      "notation": "S P S P S",
+      "swaras": [
+        "S",
+        "P",
+        "S",
+        "P",
+        "S"
+      ]
+    },
+    {
+      "id": "B038",
+      "thaat": "Poorvi",
+      "difficulty": 2,
+      "type": "zigzag",
+      "name": "Poorvi zigzag",
+      "notation": "S r S G r S",
+      "swaras": [
+        "S",
+        "r",
+        "S",
+        "G",
+        "r",
+        "S"
+      ]
+    },
+    {
+      "id": "B039",
+      "thaat": "Poorvi",
+      "difficulty": 2,
+      "type": "quad",
+      "name": "Poorvi four-note cell",
+      "notation": "S r G M'",
+      "swaras": [
+        "S",
+        "r",
+        "G",
+        "M'"
+      ]
+    },
+    {
+      "id": "B040",
+      "thaat": "Poorvi",
+      "difficulty": 2,
+      "type": "repeat",
+      "name": "Poorvi repeat cell",
+      "notation": "S r G S r G",
+      "swaras": [
+        "S",
+        "r",
+        "G",
+        "S",
+        "r",
+        "G"
+      ]
+    },
+    {
+      "id": "B041",
+      "thaat": "Marwa",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Marwa aroha",
+      "notation": "S r G M' D N Ṡ",
+      "swaras": [
+        "S",
+        "r",
+        "G",
+        "M'",
+        "D",
+        "N",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "B042",
+      "thaat": "Marwa",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Marwa avaroha",
+      "notation": "Ṡ N D M' G r S",
+      "swaras": [
+        "Ṡ",
+        "N",
+        "D",
+        "M'",
+        "G",
+        "r",
+        "S"
+      ]
+    },
+    {
+      "id": "B043",
+      "thaat": "Marwa",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Marwa round trip",
+      "notation": "S r G M' D N Ṡ N D M' G r S",
+      "swaras": [
+        "S",
+        "r",
+        "G",
+        "M'",
+        "D",
+        "N",
+        "Ṡ",
+        "N",
+        "D",
+        "M'",
+        "G",
+        "r",
+        "S"
+      ]
+    },
+    {
+      "id": "B044",
+      "thaat": "Marwa",
+      "difficulty": 2,
+      "type": "triplet",
+      "name": "Marwa triplet from S",
+      "notation": "S r G",
+      "swaras": [
+        "S",
+        "r",
+        "G"
+      ]
+    },
+    {
+      "id": "B045",
+      "thaat": "Marwa",
+      "difficulty": 2,
+      "type": "triplet",
+      "name": "Marwa triplet from G",
+      "notation": "G M' D",
+      "swaras": [
+        "G",
+        "M'",
+        "D"
+      ]
+    },
+    {
+      "id": "B046",
+      "thaat": "Marwa",
+      "difficulty": 2,
+      "type": "skip",
+      "name": "Marwa skip S–r",
+      "notation": "S r S r",
+      "swaras": [
+        "S",
+        "r",
+        "S",
+        "r"
+      ]
+    },
+    {
+      "id": "B047",
+      "thaat": "Marwa",
+      "difficulty": 2,
+      "type": "jump",
+      "name": "Marwa jump S–D",
+      "notation": "S D S D S",
+      "swaras": [
+        "S",
+        "D",
+        "S",
+        "D",
+        "S"
+      ]
+    },
+    {
+      "id": "B048",
+      "thaat": "Marwa",
+      "difficulty": 2,
+      "type": "zigzag",
+      "name": "Marwa zigzag",
+      "notation": "S r S G r S",
+      "swaras": [
+        "S",
+        "r",
+        "S",
+        "G",
+        "r",
+        "S"
+      ]
+    },
+    {
+      "id": "B049",
+      "thaat": "Marwa",
+      "difficulty": 2,
+      "type": "quad",
+      "name": "Marwa four-note cell",
+      "notation": "S r G M'",
+      "swaras": [
+        "S",
+        "r",
+        "G",
+        "M'"
+      ]
+    },
+    {
+      "id": "B050",
+      "thaat": "Marwa",
+      "difficulty": 2,
+      "type": "repeat",
+      "name": "Marwa repeat cell",
+      "notation": "S r G S r G",
+      "swaras": [
+        "S",
+        "r",
+        "G",
+        "S",
+        "r",
+        "G"
+      ]
+    },
+    {
+      "id": "B051",
+      "thaat": "Kafi",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Kafi aroha",
+      "notation": "S R g M P D n Ṡ",
+      "swaras": [
+        "S",
+        "R",
+        "g",
+        "M",
+        "P",
+        "D",
+        "n",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "B052",
+      "thaat": "Kafi",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Kafi avaroha",
+      "notation": "Ṡ n D P M g R S",
+      "swaras": [
+        "Ṡ",
+        "n",
+        "D",
+        "P",
+        "M",
+        "g",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "B053",
+      "thaat": "Kafi",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Kafi round trip",
+      "notation": "S R g M P D n Ṡ n D P M g R S",
+      "swaras": [
+        "S",
+        "R",
+        "g",
+        "M",
+        "P",
+        "D",
+        "n",
+        "Ṡ",
+        "n",
+        "D",
+        "P",
+        "M",
+        "g",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "B054",
+      "thaat": "Kafi",
+      "difficulty": 2,
+      "type": "triplet",
+      "name": "Kafi triplet from S",
+      "notation": "S R g",
+      "swaras": [
+        "S",
+        "R",
+        "g"
+      ]
+    },
+    {
+      "id": "B055",
+      "thaat": "Kafi",
+      "difficulty": 2,
+      "type": "triplet",
+      "name": "Kafi triplet from g",
+      "notation": "g M P",
+      "swaras": [
+        "g",
+        "M",
+        "P"
+      ]
+    },
+    {
+      "id": "B056",
+      "thaat": "Kafi",
+      "difficulty": 2,
+      "type": "skip",
+      "name": "Kafi skip S–R",
+      "notation": "S R S R",
+      "swaras": [
+        "S",
+        "R",
+        "S",
+        "R"
+      ]
+    },
+    {
+      "id": "B057",
+      "thaat": "Kafi",
+      "difficulty": 2,
+      "type": "jump",
+      "name": "Kafi jump S–P",
+      "notation": "S P S P S",
+      "swaras": [
+        "S",
+        "P",
+        "S",
+        "P",
+        "S"
+      ]
+    },
+    {
+      "id": "B058",
+      "thaat": "Kafi",
+      "difficulty": 2,
+      "type": "zigzag",
+      "name": "Kafi zigzag",
+      "notation": "S R S g R S",
+      "swaras": [
+        "S",
+        "R",
+        "S",
+        "g",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "B059",
+      "thaat": "Kafi",
+      "difficulty": 2,
+      "type": "quad",
+      "name": "Kafi four-note cell",
+      "notation": "S R g M",
+      "swaras": [
+        "S",
+        "R",
+        "g",
+        "M"
+      ]
+    },
+    {
+      "id": "B060",
+      "thaat": "Kafi",
+      "difficulty": 2,
+      "type": "repeat",
+      "name": "Kafi repeat cell",
+      "notation": "S R g S R g",
+      "swaras": [
+        "S",
+        "R",
+        "g",
+        "S",
+        "R",
+        "g"
+      ]
+    },
+    {
+      "id": "B061",
+      "thaat": "Asavari",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Asavari aroha",
+      "notation": "S R g M P d n Ṡ",
+      "swaras": [
+        "S",
+        "R",
+        "g",
+        "M",
+        "P",
+        "d",
+        "n",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "B062",
+      "thaat": "Asavari",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Asavari avaroha",
+      "notation": "Ṡ n d P M g R S",
+      "swaras": [
+        "Ṡ",
+        "n",
+        "d",
+        "P",
+        "M",
+        "g",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "B063",
+      "thaat": "Asavari",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Asavari round trip",
+      "notation": "S R g M P d n Ṡ n d P M g R S",
+      "swaras": [
+        "S",
+        "R",
+        "g",
+        "M",
+        "P",
+        "d",
+        "n",
+        "Ṡ",
+        "n",
+        "d",
+        "P",
+        "M",
+        "g",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "B064",
+      "thaat": "Asavari",
+      "difficulty": 2,
+      "type": "triplet",
+      "name": "Asavari triplet from S",
+      "notation": "S R g",
+      "swaras": [
+        "S",
+        "R",
+        "g"
+      ]
+    },
+    {
+      "id": "B065",
+      "thaat": "Asavari",
+      "difficulty": 2,
+      "type": "triplet",
+      "name": "Asavari triplet from g",
+      "notation": "g M P",
+      "swaras": [
+        "g",
+        "M",
+        "P"
+      ]
+    },
+    {
+      "id": "B066",
+      "thaat": "Asavari",
+      "difficulty": 2,
+      "type": "skip",
+      "name": "Asavari skip S–R",
+      "notation": "S R S R",
+      "swaras": [
+        "S",
+        "R",
+        "S",
+        "R"
+      ]
+    },
+    {
+      "id": "B067",
+      "thaat": "Asavari",
+      "difficulty": 2,
+      "type": "jump",
+      "name": "Asavari jump S–P",
+      "notation": "S P S P S",
+      "swaras": [
+        "S",
+        "P",
+        "S",
+        "P",
+        "S"
+      ]
+    },
+    {
+      "id": "B068",
+      "thaat": "Asavari",
+      "difficulty": 2,
+      "type": "zigzag",
+      "name": "Asavari zigzag",
+      "notation": "S R S g R S",
+      "swaras": [
+        "S",
+        "R",
+        "S",
+        "g",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "B069",
+      "thaat": "Asavari",
+      "difficulty": 2,
+      "type": "quad",
+      "name": "Asavari four-note cell",
+      "notation": "S R g M",
+      "swaras": [
+        "S",
+        "R",
+        "g",
+        "M"
+      ]
+    },
+    {
+      "id": "B070",
+      "thaat": "Asavari",
+      "difficulty": 2,
+      "type": "repeat",
+      "name": "Asavari repeat cell",
+      "notation": "S R g S R g",
+      "swaras": [
+        "S",
+        "R",
+        "g",
+        "S",
+        "R",
+        "g"
+      ]
+    },
+    {
+      "id": "B071",
+      "thaat": "Bhairavi",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Bhairavi aroha",
+      "notation": "S r g M P d n Ṡ",
+      "swaras": [
+        "S",
+        "r",
+        "g",
+        "M",
+        "P",
+        "d",
+        "n",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "B072",
+      "thaat": "Bhairavi",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Bhairavi avaroha",
+      "notation": "Ṡ n d P M g r S",
+      "swaras": [
+        "Ṡ",
+        "n",
+        "d",
+        "P",
+        "M",
+        "g",
+        "r",
+        "S"
+      ]
+    },
+    {
+      "id": "B073",
+      "thaat": "Bhairavi",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Bhairavi round trip",
+      "notation": "S r g M P d n Ṡ n d P M g r S",
+      "swaras": [
+        "S",
+        "r",
+        "g",
+        "M",
+        "P",
+        "d",
+        "n",
+        "Ṡ",
+        "n",
+        "d",
+        "P",
+        "M",
+        "g",
+        "r",
+        "S"
+      ]
+    },
+    {
+      "id": "B074",
+      "thaat": "Bhairavi",
+      "difficulty": 2,
+      "type": "triplet",
+      "name": "Bhairavi triplet from S",
+      "notation": "S r g",
+      "swaras": [
+        "S",
+        "r",
+        "g"
+      ]
+    },
+    {
+      "id": "B075",
+      "thaat": "Bhairavi",
+      "difficulty": 2,
+      "type": "triplet",
+      "name": "Bhairavi triplet from g",
+      "notation": "g M P",
+      "swaras": [
+        "g",
+        "M",
+        "P"
+      ]
+    },
+    {
+      "id": "B076",
+      "thaat": "Bhairavi",
+      "difficulty": 2,
+      "type": "skip",
+      "name": "Bhairavi skip S–r",
+      "notation": "S r S r",
+      "swaras": [
+        "S",
+        "r",
+        "S",
+        "r"
+      ]
+    },
+    {
+      "id": "B077",
+      "thaat": "Bhairavi",
+      "difficulty": 2,
+      "type": "jump",
+      "name": "Bhairavi jump S–P",
+      "notation": "S P S P S",
+      "swaras": [
+        "S",
+        "P",
+        "S",
+        "P",
+        "S"
+      ]
+    },
+    {
+      "id": "B078",
+      "thaat": "Bhairavi",
+      "difficulty": 2,
+      "type": "zigzag",
+      "name": "Bhairavi zigzag",
+      "notation": "S r S g r S",
+      "swaras": [
+        "S",
+        "r",
+        "S",
+        "g",
+        "r",
+        "S"
+      ]
+    },
+    {
+      "id": "B079",
+      "thaat": "Bhairavi",
+      "difficulty": 2,
+      "type": "quad",
+      "name": "Bhairavi four-note cell",
+      "notation": "S r g M",
+      "swaras": [
+        "S",
+        "r",
+        "g",
+        "M"
+      ]
+    },
+    {
+      "id": "B080",
+      "thaat": "Bhairavi",
+      "difficulty": 2,
+      "type": "repeat",
+      "name": "Bhairavi repeat cell",
+      "notation": "S r g S r g",
+      "swaras": [
+        "S",
+        "r",
+        "g",
+        "S",
+        "r",
+        "g"
+      ]
+    },
+    {
+      "id": "B081",
+      "thaat": "Todi",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Todi aroha",
+      "notation": "S r g M' P d N Ṡ",
+      "swaras": [
+        "S",
+        "r",
+        "g",
+        "M'",
+        "P",
+        "d",
+        "N",
+        "Ṡ"
+      ]
+    },
+    {
+      "id": "B082",
+      "thaat": "Todi",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Todi avaroha",
+      "notation": "Ṡ N d P M' g r S",
+      "swaras": [
+        "Ṡ",
+        "N",
+        "d",
+        "P",
+        "M'",
+        "g",
+        "r",
+        "S"
+      ]
+    },
+    {
+      "id": "B083",
+      "thaat": "Todi",
+      "difficulty": 2,
+      "type": "linear",
+      "name": "Todi round trip",
+      "notation": "S r g M' P d N Ṡ N d P M' g r S",
+      "swaras": [
+        "S",
+        "r",
+        "g",
+        "M'",
+        "P",
+        "d",
+        "N",
+        "Ṡ",
+        "N",
+        "d",
+        "P",
+        "M'",
+        "g",
+        "r",
+        "S"
+      ]
+    },
+    {
+      "id": "B084",
+      "thaat": "Todi",
+      "difficulty": 2,
+      "type": "triplet",
+      "name": "Todi triplet from S",
+      "notation": "S r g",
+      "swaras": [
+        "S",
+        "r",
+        "g"
+      ]
+    },
+    {
+      "id": "B085",
+      "thaat": "Todi",
+      "difficulty": 2,
+      "type": "triplet",
+      "name": "Todi triplet from g",
+      "notation": "g M' P",
+      "swaras": [
+        "g",
+        "M'",
+        "P"
+      ]
+    },
+    {
+      "id": "B086",
+      "thaat": "Todi",
+      "difficulty": 2,
+      "type": "skip",
+      "name": "Todi skip S–r",
+      "notation": "S r S r",
+      "swaras": [
+        "S",
+        "r",
+        "S",
+        "r"
+      ]
+    },
+    {
+      "id": "B087",
+      "thaat": "Todi",
+      "difficulty": 2,
+      "type": "jump",
+      "name": "Todi jump S–P",
+      "notation": "S P S P S",
+      "swaras": [
+        "S",
+        "P",
+        "S",
+        "P",
+        "S"
+      ]
+    },
+    {
+      "id": "B088",
+      "thaat": "Todi",
+      "difficulty": 2,
+      "type": "zigzag",
+      "name": "Todi zigzag",
+      "notation": "S r S g r S",
+      "swaras": [
+        "S",
+        "r",
+        "S",
+        "g",
+        "r",
+        "S"
+      ]
+    },
+    {
+      "id": "B089",
+      "thaat": "Todi",
+      "difficulty": 2,
+      "type": "quad",
+      "name": "Todi four-note cell",
+      "notation": "S r g M'",
+      "swaras": [
+        "S",
+        "r",
+        "g",
+        "M'"
+      ]
+    },
+    {
+      "id": "B090",
+      "thaat": "Todi",
+      "difficulty": 2,
+      "type": "repeat",
+      "name": "Todi repeat cell",
+      "notation": "S r g S r g",
+      "swaras": [
+        "S",
+        "r",
+        "g",
+        "S",
+        "r",
+        "g"
+      ]
+    },
+    {
+      "id": "B091",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "palta",
+      "name": "Bilawal palta S–R",
+      "notation": "S R G R S",
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "B092",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "palta",
+      "name": "Bilawal palta R–G",
+      "notation": "R G M G R",
+      "swaras": [
+        "R",
+        "G",
+        "M",
+        "G",
+        "R"
+      ]
+    },
+    {
+      "id": "B093",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "palta",
+      "name": "Bilawal palta G–M",
+      "notation": "G M P M G",
+      "swaras": [
+        "G",
+        "M",
+        "P",
+        "M",
+        "G"
+      ]
+    },
+    {
+      "id": "B094",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "palta",
+      "name": "Bilawal palta M–P",
+      "notation": "M P D P M",
+      "swaras": [
+        "M",
+        "P",
+        "D",
+        "P",
+        "M"
+      ]
+    },
+    {
+      "id": "B095",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "palta",
+      "name": "Bilawal palta P–D",
+      "notation": "P D N D P",
+      "swaras": [
+        "P",
+        "D",
+        "N",
+        "D",
+        "P"
+      ]
+    },
+    {
+      "id": "B096",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "saptak",
+      "name": "Mandra Sa climb",
+      "notation": "S R G M P",
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "M",
+        "P"
+      ]
+    },
+    {
+      "id": "B097",
+      "thaat": "Bilawal",
+      "difficulty": 2,
+      "type": "saptak",
+      "name": "Taar Sa descent",
+      "notation": "Ṡ N D P M",
+      "swaras": [
+        "Ṡ",
+        "N",
+        "D",
+        "P",
+        "M"
+      ]
+    },
+    {
+      "id": "B098",
+      "thaat": "Bilawal",
+      "difficulty": 3,
+      "type": "speed",
+      "name": "Fast skip S–R–G",
+      "notation": "S R S G R S",
+      "swaras": [
+        "S",
+        "R",
+        "S",
+        "G",
+        "R",
+        "S"
+      ]
+    },
+    {
+      "id": "B099",
+      "thaat": "Bilawal",
+      "difficulty": 3,
+      "type": "speed",
+      "name": "Fast skip M–P–D",
+      "notation": "M P M D P M",
+      "swaras": [
+        "M",
+        "P",
+        "M",
+        "D",
+        "P",
+        "M"
+      ]
+    },
+    {
+      "id": "B100",
+      "thaat": "Bilawal",
+      "difficulty": 3,
+      "type": "speed",
+      "name": "Sargam sprint",
+      "notation": "S R G M P D N Ṡ N D P M G R S",
+      "swaras": [
+        "S",
+        "R",
+        "G",
+        "M",
+        "P",
+        "D",
+        "N",
+        "Ṡ",
+        "N",
+        "D",
+        "P",
+        "M",
+        "G",
+        "R",
+        "S"
+      ]
+    }
+  ]
+}

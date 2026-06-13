@@ -1,0 +1,55 @@
+{
+  "id": "ch-142",
+  "partId": "part-05",
+  "number": 142,
+  "legacyLessonId": 25,
+  "type": "lesson",
+  "title": "Raag Maalaa — The Garland of Ragas",
+  "duration": "40 min",
+  "icon": "🌺",
+  "tags": [
+    "legacy",
+    "raga"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Advanced Raga Knowledge** — Understanding the relationships between Ragas, the Thaat system, and building your personal repertoire.\n\n**The 10 Thaats (Bhatkhande's classification):**\nBhatkhande organized all Ragas into 10 parent scales (Thaats):\n1. **Bilawal** — All shuddha (like C major)\n2. **Kalyan** — Tivra Ma (Yaman belongs here)\n3. **Khamaj** — Komal Ni\n4. **Bhairav** — Komal Re and Dha\n5. **Poorvi** — Komal Re, Tivra Ma, Komal Dha\n6. **Marwa** — Komal Re, Tivra Ma\n7. **Kafi** — Komal Ga and Ni\n8. **Asavari** — Komal Ga, Dha, Ni\n9. **Bhairavi** — Komal Re, Ga, Dha, Ni\n10. **Todi** — Komal Re, Ga, Tivra Ma, Komal Dha\n\n**The 6 Time-Zones of Ragas:**\n• 6 AM–9 AM: Bhairav, Lalit, Gurjari Todi\n• 9 AM–12 PM: Sarang, Bhoopali\n• 12 PM–3 PM: Bhimpalasi, Multani\n• 3 PM–6 PM: Puriya, Shree, Marwa\n• 6 PM–9 PM: Yaman, Kedar, Bihag\n• 9 PM–12 AM: Darbari, Mian ki Malhar, Desh\n\n**Building Your Repertoire:** A performing singer should know 15–20 Ragas deeply. Know 3–4 per time zone. Always be learning a new Raga while maintaining existing ones."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "How many Thaats are in Bhatkhande's system?",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "correct": 3
+    },
+    {
+      "q": "Raga Yaman belongs to which Thaat?",
+      "options": [
+        "Bilawal",
+        "Kalyan",
+        "Bhairav",
+        "Kafi"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "A performing Khayal singer should know how many Ragas deeply?",
+      "options": [
+        "3–5",
+        "7–10",
+        "15–20",
+        "50+"
+      ],
+      "correct": 2
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}

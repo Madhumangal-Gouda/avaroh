@@ -1,0 +1,55 @@
+{
+  "id": "ch-128",
+  "partId": "part-05",
+  "number": 128,
+  "legacyLessonId": 28,
+  "type": "lesson",
+  "title": "Raga Bhoopali — Pentatonic Peace",
+  "duration": "22 min",
+  "icon": "🪷",
+  "tags": [
+    "raga",
+    "legacy"
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "title": "Lesson",
+      "content": "**Raga Bhoopali** (Bhopali) is a serene pentatonic raga — only 5 notes, all shuddha.\n\n**Notes:** Sa Re Ga Pa Dha (Ma and Ni omitted)\n**Time:** Late morning\n**Mood:** Devotion, simplicity, clarity\n\n**Aroha:** S R G P D S\n**Avaroha:** S D P G R S\n**Pakad:** G R S — D P G R S\n\n**Why learn it:** Bhoopali teaches purity of intonation — with only 5 notes, every mistake is obvious. Excellent for beginners entering raga territory.\n\n**Listen:** Pandit Hariprasad Chaurasia — Raga Bhoopali (flute translates beautifully to vocal)."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "How many notes does Bhoopali use?",
+      "options": [
+        "7",
+        "6",
+        "5",
+        "4"
+      ],
+      "correct": 2
+    },
+    {
+      "q": "Which notes are omitted in Bhoopali?",
+      "options": [
+        "Re and Dha",
+        "Ma and Ni",
+        "Sa and Pa",
+        "Ga and Pa"
+      ],
+      "correct": 1
+    },
+    {
+      "q": "Bhoopali is best for learning:",
+      "options": [
+        "Fast taans",
+        "Pitch purity with few notes",
+        "Tabla solos",
+        "Tivra Ma"
+      ],
+      "correct": 1
+    }
+  ],
+  "ragaMeta": null,
+  "listening": []
+}
